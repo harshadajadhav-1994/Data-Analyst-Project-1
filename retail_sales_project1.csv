@@ -1,0 +1,1503 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,Category,Product,Quantity,Sales,Discount,Profit,Payment_Method
+O11213,2025-01-01,C1047,Customer_47,Pune,Clothing,Jeans,3,7992.0,0.1,1515.91,Debit Card
+O10369,2025-01-01,C1009,Customer_9,Pune,Clothing,Shoes,2,4724.0,0.0,889.31,Net Banking
+O10183,2025-01-01,C1015,Customer_15,Mumbai,Furniture,Chair,4,42955.2,0.1,3664.97,Debit Card
+O11475,2025-01-01,C1181,Customer_181,Aurangabad,Clothing,Kurta,3,6271.2,0.2,1232.47,UPI
+O11464,2025-01-01,C1234,Customer_234,Nagpur,Clothing,Jacket,1,2688.55,0.15,573.3,UPI
+O11483,2025-01-02,C1214,Customer_214,Thane,Electronics,Headphones,2,5144.0,0.0,980.48,UPI
+O11049,2025-01-04,C1170,Customer_170,Nagpur,Furniture,Table,4,6541.2,0.1,961.78,UPI
+O11015,2025-01-04,C1049,Customer_49,Thane,Grocery,Rice,2,364.0,0.0,33.0,Net Banking
+O11304,2025-01-04,C1210,Customer_210,Nagpur,Clothing,Shoes,3,5821.2,0.1,625.64,UPI
+O10656,2025-01-04,C1135,Customer_135,Nashik,Clothing,Jacket,2,6233.9,0.15,296.22,UPI
+O11288,2025-01-04,C1194,Customer_194,Nagpur,Electronics,Mouse,2,4615.5,0.15,191.43,UPI
+O10322,2025-01-05,C1027,Customer_27,Pune,Grocery,Spices,2,99.0,0.1,16.9,Credit Card
+O10980,2025-01-05,C1155,Customer_155,Nagpur,Electronics,Keyboard,2,5820.0,0.0,1614.23,Credit Card
+O10430,2025-01-05,C1147,Customer_147,Pune,Grocery,Tea,2,1764.0,0.0,312.45,Credit Card
+O10303,2025-01-06,C1187,Customer_187,Thane,Electronics,USB Cable,5,2484.0,0.1,420.62,UPI
+O10367,2025-01-06,C1224,Customer_224,Nagpur,Grocery,Tea,3,516.0,0.0,62.16,UPI
+O10390,2025-01-07,C1214,Customer_214,Mumbai,Beauty,Face Wash,4,4942.8,0.1,921.97,Net Banking
+O11434,2025-01-07,C1204,Customer_204,Mumbai,Electronics,Keyboard,1,2598.45,0.15,175.68,UPI
+O10356,2025-01-07,C1051,Customer_51,Thane,Beauty,Lip Balm,1,424.0,0.2,58.68,UPI
+O10735,2025-01-07,C1169,Customer_169,Mumbai,Electronics,USB Cable,4,13604.4,0.1,2654.75,UPI
+O11332,2025-01-07,C1134,Customer_134,Thane,Furniture,Chair,1,9835.2,0.1,1694.82,Debit Card
+O10111,2025-01-07,C1123,Customer_123,Mumbai,Electronics,Keyboard,2,4986.0,0.1,1044.26,Net Banking
+O10571,2025-01-08,C1022,Customer_22,Pune,Electronics,Mouse,5,4245.0,0.0,1063.75,Net Banking
+O10152,2025-01-08,C1058,Customer_58,Pune,Clothing,Kurta,3,1989.3,0.05,346.37,UPI
+O10122,2025-01-08,C1050,Customer_50,Pune,Beauty,Moisturizer,5,9055.0,0.0,2426.41,UPI
+O10437,2025-01-09,C1182,Customer_182,Aurangabad,Furniture,Office Desk,1,10490.85,0.05,1196.11,Cash
+O10565,2025-01-09,C1105,Customer_105,Nagpur,Electronics,Keyboard,1,3786.0,0.0,437.33,UPI
+O10888,2025-01-09,C1238,Customer_238,Thane,Clothing,Jeans,3,9195.0,0.0,741.83,UPI
+O10383,2025-01-09,C1020,Customer_20,Thane,Grocery,Cooking Oil,1,838.95,0.15,50.68,UPI
+O10131,2025-01-10,C1042,Customer_42,Pune,Beauty,Sunscreen,5,9936.5,0.15,961.4,UPI
+O10905,2025-01-10,C1249,Customer_249,Aurangabad,Electronics,Mouse,2,1670.4,0.1,409.35,UPI
+O10159,2025-01-10,C1106,Customer_106,Aurangabad,Clothing,T-Shirt,3,2319.9,0.05,534.68,Debit Card
+O10569,2025-01-10,C1023,Customer_23,Aurangabad,Furniture,Bookshelf,5,17841.0,0.05,4015.0,Credit Card
+O10603,2025-01-10,C1079,Customer_79,Nashik,Electronics,Headphones,2,10798.2,0.1,694.71,Net Banking
+O11127,2025-01-10,C1217,Customer_217,Aurangabad,Clothing,Jeans,4,8101.6,0.05,971.24,Credit Card
+O10082,2025-01-11,C1220,Customer_220,Nagpur,Grocery,Cooking Oil,4,2951.2,0.15,135.87,Debit Card
+O10976,2025-01-11,C1204,Customer_204,Pune,Electronics,Power Bank,5,17199.75,0.15,2785.26,Credit Card
+O10105,2025-01-12,C1006,Customer_6,Pune,Grocery,Spices,2,1238.0,0.0,106.75,Cash
+O10705,2025-01-12,C1241,Customer_241,Nagpur,Clothing,Jacket,3,1824.0,0.0,226.22,UPI
+O10690,2025-01-13,C1097,Customer_97,Nagpur,Electronics,Keyboard,3,10755.9,0.15,1561.93,Credit Card
+O10024,2025-01-13,C1086,Customer_86,Nagpur,Furniture,Bookshelf,5,11045.0,0.0,1810.9,Credit Card
+O11495,2025-01-13,C1069,Customer_69,Mumbai,Electronics,Keyboard,4,26934.4,0.05,3495.13,UPI
+O10429,2025-01-13,C1246,Customer_246,Nashik,Grocery,Spices,1,313.6,0.2,65.67,UPI
+O11348,2025-01-13,C1042,Customer_42,Nashik,Grocery,Tea,5,1724.25,0.05,213.39,Credit Card
+O10706,2025-01-13,C1232,Customer_232,Mumbai,Grocery,Cooking Oil,5,5240.0,0.0,1391.53,Debit Card
+O10998,2025-01-13,C1246,Customer_246,Thane,Furniture,Office Desk,4,29588.0,0.0,6419.43,Net Banking
+O10502,2025-01-13,C1020,Customer_20,Mumbai,Clothing,Kurta,1,3757.0,0.0,787.66,Debit Card
+O11436,2025-01-13,C1106,Customer_106,Thane,Clothing,Jacket,5,2218.5,0.1,447.75,Credit Card
+O10398,2025-01-13,C1027,Customer_27,Pune,Furniture,Chair,2,22290.0,0.0,2629.66,Credit Card
+O10290,2025-01-14,C1139,Customer_139,Mumbai,Beauty,Sunscreen,4,5899.0,0.15,716.94,Net Banking
+O10162,2025-01-14,C1213,,Mumbai,Electronics,Power Bank,5,34225.0,0.0,6764.24,UPI
+O10321,2025-01-14,C1008,Customer_8,Aurangabad,Electronics,Keyboard,1,4867.8,0.05,1214.13,Credit Card
+O10773,2025-01-14,C1221,Customer_221,Pune,Clothing,Jacket,3,7401.0,0.0,1006.73,UPI
+O10739,2025-01-14,C1136,Customer_136,Aurangabad,Electronics,Headphones,2,3833.5,0.15,726.67,Credit Card
+O10994,2025-01-14,C1110,Customer_110,Nagpur,Beauty,Sunscreen,4,2470.0,0.05,262.3,UPI
+O10394,2025-01-14,C1013,Customer_13,Mumbai,Beauty,Sunscreen,5,6275.0,0.0,654.97,UPI
+O11150,2025-01-15,C1103,Customer_103,Nagpur,Electronics,Keyboard,4,11340.8,0.2,2764.06,UPI
+O10646,2025-01-15,C1249,Customer_249,Aurangabad,Clothing,Kurta,1,2399.55,0.15,551.83,UPI
+O10709,2025-01-15,C1081,Customer_81,Aurangabad,Electronics,Mouse,4,20984.0,0.0,5690.52,UPI
+O11221,2025-01-15,C1090,Customer_90,Nagpur,Clothing,Shoes,5,5550.5,0.15,957.9,Cash
+O11270,2025-01-15,C1008,Customer_8,Thane,Clothing,Jeans,5,13764.0,0.2,1923.7,Credit Card
+O11404,2025-01-16,C1055,Customer_55,Thane,Electronics,USB Cable,5,3180.0,0.0,493.85,Debit Card
+O11019,2025-01-16,C1089,Customer_89,Thane,Clothing,Kurta,1,3122.05,0.15,116.3,Debit Card
+O10368,2025-01-16,C1077,Customer_77,Aurangabad,Beauty,Moisturizer,4,1296.0,0.0,110.37,Net Banking
+O10449,2025-01-17,C1132,Customer_132,Thane,Beauty,Lip Balm,5,2052.0,0.1,514.7,Debit Card
+O10612,2025-01-17,C1227,Customer_227,Aurangabad,Clothing,Shoes,3,8001.6,0.2,812.17,UPI
+O10904,2025-01-17,C1203,Customer_203,Pune,Grocery,Spices,3,2465.1,0.1,611.63,UPI
+O11408,2025-01-17,C1131,Customer_131,Nagpur,Furniture,Office Desk,5,11547.25,0.15,2414.66,Debit Card
+O11458,2025-01-17,C1052,Customer_52,Pune,Electronics,USB Cable,1,3672.9,0.1,522.29,Cash
+O11262,2025-01-17,C1111,Customer_111,Aurangabad,Furniture,Table,1,7150.4,0.2,277.04,UPI
+O10884,2025-01-18,C1176,Customer_176,Nashik,Grocery,Tea,4,326.8,0.05,34.58,Credit Card
+O10650,2025-01-18,C1108,Customer_108,Nagpur,Electronics,Keyboard,4,21899.4,0.05,5872.68,Cash
+O10753,2025-01-19,C1084,Customer_84,Nashik,Electronics,Headphones,5,2780.0,0.0,378.92,UPI
+O11188,2025-01-19,C1237,Customer_237,Thane,Clothing,Kurta,1,403.75,0.15,30.61,Credit Card
+O10734,2025-01-20,C1120,Customer_120,Thane,Electronics,Mouse,4,8144.0,0.0,1550.88,UPI
+O10867,2025-01-20,C1248,Customer_248,Aurangabad,Furniture,Chair,3,4433.4,0.1,354.32,UPI
+O10104,2025-01-21,C1015,Customer_15,Aurangabad,Grocery,Spices,3,2455.2,0.2,154.48,Debit Card
+O11366,2025-01-21,C1184,Customer_184,Nagpur,Beauty,Shampoo,2,3131.2,0.05,607.9,Credit Card
+O10480,2025-01-21,C1109,Customer_109,Nagpur,Electronics,Power Bank,2,11352.5,0.05,2251.1,Debit Card
+O10225,2025-01-21,C1237,Customer_237,Nagpur,Furniture,Office Desk,5,35865.0,0.1,5273.85,UPI
+O10466,2025-01-21,C1093,Customer_93,Thane,Beauty,Shampoo,5,4660.0,0.2,126.11,Net Banking
+O11367,2025-01-22,C1244,Customer_244,Nashik,Furniture,Office Desk,3,16618.35,0.15,2532.43,Net Banking
+O10020,2025-01-22,C1161,Customer_161,Thane,Electronics,Power Bank,1,4869.9,0.1,750.14,Credit Card
+O10201,2025-01-23,C1107,Customer_107,Mumbai,Furniture,Bookshelf,3,26693.1,0.05,4825.04,Credit Card
+O11444,2025-01-23,C1187,Customer_187,Aurangabad,Clothing,Jeans,1,1388.9,0.15,124.24,Net Banking
+O10843,2025-01-23,C1241,Customer_241,Nashik,Electronics,Keyboard,5,5799.75,0.05,637.58,Debit Card
+O10046,2025-01-23,C1105,Customer_105,Aurangabad,Furniture,Chair,1,8077.5,0.1,1589.0,Debit Card
+O10404,2025-01-23,C1181,Customer_181,Nagpur,Electronics,Headphones,4,1792.0,0.2,356.71,Debit Card
+O10114,2025-01-24,C1156,Customer_156,Nagpur,Electronics,Headphones,4,20160.0,0.0,5486.67,Debit Card
+O10696,2025-01-24,C1074,Customer_74,Nashik,Clothing,Kurta,5,15494.5,0.05,2604.07,UPI
+O10518,2025-01-24,C1172,Customer_172,Nashik,Electronics,Headphones,2,9540.8,0.2,237.47,Net Banking
+O11246,2025-01-24,C1144,Customer_144,Aurangabad,Electronics,Keyboard,4,7194.4,0.15,764.4,UPI
+O10112,2025-01-25,C1132,Customer_132,Aurangabad,Clothing,Jeans,3,9444.6,0.1,1611.72,Debit Card
+O10967,2025-01-25,C1134,Customer_134,Nagpur,Beauty,Shampoo,2,480.6,0.1,51.56,Cash
+O10737,2025-01-25,C1109,Customer_109,Pune,Electronics,Power Bank,1,784.8,0.1,181.2,UPI
+O10084,2025-01-25,C1190,Customer_190,Mumbai,Beauty,Moisturizer,1,2368.35,0.05,491.44,Cash
+O10331,2025-01-25,C1030,Customer_30,Thane,Grocery,Cooking Oil,2,1088.0,0.0,172.58,UPI
+O10370,2025-01-25,C1110,Customer_110,Pune,Clothing,T-Shirt,1,2359.0,0.0,514.6,Net Banking
+O10293,2025-01-26,C1020,Customer_20,Mumbai,Beauty,Moisturizer,5,729.0,0.1,159.58,Credit Card
+O10123,2025-01-26,C1247,Customer_247,Nashik,Grocery,Spices,2,684.0,0.05,50.32,UPI
+O11045,2025-01-26,C1037,Customer_37,Thane,Grocery,Spices,4,3232.0,0.0,445.63,Debit Card
+O10777,2025-01-27,C1068,Customer_68,Nagpur,Furniture,Bookshelf,3,14547.75,0.15,1629.66,UPI
+O10802,2025-01-27,C1169,Customer_169,Nashik,Grocery,Cooking Oil,1,648.85,0.05,96.58,Cash
+O10135,2025-01-27,C1229,Customer_229,Aurangabad,Beauty,Moisturizer,5,3856.5,0.1,241.09,UPI
+O10876,2025-01-27,C1063,Customer_63,Thane,Grocery,Rice,4,232.0,0.0,62.23,UPI
+O11372,2025-01-28,C1015,Customer_15,Thane,Clothing,Shoes,3,5031.0,0.0,1190.0,UPI
+O11295,2025-01-28,C1047,Customer_47,Mumbai,Beauty,Face Wash,2,4064.1,0.05,536.51,UPI
+O10592,2025-01-28,C1194,Customer_194,Nashik,Clothing,Shoes,2,5068.0,0.0,497.61,UPI
+O10886,2025-01-28,C1244,Customer_244,Thane,Beauty,Face Wash,1,1155.2,0.05,192.86,UPI
+O10318,2025-01-30,C1005,Customer_5,Mumbai,Electronics,Power Bank,3,2187.0,0.1,463.92,Credit Card
+O10927,2025-01-30,C1003,Customer_3,Thane,Beauty,Sunscreen,2,1654.1,0.15,129.55,UPI
+O10204,2025-01-30,C1178,Customer_178,Pune,Clothing,Jacket,3,2568.0,0.0,593.83,Net Banking
+O10361,2025-01-31,C1036,Customer_36,Nagpur,Clothing,Jacket,4,6347.8,0.15,908.19,Debit Card
+O10959,2025-01-31,C1247,Customer_247,Pune,Furniture,Office Desk,1,3497.9,0.05,731.66,Debit Card
+O10203,2025-01-31,C1146,Customer_146,Nagpur,Clothing,Jacket,2,3619.3,0.15,567.34,UPI
+O11027,2025-01-31,C1097,Customer_97,Aurangabad,Beauty,Shampoo,1,497.0,0.0,89.51,Debit Card
+O10942,2025-01-31,C1106,Customer_106,Aurangabad,Electronics,Keyboard,5,19030.5,0.1,3848.32,Debit Card
+O10702,2025-02-01,C1123,Customer_123,Nagpur,Grocery,Tea,5,1285.0,0.0,253.84,UPI
+O10611,2025-02-01,C1088,Customer_88,Nashik,Beauty,Sunscreen,2,653.4,0.1,72.08,UPI
+O10987,2025-02-01,C1207,Customer_207,Mumbai,Grocery,Biscuits,1,1162.0,0.0,281.0,UPI
+O10786,2025-02-01,C1113,Customer_113,Nashik,Electronics,Power Bank,5,30895.0,0.0,3788.08,Net Banking
+O10269,2025-02-01,C1196,Customer_196,Aurangabad,Beauty,Moisturizer,2,357.0,0.15,73.59,UPI
+O10363,2025-02-02,C1090,Customer_90,Pune,Beauty,Lip Balm,5,798.0,0.05,216.68,Cash
+O10670,2025-02-02,C1217,Customer_217,Thane,Grocery,Tea,1,923.4,0.05,232.75,Cash
+O10407,2025-02-03,C1207,Customer_207,Nashik,Grocery,Tea,5,4260.75,0.05,835.59,Net Banking
+O10824,2025-02-03,C1083,Customer_83,Thane,Clothing,Jeans,3,1387.8,0.1,232.46,UPI
+O11092,2025-02-04,C1168,Customer_168,Mumbai,Beauty,Lip Balm,1,320.4,0.1,59.03,Net Banking
+O10847,2025-02-04,C1052,Customer_52,Nashik,Furniture,Table,4,9902.8,0.05,1759.51,UPI
+O10805,2025-02-04,C1211,Customer_211,Nashik,Grocery,Tea,2,690.0,0.0,107.14,Net Banking
+O10021,2025-02-04,C1230,Customer_230,Nashik,Furniture,Bookshelf,1,1025.0,0.0,230.1,UPI
+O10789,2025-02-05,C1168,Customer_168,Nashik,Furniture,Bookshelf,5,52112.25,0.05,14058.67,Credit Card
+O10077,2025-02-05,C1244,Customer_244,Aurangabad,Grocery,Spices,1,56.0,0.0,4.78,Credit Card
+O10952,2025-02-06,C1068,Customer_68,Mumbai,Furniture,Office Desk,1,7437.6,0.1,1739.33,UPI
+O10441,2025-02-06,C1114,Customer_114,Aurangabad,Beauty,Sunscreen,4,1352.8,0.05,199.96,Debit Card
+O10113,2025-02-06,C1147,Customer_147,Nashik,Beauty,Sunscreen,3,7455.0,0.0,627.5,Credit Card
+O11076,2025-02-07,C1064,Customer_64,Thane,Grocery,Biscuits,2,1326.2,0.05,190.82,Credit Card
+O11279,2025-02-07,C1026,Customer_26,Thane,Furniture,Office Desk,2,12818.0,0.0,2620.51,Debit Card
+O10700,2025-02-07,C1221,Customer_221,Mumbai,Beauty,Lip Balm,5,11055.0,0.0,892.62,Credit Card
+O10881,2025-02-07,C1084,Customer_84,Mumbai,Electronics,USB Cable,4,9424.8,0.1,1204.93,Cash
+O10061,2025-02-07,C1248,Customer_248,Mumbai,Electronics,Mouse,5,13595.0,0.0,1404.9,UPI
+O10067,2025-02-07,C1068,Customer_68,Thane,Grocery,Cooking Oil,3,2402.55,0.05,239.62,Credit Card
+O11382,2025-02-08,C1134,Customer_134,Pune,Electronics,Keyboard,1,6642.9,0.1,679.29,UPI
+O10643,2025-02-09,C1046,Customer_46,Thane,Clothing,Shoes,1,1393.0,0.0,319.9,UPI
+O10522,2025-02-10,C1124,Customer_124,Aurangabad,Grocery,Tea,2,907.2,0.1,142.21,Cash
+O10080,2025-02-10,C1246,Customer_246,Thane,Clothing,Kurta,3,6058.8,0.15,842.06,UPI
+O10879,2025-02-10,C1100,Customer_100,Nashik,Clothing,Jacket,3,9621.0,0.0,2580.25,Credit Card
+O11043,2025-02-10,C1133,Customer_133,Aurangabad,Furniture,Lamp,5,20497.5,0.1,2028.55,UPI
+O10993,2025-02-11,C1136,Customer_136,Aurangabad,Clothing,Jeans,5,4845.0,0.05,492.73,UPI
+O10442,2025-02-11,C1045,Customer_45,Nashik,Electronics,USB Cable,4,5194.6,0.05,1228.72,UPI
+O10140,2025-02-11,C1067,Customer_67,Thane,Furniture,Table,4,17700.4,0.15,1261.76,Cash
+O11181,2025-02-12,C1243,Customer_243,Nashik,Grocery,Tea,3,699.0,0.0,125.31,Cash
+O10609,2025-02-12,C1049,Customer_49,Nashik,Grocery,Tea,1,422.1,0.1,31.35,Credit Card
+O10292,2025-02-12,C1004,Customer_4,Nagpur,Furniture,Office Desk,2,21482.0,0.0,5065.9,Credit Card
+O11296,2025-02-12,C1009,Customer_9,Aurangabad,Clothing,Jeans,3,3614.4,0.2,377.7,UPI
+O10499,2025-02-13,C1025,Customer_25,Nagpur,Electronics,Power Bank,1,7990.0,0.0,1988.21,UPI
+O11377,2025-02-13,C1128,Customer_128,Thane,Beauty,Face Wash,3,2310.0,0.0,372.8,Net Banking
+O10406,2025-02-13,C1105,Customer_105,Mumbai,Clothing,Shoes,1,2558.0,0.0,344.81,UPI
+O10425,2025-02-13,C1204,Customer_204,Thane,Clothing,Jeans,1,2453.85,0.05,538.77,UPI
+O11268,2025-02-13,C1089,Customer_89,Thane,Electronics,Power Bank,2,11238.0,0.0,1439.47,Credit Card
+O10455,2025-02-13,C1071,Customer_71,Thane,Grocery,Tea,2,302.4,0.1,63.11,Cash
+O11121,2025-02-13,C1210,Customer_210,Nagpur,Grocery,Tea,5,2962.25,0.15,369.19,UPI
+O10098,2025-02-14,C1067,Customer_67,Nashik,Furniture,Table,1,4730.0,0.0,530.14,Net Banking
+O11385,2025-02-14,C1059,Customer_59,Nagpur,Clothing,Shoes,4,14292.0,0.0,2779.98,UPI
+O11477,2025-02-14,C1249,Customer_249,Nagpur,Grocery,Cooking Oil,5,1190.0,0.0,129.53,Credit Card
+O10540,2025-02-14,C1046,Customer_46,Nagpur,Clothing,T-Shirt,4,11444.4,0.15,2661.25,UPI
+O10475,2025-02-15,C1087,Customer_87,Mumbai,Grocery,Spices,5,3130.0,0.0,613.35,UPI
+O10538,2025-02-15,C1235,Customer_235,Thane,Furniture,Chair,4,37857.6,0.1,3234.01,UPI
+O10755,2025-02-15,C1220,Customer_220,Mumbai,Beauty,Shampoo,1,857.85,0.05,217.65,Net Banking
+O10489,2025-02-15,C1186,Customer_186,Nagpur,Beauty,Sunscreen,2,3883.6,0.05,390.02,Cash
+O10880,2025-02-15,C1191,Customer_191,Nagpur,Clothing,Jeans,4,11590.4,0.2,2215.31,UPI
+O10833,2025-02-16,C1215,Customer_215,Thane,Electronics,USB Cable,3,5254.2,0.1,522.35,UPI
+O10246,2025-02-16,C1038,Customer_38,Thane,Grocery,Biscuits,1,355.0,0.0,47.67,Credit Card
+O10717,2025-02-16,C1181,Customer_181,Aurangabad,Grocery,Cooking Oil,3,1107.0,0.0,230.31,Credit Card
+O11012,2025-02-16,C1177,Customer_177,Pune,Grocery,Rice,3,480.0,0.0,69.51,Cash
+O10165,2025-02-16,C1220,Customer_220,Thane,Grocery,Tea,4,798.0,0.05,80.83,Debit Card
+O11078,2025-02-16,C1064,Customer_64,Nagpur,Grocery,Biscuits,4,4528.0,0.0,620.61,UPI
+O10277,2025-02-17,C1199,Customer_199,Pune,Clothing,Jacket,5,3458.0,0.05,698.17,UPI
+O10053,2025-02-17,C1046,Customer_46,Aurangabad,Furniture,Table,1,7236.0,0.1,1188.09,UPI
+O10289,2025-02-17,C1003,Customer_3,Mumbai,Clothing,Shoes,3,990.9,0.1,80.37,Cash
+O10551,2025-02-17,C1046,Customer_46,Thane,Furniture,Lamp,3,27303.0,0.05,6440.5,UPI
+O11237,2025-02-17,C1184,Customer_184,Mumbai,Grocery,Biscuits,5,1705.25,0.05,187.0,Debit Card
+O11421,2025-02-17,C1226,Customer_226,Pune,Clothing,Shoes,5,12575.0,0.0,2700.26,Cash
+O10992,2025-02-18,C1187,Customer_187,Thane,Beauty,Sunscreen,5,5095.0,0.0,1405.63,UPI
+O10443,2025-02-18,C1197,Customer_197,Nashik,Clothing,Jeans,4,5654.4,0.2,828.64,UPI
+O10415,2025-02-18,C1224,Customer_224,Pune,Clothing,Jeans,1,1031.7,0.05,131.73,UPI
+O11303,2025-02-18,C1037,Customer_37,Mumbai,Clothing,Shoes,4,11700.2,0.05,2914.32,Cash
+O10712,2025-02-18,C1235,Customer_235,Aurangabad,Clothing,Kurta,4,4400.0,0.2,1001.56,UPI
+O10584,2025-02-18,C1089,Customer_89,Nashik,Grocery,Spices,4,2559.6,0.1,461.18,UPI
+O10234,2025-02-19,C1141,Customer_141,Mumbai,Clothing,Jacket,3,3823.2,0.1,277.18,UPI
+O10635,2025-02-19,C1144,Customer_144,Nagpur,Clothing,Kurta,4,8728.0,0.0,1903.79,UPI
+O10493,2025-02-19,C1235,Customer_235,Thane,Grocery,Spices,1,978.0,0.0,135.16,UPI
+O10586,2025-02-20,C1167,Customer_167,Nashik,Clothing,Jacket,4,1248.0,0.0,284.55,Debit Card
+O10752,2025-02-20,C1083,Customer_83,Nagpur,Electronics,Power Bank,1,4119.3,0.1,452.42,Credit Card
+O11450,2025-02-20,C1086,Customer_86,Pune,Electronics,Keyboard,1,4561.6,0.2,512.5,Debit Card
+O10553,2025-02-20,C1023,Customer_23,Thane,Electronics,Keyboard,1,1248.0,0.0,192.51,Credit Card
+O11349,2025-02-21,C1239,Customer_239,Aurangabad,Clothing,Kurta,4,9456.0,0.0,2253.78,UPI
+O11362,2025-02-21,C1169,Customer_169,Nagpur,Clothing,Kurta,4,8736.2,0.05,2314.56,Credit Card
+O10718,2025-02-21,C1002,Customer_2,Nagpur,Electronics,USB Cable,4,11828.0,0.0,2135.07,Debit Card
+O11445,2025-02-21,C1108,Customer_108,Nashik,Furniture,Lamp,1,3348.9,0.1,592.6,Credit Card
+O10858,2025-02-22,C1153,Customer_153,Mumbai,Electronics,Keyboard,3,4997.7,0.1,1149.89,Cash
+O10488,2025-02-22,C1074,Customer_74,Thane,Grocery,Tea,3,2510.4,0.2,281.83,Cash
+O11151,2025-02-22,C1244,Customer_244,Mumbai,Grocery,Cooking Oil,4,2961.4,0.15,210.44,Credit Card
+O10732,2025-02-22,C1192,Customer_192,Aurangabad,Beauty,Lip Balm,4,1447.8,0.05,335.46,Credit Card
+O10050,2025-02-22,C1106,Customer_106,Pune,Beauty,Lip Balm,1,1503.0,0.0,258.26,UPI
+O10350,2025-02-23,C1194,Customer_194,Pune,Clothing,Kurta,3,2397.0,0.15,577.0,UPI
+O11318,2025-02-23,C1097,Customer_97,Nagpur,Electronics,Headphones,4,2660.4,0.1,202.9,Debit Card
+O11343,2025-02-24,C1030,Customer_30,Mumbai,Clothing,T-Shirt,2,6720.0,0.0,750.68,UPI
+O10910,2025-02-24,C1236,Customer_236,Mumbai,Clothing,Kurta,1,761.4,0.1,169.27,UPI
+O10658,2025-02-24,C1163,Customer_163,Aurangabad,Clothing,Jacket,5,11594.0,0.15,1927.73,Credit Card
+O11254,2025-02-24,C1002,Customer_2,Nagpur,Furniture,Bookshelf,5,39405.0,0.0,6844.73,Debit Card
+O11182,2025-02-24,C1176,Customer_176,Nagpur,Electronics,USB Cable,5,4135.5,0.1,951.21,Debit Card
+O10622,2025-02-24,C1011,Customer_11,Mumbai,Beauty,Sunscreen,1,2054.0,0.0,534.63,Debit Card
+O11389,2025-02-25,C1234,Customer_234,Mumbai,Electronics,Keyboard,3,19234.65,0.15,3962.39,Credit Card
+O10409,2025-02-25,C1226,Customer_226,Nashik,Grocery,Spices,3,3510.0,0.0,491.33,Credit Card
+O10426,2025-02-26,C1119,Customer_119,Thane,Electronics,Keyboard,2,10206.0,0.1,1315.16,Credit Card
+O10305,2025-02-27,C1231,Customer_231,Pune,Clothing,Kurta,4,12483.0,0.05,1770.17,Net Banking
+O10857,2025-02-27,C1083,Customer_83,Nashik,Beauty,Lip Balm,1,660.45,0.15,77.06,Debit Card
+O11156,2025-02-27,C1227,Customer_227,Mumbai,Clothing,Kurta,3,7489.8,0.1,1370.41,Debit Card
+O11217,2025-02-28,C1119,Customer_119,Thane,Clothing,Jacket,3,10941.15,0.05,2674.31,Net Banking
+O10814,2025-02-28,C1132,Customer_132,Nashik,Furniture,Table,1,7394.0,0.0,1538.0,Net Banking
+O10476,2025-02-28,C1192,Customer_192,Nashik,Clothing,Jeans,3,6919.2,0.2,595.97,UPI
+O10439,2025-02-28,C1167,Customer_167,Nashik,Grocery,Rice,2,1629.0,0.1,308.8,Credit Card
+O10282,2025-02-28,C1145,Customer_145,Nashik,Furniture,Bookshelf,5,44077.5,0.1,5075.24,UPI
+O10685,2025-02-28,C1012,Customer_12,Mumbai,Grocery,Spices,3,1695.75,0.05,170.14,Debit Card
+O10731,2025-02-28,C1092,Customer_92,Thane,Furniture,Office Desk,5,36123.75,0.05,3756.27,UPI
+O10607,2025-02-28,C1226,Customer_226,Nagpur,Electronics,Mouse,5,4500.75,0.15,727.29,Debit Card
+O10898,2025-02-28,C1077,Customer_77,Aurangabad,Clothing,Jeans,1,3042.0,0.1,568.47,Cash
+O11484,2025-03-01,C1194,Customer_194,Thane,Beauty,Shampoo,1,1953.0,0.0,261.38,Cash
+O10062,2025-03-01,C1049,Customer_49,Aurangabad,Beauty,Sunscreen,2,2620.0,0.0,244.44,UPI
+O11218,2025-03-01,C1007,Customer_7,Aurangabad,Grocery,Cooking Oil,5,4815.25,0.15,622.97,UPI
+O10297,2025-03-01,C1015,Customer_15,Pune,Electronics,Headphones,3,7239.0,0.05,941.44,UPI
+O10708,2025-03-01,C1193,Customer_193,Thane,Furniture,Office Desk,5,39663.0,0.1,8728.51,Net Banking
+O11309,2025-03-02,C1086,Customer_86,Nashik,Clothing,Jacket,4,3005.6,0.15,93.45,Debit Card
+O11297,2025-03-02,C1029,Customer_29,Thane,Beauty,Sunscreen,2,4350.6,0.1,549.4,Cash
+O11071,2025-03-02,C1239,Customer_239,Aurangabad,Grocery,Rice,3,3120.0,0.0,657.5,Credit Card
+O10624,2025-03-02,C1052,Customer_52,Nagpur,Electronics,USB Cable,1,4302.7,0.15,823.52,Net Banking
+O10486,2025-03-03,C1159,Customer_159,Mumbai,Furniture,Table,4,28070.4,0.15,2538.44,Debit Card
+O11291,2025-03-03,C1008,Customer_8,Aurangabad,Grocery,Rice,3,344.85,0.05,36.25,Cash
+O10256,2025-03-03,C1079,Customer_79,Aurangabad,Electronics,Headphones,2,1003.2,0.2,233.23,Net Banking
+O10283,2025-03-03,C1187,Customer_187,Thane,Beauty,Sunscreen,2,988.0,0.05,256.77,Credit Card
+O10991,2025-03-03,C1147,Customer_147,Pune,Grocery,Biscuits,4,3556.4,0.15,623.64,UPI
+O10401,2025-03-03,C1198,Customer_198,Thane,Furniture,Bookshelf,3,2964.0,0.05,244.67,Credit Card
+O10817,2025-03-04,C1164,Customer_164,Mumbai,Clothing,T-Shirt,4,5986.8,0.1,1420.33,Net Banking
+O10323,2025-03-04,C1198,Customer_198,Mumbai,Grocery,Cooking Oil,5,2875.0,0.0,367.51,UPI
+O10186,2025-03-04,C1215,Customer_215,Nashik,Electronics,Keyboard,3,11928.9,0.15,384.31,UPI
+O11106,2025-03-04,C1102,Customer_102,Pune,Beauty,Moisturizer,4,3466.8,0.1,887.92,Cash
+O11245,2025-03-05,C1078,Customer_78,Nashik,Furniture,Lamp,3,23122.05,0.05,2739.92,Net Banking
+O10358,2025-03-05,C1092,Customer_92,Thane,Beauty,Sunscreen,1,2079.55,0.05,298.12,Debit Card
+O11123,2025-03-06,C1140,Customer_140,Aurangabad,Grocery,Rice,5,892.0,0.2,100.15,UPI
+O10032,2025-03-06,C1128,Customer_128,Nashik,Clothing,Kurta,1,2581.45,0.15,523.65,Debit Card
+O11021,2025-03-06,C1222,Customer_222,Nashik,Clothing,Kurta,2,1381.3,0.05,298.53,UPI
+O11192,2025-03-06,C1079,Customer_79,Aurangabad,Beauty,Face Wash,2,1672.0,0.0,158.14,Debit Card
+O10567,2025-03-06,C1208,Customer_208,Nagpur,Electronics,Headphones,2,13494.0,0.0,2037.64,UPI
+O10213,2025-03-06,C1204,Customer_204,Nagpur,Grocery,Tea,2,115.6,0.15,13.41,Cash
+O10259,2025-03-06,C1158,Customer_158,Mumbai,Clothing,Jacket,1,1445.4,0.1,166.03,UPI
+O10716,2025-03-06,C1003,Customer_3,Mumbai,Grocery,Tea,5,5031.0,0.1,824.95,UPI
+O10793,2025-03-06,C1039,Customer_39,Thane,Clothing,Shoes,1,2767.35,0.05,454.81,Credit Card
+O10175,2025-03-07,C1143,Customer_143,Nashik,Electronics,Power Bank,3,16132.8,0.2,2129.65,UPI
+O10011,2025-03-07,C1096,Customer_96,Pune,Grocery,Spices,5,2950.0,0.0,406.95,Cash
+O11205,2025-03-07,C1067,Customer_67,Aurangabad,Beauty,Moisturizer,3,5428.8,0.2,595.05,UPI
+O10474,2025-03-07,C1025,Customer_25,Pune,Grocery,Tea,5,4237.25,0.15,655.51,Debit Card
+O10645,2025-03-07,C1059,Customer_59,Pune,Grocery,Biscuits,2,489.6,0.1,41.33,Debit Card
+O10115,2025-03-07,C1220,Customer_220,Pune,Furniture,Office Desk,1,6740.25,0.05,1433.55,Cash
+O10215,2025-03-07,C1004,Customer_4,Nashik,Furniture,Bookshelf,2,8910.0,0.0,892.68,Credit Card
+O10676,2025-03-07,C1138,Customer_138,Nashik,Electronics,Mouse,3,2181.0,0.0,385.05,UPI
+O10174,2025-03-09,C1239,Customer_239,Thane,Clothing,Kurta,1,2027.0,0.0,267.0,Debit Card
+O11466,2025-03-09,C1052,Customer_52,Aurangabad,Electronics,Headphones,5,11913.0,0.05,2181.03,Cash
+O10487,2025-03-10,C1025,Customer_25,Pune,Grocery,Biscuits,4,2917.2,0.15,283.16,UPI
+O10638,2025-03-10,C1086,Customer_86,Aurangabad,Clothing,Jacket,1,2346.3,0.1,141.35,Credit Card
+O10438,2025-03-10,C1171,Customer_171,Pune,Beauty,Face Wash,2,1040.4,0.1,113.92,Credit Card
+O10964,2025-03-10,C1035,Customer_35,Mumbai,Electronics,Power Bank,4,12574.8,0.1,786.53,Credit Card
+O10330,2025-03-10,C1003,Customer_3,Nagpur,Beauty,Sunscreen,1,2448.0,0.0,228.0,Credit Card
+O11011,2025-03-10,C1123,Customer_123,Nashik,Grocery,Cooking Oil,4,3322.8,0.1,300.91,UPI
+O11160,2025-03-10,C1067,Customer_67,Thane,Beauty,Moisturizer,5,4945.5,0.1,1153.05,Cash
+O10937,2025-03-10,C1049,Customer_49,Thane,Beauty,Face Wash,5,11775.0,0.0,1829.45,UPI
+O10057,2025-03-11,C1042,Customer_42,Nagpur,Furniture,Office Desk,5,10244.0,0.2,435.3,Cash
+O10649,2025-03-11,C1141,Customer_141,Thane,Electronics,Keyboard,2,11761.2,0.1,2474.7,UPI
+O11452,2025-03-12,C1146,Customer_146,Pune,Electronics,Mouse,2,1278.0,0.0,355.26,UPI
+O11063,2025-03-12,C1179,Customer_179,Nashik,Furniture,Lamp,4,40956.0,0.0,5809.96,Debit Card
+O11460,2025-03-12,C1117,Customer_117,Nagpur,Beauty,Lip Balm,4,6246.0,0.1,424.19,Credit Card
+O10682,2025-03-12,C1051,Customer_51,Nashik,Electronics,Keyboard,5,25224.0,0.2,2567.58,Net Banking
+O10728,2025-03-12,C1177,Customer_177,Thane,Electronics,Mouse,2,7518.0,0.0,1284.33,UPI
+O10302,2025-03-13,C1109,Customer_109,Nashik,Beauty,Lip Balm,2,4054.5,0.15,441.73,Debit Card
+O10997,2025-03-13,C1025,Customer_25,Nagpur,Clothing,Jacket,5,5674.5,0.1,1209.97,Credit Card
+O10628,2025-03-13,C1201,Customer_201,Pune,Clothing,Shoes,1,2687.7,0.15,467.89,Cash
+O10962,2025-03-13,C1006,Customer_6,Aurangabad,Beauty,Face Wash,1,644.4,0.1,142.25,Credit Card
+O11171,2025-03-14,C1001,Customer_1,Thane,Grocery,Biscuits,1,142.5,0.05,24.87,UPI
+O11267,2025-03-14,C1216,Customer_216,Aurangabad,Beauty,Sunscreen,3,1524.0,0.0,270.73,UPI
+O11025,2025-03-15,C1041,Customer_41,Aurangabad,Furniture,Lamp,5,20182.75,0.05,1432.65,Net Banking
+O11413,2025-03-15,C1085,Customer_85,Pune,Clothing,Jeans,3,10926.9,0.05,2254.12,Debit Card
+O10767,2025-03-15,C1047,Customer_47,Nagpur,Clothing,Kurta,4,6120.0,0.1,523.24,Credit Card
+O10969,2025-03-15,C1249,Customer_249,Nagpur,Clothing,Shoes,3,3049.8,0.15,155.08,Debit Card
+O10378,2025-03-16,C1087,Customer_87,Thane,Furniture,Lamp,1,8568.05,0.05,1047.69,UPI
+O11009,2025-03-16,C1001,Customer_1,Thane,Beauty,Sunscreen,3,4283.55,0.05,990.31,Cash
+O10058,2025-03-16,C1190,Customer_190,Nagpur,Furniture,Chair,4,29548.8,0.2,6095.39,UPI
+O11022,2025-03-16,C1047,Customer_47,Mumbai,Clothing,Jeans,3,9792.0,0.0,2516.0,UPI
+O10450,2025-03-17,C1099,Customer_99,Nagpur,Electronics,Keyboard,4,13280.4,0.15,2158.54,UPI
+O10623,2025-03-18,C1161,Customer_161,Mumbai,Furniture,Lamp,1,6260.5,0.05,1288.76,UPI
+O10574,2025-03-18,C1154,Customer_154,Mumbai,Electronics,Keyboard,5,24348.5,0.05,3220.26,Credit Card
+O10545,2025-03-18,C1128,Customer_128,Aurangabad,Clothing,Jeans,4,14736.0,0.0,3514.65,Net Banking
+O10579,2025-03-18,C1073,Customer_73,Aurangabad,Furniture,Chair,5,44131.5,0.1,4224.08,UPI
+O11500,2025-03-18,C1111,Customer_111,Aurangabad,Clothing,Kurta,3,5011.2,0.1,1176.71,Net Banking
+O11098,2025-03-18,C1013,Customer_13,Aurangabad,Clothing,Jacket,5,3636.0,0.1,756.7,Credit Card
+O10642,2025-03-18,C1161,Customer_161,Thane,Electronics,Headphones,4,15846.0,0.05,1184.5,Credit Card
+O11414,2025-03-18,C1024,Customer_24,Thane,Electronics,USB Cable,2,9041.6,0.2,516.46,UPI
+O10950,2025-03-19,C1155,Customer_155,Nashik,Grocery,Spices,4,1212.0,0.0,288.82,Debit Card
+O10749,2025-03-19,C1214,Customer_214,Mumbai,Grocery,Biscuits,2,478.8,0.1,25.54,Net Banking
+O10957,2025-03-19,C1173,Customer_173,Thane,Beauty,Shampoo,2,1580.8,0.05,412.01,Net Banking
+O10860,2025-03-19,C1009,Customer_9,Nashik,Beauty,Face Wash,1,1418.0,0.0,270.23,Cash
+O10597,2025-03-19,C1120,Customer_120,Mumbai,Beauty,Lip Balm,4,4473.6,0.2,971.8,Credit Card
+O11284,2025-03-20,C1075,Customer_75,Thane,Grocery,Biscuits,3,2724.6,0.05,263.84,UPI
+O11312,2025-03-20,C1062,Customer_62,Nashik,Electronics,USB Cable,5,18410.0,0.0,4553.99,Credit Card
+O11095,2025-03-20,C1246,Customer_246,Nagpur,Grocery,Spices,5,3350.0,0.0,523.96,Debit Card
+O10825,2025-03-21,C1069,Customer_69,Nagpur,Electronics,Headphones,5,5455.0,0.0,1517.07,UPI
+O11163,2025-03-21,C1082,Customer_82,Mumbai,Grocery,Spices,5,1615.0,0.0,267.26,Debit Card
+O10979,2025-03-21,C1146,Customer_146,Mumbai,Furniture,Table,3,29643.3,0.1,3145.27,UPI
+O10252,2025-03-21,C1134,Customer_134,Mumbai,Clothing,T-Shirt,5,10160.0,0.2,1572.6,Cash
+O10901,2025-03-21,C1203,Customer_203,Pune,Clothing,Shoes,4,1964.0,0.0,532.1,Credit Card
+O10448,2025-03-22,C1020,Customer_20,Nagpur,Grocery,Tea,1,623.0,0.0,157.89,UPI
+O10970,2025-03-22,C1114,Customer_114,Pune,Grocery,Cooking Oil,2,217.6,0.15,30.84,Credit Card
+O11315,2025-03-22,C1176,Customer_176,Pune,Clothing,Shoes,4,13721.8,0.05,3113.58,Credit Card
+O11386,2025-03-22,C1154,Customer_154,Thane,Grocery,Rice,4,1596.0,0.05,304.24,Credit Card
+O10599,2025-03-23,C1088,Customer_88,Nagpur,Beauty,Moisturizer,2,3808.0,0.0,667.2,UPI
+O10125,2025-03-23,C1161,Customer_161,Aurangabad,Furniture,Lamp,2,8793.2,0.05,1153.94,Cash
+O10099,2025-03-23,C1100,Customer_100,Nagpur,Clothing,Kurta,2,2250.0,0.0,330.8,Credit Card
+O10807,2025-03-24,C1074,Customer_74,Aurangabad,Beauty,Moisturizer,3,521.1,0.1,68.78,Debit Card
+O10921,2025-03-24,C1015,Customer_15,Pune,Electronics,Mouse,2,9167.4,0.1,919.5,UPI
+O11186,2025-03-24,C1003,Customer_3,Mumbai,Electronics,Keyboard,1,5169.6,0.2,744.66,Debit Card
+O10258,2025-03-25,C1208,Customer_208,Mumbai,Clothing,Jeans,4,1812.0,0.0,178.33,Debit Card
+O11364,2025-03-25,C1012,Customer_12,Mumbai,Furniture,Table,3,18270.0,0.0,3040.08,Credit Card
+O10035,2025-03-25,C1240,Customer_240,Nashik,Electronics,Keyboard,1,2643.0,0.0,411.11,UPI
+O11310,2025-03-25,C1208,Customer_208,Nashik,Beauty,Moisturizer,1,1400.4,0.1,323.49,Credit Card
+O10072,2025-03-25,C1199,Customer_199,Nashik,Electronics,Power Bank,2,12950.0,0.0,2754.56,UPI
+O10746,2025-03-25,C1207,Customer_207,Nashik,Beauty,Face Wash,3,3432.3,0.15,811.01,UPI
+O10984,2025-03-26,C1066,Customer_66,Aurangabad,Electronics,Keyboard,4,24681.6,0.1,3368.35,UPI
+O10566,2025-03-26,C1225,Customer_225,Nagpur,Electronics,Power Bank,4,28634.4,0.1,3210.35,Cash
+O11487,2025-03-27,C1002,Customer_2,Pune,Beauty,Moisturizer,1,636.65,0.15,112.7,Net Banking
+O10932,2025-03-27,C1129,Customer_129,Pune,Electronics,USB Cable,2,6608.0,0.0,1043.57,Net Banking
+O10534,2025-03-27,C1156,Customer_156,Thane,Grocery,Tea,3,1130.4,0.2,79.01,Debit Card
+O10418,2025-03-28,C1218,Customer_218,Aurangabad,Clothing,Shoes,5,16205.0,0.0,1299.46,Debit Card
+O10116,2025-03-28,C1039,Customer_39,Pune,Furniture,Bookshelf,1,10261.0,0.0,2289.9,UPI
+O10629,2025-03-28,C1025,Customer_25,Mumbai,Electronics,Mouse,1,4139.5,0.15,344.11,Credit Card
+O11319,2025-03-28,C1198,Customer_198,Aurangabad,Electronics,Power Bank,5,26617.75,0.15,4619.36,Debit Card
+O10723,2025-03-28,C1026,Customer_26,Nagpur,Electronics,USB Cable,2,3301.2,0.1,286.23,Net Banking
+O11255,2025-03-29,C1021,Customer_21,Aurangabad,Electronics,Headphones,2,14270.9,0.05,1061.13,UPI
+O11110,2025-03-30,C1004,Customer_4,Pune,Electronics,Mouse,5,9697.5,0.1,1901.37,Credit Card
+O10779,2025-03-30,C1029,Customer_29,Nashik,Electronics,Power Bank,2,9892.8,0.1,1186.08,Debit Card
+O10588,2025-03-30,C1190,Customer_190,Mumbai,Furniture,Office Desk,1,4250.7,0.1,212.29,Debit Card
+O11200,2025-03-30,C1088,Customer_88,Aurangabad,Clothing,Jacket,4,4165.0,0.15,233.51,Credit Card
+O10235,2025-03-30,C1236,Customer_236,Pune,Beauty,Sunscreen,3,4812.0,0.2,738.77,Credit Card
+O10410,2025-03-30,C1062,Customer_62,Nagpur,Grocery,Rice,2,1039.3,0.05,178.58,UPI
+O11437,2025-03-30,C1043,Customer_43,Pune,Clothing,Jeans,2,3528.0,0.0,775.18,UPI
+O11162,2025-03-30,C1159,Customer_159,Nagpur,Clothing,Jeans,1,1213.2,0.1,106.9,Credit Card
+O11183,2025-03-31,C1040,Customer_40,Pune,Beauty,Shampoo,5,2418.25,0.15,138.53,Credit Card
+O10334,2025-03-31,C1072,Customer_72,Nagpur,Beauty,Sunscreen,5,5871.0,0.05,725.08,Credit Card
+O10033,2025-03-31,C1043,Customer_43,Thane,Electronics,Power Bank,3,13129.95,0.05,2623.24,Cash
+O10560,2025-04-01,C1032,Customer_32,Nashik,Clothing,Jeans,2,674.5,0.05,52.23,Credit Card
+O10604,2025-04-01,C1156,Customer_156,Pune,Clothing,Jacket,4,2667.6,0.1,322.68,UPI
+O11211,2025-04-02,C1168,Customer_168,Thane,Beauty,Sunscreen,5,3030.5,0.05,514.19,Debit Card
+O11438,2025-04-02,C1250,Customer_250,Pune,Clothing,Jeans,3,6971.7,0.15,1379.74,UPI
+O10547,2025-04-02,C1019,Customer_19,Mumbai,Clothing,T-Shirt,1,1706.4,0.1,277.58,UPI
+O10520,2025-04-02,C1053,Customer_53,Thane,Furniture,Bookshelf,2,14408.0,0.0,3453.46,UPI
+O10532,2025-04-03,C1090,Customer_90,Pune,Clothing,T-Shirt,4,5630.4,0.15,1252.52,Credit Card
+O10421,2025-04-03,C1107,Customer_107,Thane,Electronics,Headphones,2,6552.0,0.1,1444.21,UPI
+O10797,2025-04-03,C1188,Customer_188,Nashik,Electronics,Mouse,3,14685.3,0.1,2637.39,UPI
+O10663,2025-04-03,C1208,Customer_208,Nagpur,Grocery,Biscuits,4,3081.8,0.05,288.49,UPI
+O11422,2025-04-03,C1223,Customer_223,Nagpur,Clothing,T-Shirt,3,1644.3,0.1,298.69,UPI
+O10118,2025-04-03,C1163,Customer_163,Pune,Grocery,Rice,3,2468.4,0.15,335.65,Debit Card
+O11443,2025-04-03,C1007,Customer_7,Pune,Beauty,Sunscreen,1,1111.5,0.1,89.36,UPI
+O10673,2025-04-03,C1075,Customer_75,Nashik,Furniture,Table,2,11800.8,0.1,2060.94,UPI
+O10856,2025-04-04,C1235,Customer_235,Nagpur,Furniture,Lamp,3,14131.2,0.2,3279.92,Debit Card
+O10693,2025-04-04,C1131,Customer_131,Aurangabad,Beauty,Moisturizer,1,1494.0,0.1,145.5,Cash
+O11227,2025-04-04,C1048,Customer_48,Pune,Furniture,Table,4,27388.8,0.1,4120.78,Net Banking
+O10610,2025-04-04,C1209,Customer_209,Pune,Electronics,Mouse,4,15368.0,0.0,4270.3,Credit Card
+O10689,2025-04-05,C1074,Customer_74,Nashik,Grocery,Biscuits,5,4959.0,0.1,1007.89,UPI
+O10230,2025-04-06,C1157,Customer_157,Nagpur,Electronics,USB Cable,4,12083.2,0.2,2502.88,Credit Card
+O11335,2025-04-06,C1083,Customer_83,Pune,Furniture,Table,5,6785.0,0.0,1655.43,Credit Card
+O10701,2025-04-06,C1243,Customer_243,Pune,Beauty,Moisturizer,1,1024.0,0.0,199.03,UPI
+O11198,2025-04-06,C1201,Customer_201,Mumbai,Grocery,Biscuits,3,418.2,0.15,45.98,Debit Card
+O11442,2025-04-07,C1209,Customer_209,Thane,Clothing,Jeans,3,7935.0,0.0,1897.79,Credit Card
+O10470,2025-04-07,C1047,Customer_47,Aurangabad,Beauty,Moisturizer,3,5613.0,0.0,1501.66,Debit Card
+O11117,2025-04-08,C1019,Customer_19,Nashik,Clothing,T-Shirt,4,6148.4,0.05,1007.85,Net Banking
+O10172,2025-04-08,C1234,Customer_234,Thane,Electronics,Keyboard,2,9338.4,0.1,1983.13,UPI
+O11226,2025-04-08,C1198,Customer_198,Aurangabad,Furniture,Lamp,2,9078.4,0.2,1225.89,Debit Card
+O10103,2025-04-09,C1204,Customer_204,Aurangabad,Electronics,Headphones,2,7208.0,0.0,1252.09,Cash
+O10864,2025-04-09,C1232,Customer_232,Thane,Furniture,Table,1,1261.0,0.0,133.97,UPI
+O10374,2025-04-09,C1076,Customer_76,Pune,Grocery,Biscuits,3,2892.0,0.0,336.18,Debit Card
+O10036,2025-04-09,C1187,Customer_187,Nagpur,Electronics,USB Cable,4,3222.0,0.1,587.69,UPI
+O10094,2025-04-09,C1107,Customer_107,Nagpur,Electronics,Mouse,5,7180.0,0.0,1966.03,Net Banking
+O10022,2025-04-09,C1172,Customer_172,Nagpur,Beauty,Lip Balm,5,7672.0,0.2,743.96,Cash
+O10224,2025-04-10,C1199,Customer_199,Aurangabad,Grocery,Cooking Oil,1,68.0,0.15,12.52,Debit Card
+O10030,2025-04-10,C1185,Customer_185,Nashik,Furniture,Office Desk,4,11764.0,0.0,2737.16,Credit Card
+O11376,2025-04-10,C1117,Customer_117,Pune,Furniture,Lamp,1,4350.0,0.0,449.32,Credit Card
+O10145,2025-04-11,C1207,Customer_207,Nagpur,Beauty,Moisturizer,4,3715.2,0.1,694.97,UPI
+O10953,2025-04-11,C1133,Customer_133,Nagpur,Electronics,Headphones,5,11713.0,0.15,1202.14,Net Banking
+O10885,2025-04-11,C1078,Customer_78,Aurangabad,Furniture,Office Desk,4,7509.6,0.1,1210.3,Debit Card
+O11066,2025-04-11,C1097,Customer_97,Pune,Electronics,Keyboard,3,14976.0,0.0,2488.13,Cash
+O11179,2025-04-11,C1078,Customer_78,Mumbai,Electronics,Mouse,4,25503.4,0.15,4770.49,Credit Card
+O10725,2025-04-12,C1156,Customer_156,Nashik,Clothing,T-Shirt,3,8718.15,0.05,1187.37,Debit Card
+O10601,2025-04-12,C1146,Customer_146,Thane,Clothing,Shoes,2,5842.8,0.1,1020.67,Net Banking
+O10751,2025-04-12,C1242,Customer_242,Thane,Clothing,Shoes,1,2759.4,0.1,422.29,Credit Card
+O11277,2025-04-12,C1161,Customer_161,Nashik,Furniture,Bookshelf,4,28852.4,0.15,2490.09,UPI
+O10762,2025-04-12,C1097,Customer_97,Mumbai,Grocery,Cooking Oil,2,2039.4,0.1,138.41,Credit Card
+O11390,2025-04-12,C1034,Customer_34,Pune,Clothing,Jeans,1,2679.3,0.1,480.7,UPI
+O10871,2025-04-12,C1174,Customer_174,Nashik,Clothing,T-Shirt,2,4137.8,0.15,586.65,UPI
+O10536,2025-04-13,C1208,Customer_208,Pune,Beauty,Lip Balm,1,1008.9,0.05,244.09,Cash
+O10459,2025-04-13,C1066,Customer_66,Aurangabad,Furniture,Bookshelf,3,29358.15,0.15,6663.98,UPI
+O10477,2025-04-13,C1207,Customer_207,Nashik,Electronics,Keyboard,3,10956.0,0.2,909.25,UPI
+O11342,2025-04-13,C1159,Customer_159,Nagpur,Beauty,Moisturizer,5,10630.0,0.0,1174.13,Credit Card
+O11175,2025-04-13,C1232,Customer_232,Nagpur,Clothing,Jacket,1,1041.0,0.0,251.76,Credit Card
+O10408,2025-04-13,C1151,Customer_151,Pune,Grocery,Cooking Oil,1,1060.2,0.05,136.64,UPI
+O11480,2025-04-13,C1223,Customer_223,Thane,Clothing,T-Shirt,4,12988.8,0.1,1206.67,Cash
+O10503,2025-04-14,C1153,Customer_153,Thane,Electronics,Headphones,3,18832.5,0.1,4665.82,Cash
+O10229,2025-04-14,C1205,Customer_205,Mumbai,Beauty,Moisturizer,1,374.0,0.0,45.41,Debit Card
+O10745,2025-04-14,C1023,Customer_23,Nashik,Furniture,Bookshelf,2,14594.4,0.1,944.7,UPI
+O10615,2025-04-14,C1108,Customer_108,Thane,Furniture,Table,5,11916.0,0.1,884.46,Net Banking
+O10227,2025-04-14,C1182,Customer_182,Nagpur,Furniture,Lamp,1,9244.45,0.05,2029.8,Net Banking
+O10348,2025-04-14,C1081,Customer_81,Mumbai,Grocery,Spices,4,2628.0,0.1,204.05,UPI
+O10896,2025-04-14,C1208,Customer_208,Aurangabad,Electronics,Mouse,5,4212.0,0.1,279.74,UPI
+O10915,2025-04-15,C1061,Customer_61,Mumbai,Furniture,Office Desk,3,30307.5,0.1,6826.42,Debit Card
+O10715,2025-04-15,C1108,Customer_108,Aurangabad,Furniture,Office Desk,1,7051.6,0.15,435.79,Credit Card
+O11261,2025-04-16,C1223,Customer_223,Aurangabad,Furniture,Table,1,4353.6,0.2,1005.98,Debit Card
+O10435,2025-04-16,C1240,Customer_240,Aurangabad,Electronics,Keyboard,3,9213.0,0.0,2460.6,Debit Card
+O10852,2025-04-16,C1151,Customer_151,Mumbai,Beauty,Shampoo,5,11610.0,0.0,2566.69,UPI
+O10128,2025-04-17,C1012,Customer_12,Aurangabad,Electronics,Power Bank,2,6339.6,0.1,968.68,Net Banking
+O11085,2025-04-17,C1030,Customer_30,Thane,Electronics,Power Bank,4,9920.0,0.2,1306.95,Debit Card
+O10764,2025-04-17,C1005,Customer_5,Nashik,Furniture,Office Desk,1,8141.6,0.2,1464.95,UPI
+O11146,2025-04-17,C1023,Customer_23,Pune,Electronics,Power Bank,4,22374.4,0.05,5443.64,Credit Card
+O10837,2025-04-17,C1144,Customer_144,Aurangabad,Beauty,Sunscreen,2,1667.7,0.15,298.53,UPI
+O10616,2025-04-17,C1087,Customer_87,Mumbai,Clothing,Jeans,5,8925.0,0.0,1765.88,UPI
+O11331,2025-04-18,C1149,Customer_149,Pune,Clothing,Kurta,2,3065.4,0.1,434.49,Cash
+O10454,2025-04-18,C1217,Customer_217,Pune,Furniture,Chair,4,22643.2,0.2,2591.16,Cash
+O10861,2025-04-18,C1188,Customer_188,Nashik,Electronics,Mouse,2,1314.8,0.05,182.55,UPI
+O10327,2025-04-18,C1114,Customer_114,Nagpur,Grocery,Spices,5,1100.0,0.0,295.5,Debit Card
+O10931,2025-04-18,C1201,Customer_201,Nagpur,Clothing,Jeans,2,3430.0,0.0,713.5,Debit Card
+O10444,2025-04-18,C1058,Customer_58,Pune,Electronics,USB Cable,1,3614.4,0.1,736.13,Credit Card
+O10417,2025-04-18,C1154,Customer_154,Thane,Electronics,Keyboard,3,12319.2,0.2,1906.27,UPI
+O10134,2025-04-19,C1146,Customer_146,Thane,Furniture,Lamp,3,19985.4,0.1,2285.03,UPI
+O10205,2025-04-19,C1125,Customer_125,Thane,Furniture,Office Desk,1,6071.2,0.2,420.34,Credit Card
+O10782,2025-04-20,C1178,Customer_178,Mumbai,Clothing,Shoes,5,1678.75,0.15,233.65,Cash
+O10188,2025-04-20,C1089,Customer_89,Thane,Grocery,Spices,3,216.0,0.2,41.85,Net Banking
+O10771,2025-04-20,C1124,Customer_124,Aurangabad,Electronics,USB Cable,4,24209.8,0.05,6066.62,UPI
+O10811,2025-04-20,C1101,Customer_101,Aurangabad,Electronics,Headphones,5,14701.25,0.05,3057.24,Net Banking
+O10630,2025-04-20,C1184,Customer_184,Mumbai,Grocery,Rice,3,1841.4,0.1,284.51,Debit Card
+O11056,2025-04-20,C1245,Customer_245,Nagpur,Electronics,Power Bank,1,5444.8,0.2,931.1,Debit Card
+O10226,2025-04-21,C1013,Customer_13,Thane,Electronics,Mouse,2,14416.0,0.0,1511.86,Credit Card
+O11168,2025-04-21,C1008,Customer_8,Pune,Grocery,Cooking Oil,5,657.0,0.1,160.77,UPI
+O11185,2025-04-21,C1090,Customer_90,Mumbai,Furniture,Table,2,3502.4,0.2,246.91,UPI
+O10778,2025-04-21,C1086,Customer_86,Nashik,Clothing,Shoes,3,4626.0,0.0,682.53,Credit Card
+O10653,2025-04-21,C1132,Customer_132,Aurangabad,Electronics,Power Bank,1,4768.2,0.1,722.65,Debit Card
+O10564,2025-04-21,C1176,Customer_176,Mumbai,Electronics,Headphones,5,7758.0,0.1,1805.78,Credit Card
+O10056,2025-04-21,C1044,Customer_44,Nashik,Electronics,Power Bank,5,17969.25,0.05,3269.89,Credit Card
+O11141,2025-04-22,C1142,Customer_142,Pune,Clothing,Jeans,5,5967.0,0.15,454.53,Cash
+O10271,2025-04-22,C1170,Customer_170,Aurangabad,Beauty,Sunscreen,5,6925.5,0.05,1475.39,UPI
+O10048,2025-04-22,C1072,Customer_72,Aurangabad,Electronics,Mouse,4,4222.8,0.1,980.79,Debit Card
+O10351,2025-04-22,C1020,Customer_20,Mumbai,Clothing,T-Shirt,1,3617.6,0.05,862.76,UPI
+O10539,2025-04-23,C1123,Customer_123,Thane,Grocery,Spices,3,3177.9,0.1,677.79,UPI
+O10316,2025-04-23,C1116,Customer_116,Mumbai,Electronics,Power Bank,1,4052.0,0.0,418.64,UPI
+O10013,2025-04-23,C1137,Customer_137,Aurangabad,Clothing,T-Shirt,1,2298.0,0.0,297.3,UPI
+O11276,2025-04-23,C1197,Customer_197,Nagpur,Grocery,Spices,3,291.0,0.0,24.0,UPI
+O11113,2025-04-24,C1066,Customer_66,Mumbai,Furniture,Bookshelf,4,4428.0,0.0,1054.78,Credit Card
+O11001,2025-04-24,C1191,Customer_191,Nashik,Clothing,Shoes,4,6104.0,0.0,948.24,UPI
+O10996,2025-04-24,C1087,Customer_87,Pune,Clothing,Jacket,4,7692.0,0.0,1011.87,Cash
+O10253,2025-04-24,C1089,Customer_89,Mumbai,Electronics,USB Cable,1,2528.75,0.15,224.67,Debit Card
+O10535,2025-04-24,C1052,Customer_52,Nagpur,Grocery,Rice,4,2723.4,0.15,457.17,Net Banking
+O11014,2025-04-25,C1103,Customer_103,Aurangabad,Beauty,Face Wash,1,2068.0,0.0,280.39,Credit Card
+O11018,2025-04-25,C1185,Customer_185,Nagpur,Furniture,Chair,4,8644.0,0.0,1642.87,UPI
+O10272,2025-04-25,C1104,Customer_104,Nagpur,Beauty,Lip Balm,3,2349.0,0.1,561.18,UPI
+O10572,2025-04-25,C1114,Customer_114,Pune,Furniture,Bookshelf,1,6814.8,0.1,1388.58,UPI
+O11432,2025-04-25,C1230,Customer_230,Mumbai,Beauty,Shampoo,3,6888.45,0.05,751.84,Credit Card
+O11497,2025-04-25,C1113,Customer_113,Thane,Clothing,Kurta,4,12418.4,0.05,1262.46,Debit Card
+O11004,2025-04-25,C1138,Customer_138,Mumbai,Grocery,Tea,2,1686.0,0.0,205.13,UPI
+O11194,2025-04-26,C1137,Customer_137,Thane,Furniture,Table,4,28533.6,0.1,1849.01,Net Banking
+O10136,2025-04-26,C1200,Customer_200,Thane,Grocery,Biscuits,2,1474.4,0.05,393.86,Credit Card
+O11401,2025-04-26,C1118,Customer_118,Aurangabad,Clothing,Jacket,1,3983.0,0.0,758.21,Cash
+O10018,2025-04-26,C1160,Customer_160,Mumbai,Clothing,T-Shirt,3,5054.1,0.15,564.89,Net Banking
+O10511,2025-04-26,C1059,Customer_59,Pune,Beauty,Shampoo,5,5386.5,0.1,1107.04,UPI
+O10392,2025-04-26,C1133,Customer_133,Pune,Beauty,Moisturizer,5,1060.0,0.2,70.2,Credit Card
+O10307,2025-04-26,C1013,Customer_13,Nashik,Grocery,Spices,5,3527.5,0.15,166.47,Credit Card
+O10975,2025-04-27,C1132,Customer_132,Aurangabad,Beauty,Face Wash,3,7077.0,0.0,1136.22,Debit Card
+O10815,2025-04-27,C1041,Customer_41,Mumbai,Grocery,Tea,3,521.55,0.05,122.21,Debit Card
+O10127,2025-04-27,C1049,Customer_49,Aurangabad,Clothing,Jacket,1,3149.25,0.05,755.74,UPI
+O11289,2025-04-27,C1193,Customer_193,Pune,Furniture,Office Desk,2,17899.2,0.1,4137.73,UPI
+O10239,2025-04-27,C1108,Customer_108,Thane,Grocery,Cooking Oil,1,716.0,0.0,166.26,Net Banking
+O10726,2025-04-27,C1108,Customer_108,Mumbai,Clothing,Jacket,5,13094.25,0.15,1250.18,Net Banking
+O10831,2025-04-27,C1189,Customer_189,Aurangabad,Grocery,Rice,3,1102.95,0.05,195.86,Credit Card
+O10208,2025-04-27,C1249,Customer_249,Pune,Grocery,Tea,5,2547.0,0.1,232.46,Debit Card
+O10478,2025-04-27,C1215,Customer_215,Nagpur,Grocery,Tea,2,336.0,0.2,15.13,UPI
+O11065,2025-04-27,C1196,Customer_196,Thane,Electronics,Keyboard,2,9488.6,0.05,1226.89,Net Banking
+O10514,2025-04-28,C1166,Customer_166,Pune,Clothing,Jeans,3,8341.05,0.15,631.88,Debit Card
+O10059,2025-04-28,C1118,Customer_118,Nagpur,Furniture,Bookshelf,2,12720.0,0.0,2975.19,Credit Card
+O10757,2025-04-28,C1171,Customer_171,Aurangabad,Clothing,Jeans,5,9699.5,0.05,2135.78,Cash
+O10447,2025-04-28,C1055,Customer_55,Pune,Electronics,USB Cable,1,6752.0,0.0,1634.91,Net Banking
+O10801,2025-04-28,C1081,Customer_81,Pune,Grocery,Cooking Oil,5,1700.0,0.2,208.22,Credit Card
+O10295,2025-04-29,C1073,Customer_73,Nagpur,Beauty,Sunscreen,5,6900.0,0.0,1014.69,Cash
+O10285,2025-04-30,C1084,Customer_84,Thane,Furniture,Office Desk,5,41480.0,0.15,3710.77,Debit Card
+O10411,2025-04-30,C1191,Customer_191,Nashik,Clothing,Jacket,5,1900.0,0.05,165.57,UPI
+O10445,2025-04-30,C1057,Customer_57,Aurangabad,Beauty,Shampoo,4,7588.6,0.05,900.39,Credit Card
+O10863,2025-04-30,C1193,Customer_193,Mumbai,Grocery,Tea,2,946.9,0.15,63.06,Net Banking
+O10216,2025-04-30,C1234,Customer_234,Thane,Electronics,USB Cable,4,23681.0,0.15,3054.51,UPI
+O11195,2025-05-01,C1157,Customer_157,Nashik,Clothing,Jacket,2,1912.0,0.0,203.55,UPI
+O10949,2025-05-01,C1204,Customer_204,Pune,Furniture,Lamp,2,6964.2,0.1,826.32,Cash
+O10160,2025-05-01,C1231,Customer_231,Pune,Clothing,Jeans,2,2271.2,0.15,508.08,Debit Card
+O10621,2025-05-02,C1161,Customer_161,Mumbai,Furniture,Bookshelf,5,41837.0,0.15,2917.86,Debit Card
+O11111,2025-05-02,C1228,Customer_228,Aurangabad,Furniture,Bookshelf,5,43177.5,0.05,7160.91,Cash
+O11017,2025-05-02,C1063,Customer_63,Pune,Furniture,Office Desk,3,7277.7,0.15,1106.28,UPI
+O11323,2025-05-03,C1054,Customer_54,Nagpur,Clothing,Jeans,5,15525.25,0.15,3190.85,Debit Card
+O10893,2025-05-03,C1078,Customer_78,Pune,Furniture,Chair,2,23878.0,0.0,4341.04,UPI
+O11197,2025-05-03,C1239,Customer_239,Pune,Grocery,Cooking Oil,1,860.0,0.0,168.9,UPI
+O11481,2025-05-03,C1213,Customer_213,Nashik,Electronics,Power Bank,1,3475.8,0.1,424.98,UPI
+O10550,2025-05-04,C1056,Customer_56,Pune,Beauty,Lip Balm,3,4857.75,0.15,1086.65,Debit Card
+O10027,2025-05-04,C1108,Customer_108,Pune,Clothing,Kurta,3,3485.7,0.1,664.73,UPI
+O11324,2025-05-05,C1017,Customer_17,Aurangabad,Clothing,Jeans,3,4214.7,0.1,944.62,UPI
+O10990,2025-05-05,C1055,Customer_55,Nagpur,Grocery,Spices,2,1017.0,0.1,190.26,Credit Card
+O11147,2025-05-05,C1226,Customer_226,Nashik,Electronics,Keyboard,4,1842.8,0.15,148.07,Credit Card
+O10345,2025-05-05,C1066,Customer_66,Aurangabad,Furniture,Office Desk,2,4418.0,0.0,1140.18,UPI
+O10379,2025-05-06,C1003,Customer_3,Mumbai,Electronics,Headphones,3,4457.4,0.15,428.28,Credit Card
+O10156,2025-05-06,C1174,Customer_174,Thane,Electronics,Power Bank,1,4109.4,0.1,771.72,Debit Card
+O11033,2025-05-06,C1059,Customer_59,Nagpur,Furniture,Office Desk,5,18010.0,0.0,3477.02,UPI
+O10446,2025-05-07,C1198,Customer_198,Aurangabad,Beauty,Moisturizer,2,2808.0,0.1,220.21,Credit Card
+O10810,2025-05-08,C1116,Customer_116,Pune,Grocery,Tea,5,475.0,0.0,58.7,Credit Card
+O11109,2025-05-08,C1057,Customer_57,Aurangabad,Clothing,T-Shirt,5,8580.0,0.2,1203.9,UPI
+O11229,2025-05-08,C1136,Customer_136,Thane,Beauty,Moisturizer,1,1131.35,0.15,127.84,Cash
+O10986,2025-05-08,C1102,Customer_102,Aurangabad,Furniture,Chair,3,13128.0,0.2,2593.19,Debit Card
+O10912,2025-05-09,C1011,Customer_11,Mumbai,Electronics,Headphones,1,1645.0,0.0,142.33,UPI
+O10944,2025-05-09,C1090,Customer_90,Mumbai,Furniture,Bookshelf,4,31608.4,0.05,7686.91,Net Banking
+O10267,2025-05-09,C1063,Customer_63,Mumbai,Furniture,Bookshelf,5,38722.0,0.05,2945.27,Credit Card
+O10149,2025-05-09,C1082,Customer_82,Pune,Clothing,T-Shirt,2,3821.6,0.15,859.71,Credit Card
+O10496,2025-05-09,C1120,Customer_120,Mumbai,Beauty,Face Wash,4,1529.6,0.2,353.83,UPI
+O11008,2025-05-09,C1223,Customer_223,Mumbai,Furniture,Table,2,4227.5,0.05,991.03,Credit Card
+O11361,2025-05-09,C1073,Customer_73,Nagpur,Beauty,Lip Balm,5,4684.0,0.2,289.98,Net Banking
+O11094,2025-05-10,C1126,Customer_126,Aurangabad,Electronics,Mouse,5,25942.5,0.1,2314.75,Debit Card
+O11000,2025-05-10,C1069,Customer_69,Thane,Grocery,Spices,1,87.3,0.1,5.48,UPI
+O11249,2025-05-11,C1021,Customer_21,Nagpur,Clothing,Jacket,3,5615.1,0.15,928.78,UPI
+O10585,2025-05-11,C1027,Customer_27,Nashik,Furniture,Lamp,3,7471.5,0.15,429.45,Cash
+O10002,2025-05-11,C1103,Customer_103,Thane,Grocery,Tea,3,1470.6,0.05,202.67,UPI
+O10074,2025-05-12,C1030,Customer_30,Nashik,Grocery,Tea,4,4024.2,0.05,660.97,UPI
+O10835,2025-05-12,C1240,Customer_240,Nashik,Clothing,Jacket,3,4633.35,0.15,847.05,Net Banking
+O10679,2025-05-12,C1061,Customer_61,Mumbai,Clothing,T-Shirt,3,2146.05,0.05,252.39,Net Banking
+O10917,2025-05-12,C1186,Customer_186,Nagpur,Grocery,Cooking Oil,2,1098.0,0.0,284.47,UPI
+O10840,2025-05-12,C1219,Customer_219,Thane,Electronics,Power Bank,3,4308.0,0.2,366.03,UPI
+O10575,2025-05-12,C1031,Customer_31,Mumbai,Clothing,Jeans,2,1192.0,0.0,278.27,Cash
+O10625,2025-05-12,C1191,Customer_191,Pune,Furniture,Lamp,1,6144.65,0.15,491.62,Net Banking
+O11403,2025-05-12,C1236,Customer_236,Nashik,Electronics,USB Cable,2,13483.8,0.1,799.99,UPI
+O10397,2025-05-12,C1100,Customer_100,Nagpur,Clothing,Jeans,2,4676.4,0.1,454.81,UPI
+O11358,2025-05-12,C1250,Customer_250,Pune,Clothing,Kurta,5,3200.25,0.15,245.19,UPI
+O10052,2025-05-13,C1195,Customer_195,Nashik,Clothing,Jeans,4,13003.6,0.05,954.12,UPI
+O10568,2025-05-13,C1148,Customer_148,Nashik,Beauty,Face Wash,5,4237.0,0.05,408.56,UPI
+O11459,2025-05-13,C1224,Customer_224,Aurangabad,Electronics,Mouse,1,4267.0,0.0,1111.37,UPI
+O10037,2025-05-13,C1123,Customer_123,Mumbai,Electronics,Power Bank,5,17679.5,0.05,1388.13,Net Banking
+O11258,2025-05-13,C1146,Customer_146,Thane,Clothing,Jeans,5,6111.0,0.1,960.55,Credit Card
+O10151,2025-05-13,C1160,Customer_160,Nagpur,Beauty,Lip Balm,1,2240.0,0.0,211.12,Debit Card
+O11224,2025-05-13,C1151,Customer_151,Thane,Furniture,Office Desk,3,3448.5,0.05,804.39,UPI
+O10242,2025-05-13,C1139,Customer_139,Aurangabad,Clothing,Shoes,4,9990.2,0.05,2445.53,Debit Card
+O11306,2025-05-14,C1190,Customer_190,Thane,Grocery,Rice,2,302.1,0.05,71.42,Debit Card
+O10365,2025-05-14,C1210,Customer_210,Pune,Furniture,Lamp,2,9307.5,0.15,1337.11,Cash
+O10681,2025-05-14,C1103,Customer_103,Nashik,Electronics,Headphones,4,27149.0,0.15,3959.0,UPI
+O10770,2025-05-14,C1012,Customer_12,Nagpur,Clothing,Kurta,4,2832.0,0.0,258.09,UPI
+O10180,2025-05-14,C1131,Customer_131,Mumbai,Clothing,T-Shirt,5,17826.75,0.05,2185.84,Debit Card
+O10743,2025-05-14,C1084,Customer_84,Pune,Furniture,Bookshelf,2,4005.2,0.05,446.03,UPI
+O11265,2025-05-15,C1223,Customer_223,Nagpur,Electronics,Mouse,4,11901.6,0.1,1102.33,UPI
+O10849,2025-05-15,C1205,Customer_205,Thane,Electronics,Headphones,2,12744.0,0.1,1928.7,Debit Card
+O11202,2025-05-15,C1238,Customer_238,Nashik,Clothing,Kurta,1,1864.0,0.0,457.69,UPI
+O10066,2025-05-16,C1066,Customer_66,Aurangabad,Grocery,Tea,4,3249.0,0.05,611.68,Credit Card
+O10671,2025-05-16,C1095,Customer_95,Nagpur,Electronics,USB Cable,4,27122.4,0.1,5766.03,Debit Card
+O11136,2025-05-16,C1021,Customer_21,Thane,Electronics,Keyboard,2,4806.0,0.1,275.01,Credit Card
+O11337,2025-05-16,C1100,Customer_100,Mumbai,Grocery,Cooking Oil,5,4340.0,0.0,1096.45,Debit Card
+O10703,2025-05-16,C1131,Customer_131,Thane,Furniture,Bookshelf,2,9244.0,0.0,2013.54,UPI
+O10280,2025-05-16,C1096,Customer_96,Nashik,Electronics,Headphones,4,5588.0,0.0,562.91,Credit Card
+O10765,2025-05-16,C1228,Customer_228,Aurangabad,Furniture,Lamp,5,33673.5,0.1,5468.7,UPI
+O11435,2025-05-16,C1178,Customer_178,Thane,Electronics,USB Cable,4,7364.0,0.0,875.66,Credit Card
+O10914,2025-05-17,C1211,Customer_211,Aurangabad,Electronics,USB Cable,4,15880.2,0.05,3348.0,Cash
+O11396,2025-05-17,C1079,Customer_79,Mumbai,Clothing,Jeans,1,2008.8,0.1,464.58,UPI
+O10509,2025-05-17,C1016,Customer_16,Nagpur,Beauty,Sunscreen,1,1860.1,0.05,223.92,Debit Card
+O10954,2025-05-17,C1068,Customer_68,Nagpur,Furniture,Office Desk,1,8907.0,0.0,857.19,Debit Card
+O10237,2025-05-17,C1008,Customer_8,Aurangabad,Electronics,USB Cable,4,18324.0,0.1,3836.08,UPI
+O10220,2025-05-17,C1038,Customer_38,Mumbai,Beauty,Shampoo,5,4152.0,0.2,872.53,Cash
+O11256,2025-05-18,C1018,Customer_18,Thane,Grocery,Spices,4,2016.0,0.0,409.01,UPI
+O10678,2025-05-18,C1051,Customer_51,Pune,Clothing,Kurta,5,8740.0,0.05,1649.55,Credit Card
+O11410,2025-05-19,C1093,Customer_93,Thane,Beauty,Lip Balm,2,3070.4,0.05,489.14,Debit Card
+O11216,2025-05-19,C1142,Customer_142,Aurangabad,Clothing,Jeans,2,1331.1,0.15,78.54,Net Banking
+O10851,2025-05-19,C1155,Customer_155,Aurangabad,Electronics,Headphones,3,12508.65,0.05,1280.56,Debit Card
+O11028,2025-05-19,C1069,Customer_69,Nashik,Grocery,Rice,3,415.65,0.15,26.82,UPI
+O11177,2025-05-19,C1138,Customer_138,Aurangabad,Grocery,Spices,1,329.0,0.0,75.65,UPI
+O10405,2025-05-20,C1108,Customer_108,Thane,Furniture,Lamp,3,16537.5,0.1,1569.59,Debit Card
+O11230,2025-05-21,C1218,Customer_218,Thane,Grocery,Spices,3,498.75,0.05,126.79,Net Banking
+O11219,2025-05-21,C1076,Customer_76,Aurangabad,Clothing,Jeans,1,3133.1,0.15,650.49,Debit Card
+O10142,2025-05-21,C1010,Customer_10,Aurangabad,Grocery,Rice,5,4189.5,0.05,1067.52,UPI
+O10742,2025-05-21,C1219,Customer_219,Thane,Beauty,Sunscreen,1,1373.0,0.0,368.89,Cash
+O11300,2025-05-21,C1237,Customer_237,Pune,Clothing,Jacket,3,8580.0,0.0,1272.09,UPI
+O10255,2025-05-21,C1059,Customer_59,Nagpur,Furniture,Table,3,13080.0,0.0,2024.58,Debit Card
+O10313,2025-05-22,C1048,Customer_48,Aurangabad,Grocery,Biscuits,1,949.0,0.0,210.7,Credit Card
+O10818,2025-05-22,C1078,Customer_78,Pune,Grocery,Biscuits,2,1879.2,0.1,118.31,UPI
+O11058,2025-05-22,C1161,Customer_161,Pune,Grocery,Cooking Oil,3,282.15,0.05,38.53,Credit Card
+O10929,2025-05-22,C1157,Customer_157,Nashik,Electronics,USB Cable,4,22416.0,0.0,4028.22,UPI
+O10483,2025-05-23,C1081,Customer_81,Thane,Electronics,Mouse,2,7484.0,0.0,1964.11,Debit Card
+O11240,2025-05-23,C1167,Customer_167,Pune,Grocery,Tea,1,476.0,0.15,38.16,Net Banking
+O10710,2025-05-23,C1076,Customer_76,Aurangabad,Furniture,Lamp,3,5808.9,0.15,1013.39,UPI
+O11084,2025-05-23,C1160,Customer_160,Aurangabad,Clothing,Jeans,3,1687.2,0.2,126.43,Cash
+O10497,2025-05-23,C1029,Customer_29,Nagpur,Beauty,Lip Balm,4,5052.8,0.2,890.72,UPI
+O10029,2025-05-24,C1118,Customer_118,Mumbai,Grocery,Spices,5,3388.5,0.1,487.83,Debit Card
+O10589,2025-05-24,C1177,Customer_177,Nashik,Grocery,Rice,3,1248.3,0.05,152.82,Credit Card
+O10721,2025-05-24,C1140,Customer_140,Pune,Grocery,Biscuits,1,1061.15,0.05,188.78,Net Banking
+O11405,2025-05-25,C1209,Customer_209,Mumbai,Furniture,Bookshelf,2,15595.2,0.05,3895.78,UPI
+O10137,2025-05-25,C1036,Customer_36,Nagpur,Beauty,Lip Balm,2,714.0,0.0,121.43,Net Banking
+O10541,2025-05-25,C1062,Customer_62,Thane,Beauty,Sunscreen,3,2664.9,0.1,479.46,Debit Card
+O11433,2025-05-26,C1149,Customer_149,Nashik,Electronics,USB Cable,2,6772.0,0.0,1741.38,Credit Card
+O11149,2025-05-26,C1027,Customer_27,Pune,Furniture,Lamp,2,6513.6,0.2,540.05,Debit Card
+O11165,2025-05-26,C1180,Customer_180,Nashik,Grocery,Rice,5,5820.0,0.0,1512.18,Debit Card
+O10916,2025-05-26,C1083,Customer_83,Nashik,Beauty,Moisturizer,3,3782.4,0.2,541.72,UPI
+O10655,2025-05-26,C1183,Customer_183,Nagpur,Electronics,Keyboard,4,11544.4,0.05,1680.87,UPI
+O10399,2025-05-26,C1113,Customer_113,Pune,Clothing,Shoes,2,2192.4,0.1,123.6,Credit Card
+O10516,2025-05-26,C1116,Customer_116,Nashik,Furniture,Table,1,1964.0,0.0,379.65,Credit Card
+O10164,2025-05-26,C1152,Customer_152,Nagpur,Furniture,Table,5,59830.0,0.0,8713.55,UPI
+O11431,2025-05-27,C1102,Customer_102,Pune,Beauty,Moisturizer,5,1494.0,0.1,320.27,UPI
+O10209,2025-05-27,C1173,Customer_173,Pune,Clothing,Shoes,4,6878.0,0.05,479.37,Net Banking
+O10416,2025-05-28,C1052,Customer_52,Nashik,Grocery,Biscuits,2,1098.0,0.1,159.71,UPI
+O11463,2025-05-28,C1176,Customer_176,Nashik,Electronics,Mouse,2,2276.0,0.0,559.59,Debit Card
+O11122,2025-05-29,C1235,Customer_235,Nashik,Electronics,Mouse,3,17166.0,0.0,1595.41,UPI
+O10941,2025-05-29,C1135,Customer_135,Aurangabad,Grocery,Rice,4,3668.0,0.0,986.7,Credit Card
+O10315,2025-05-29,C1044,Customer_44,Nashik,Furniture,Table,1,7405.25,0.05,1547.99,Cash
+O10310,2025-05-29,C1151,Customer_151,Mumbai,Beauty,Shampoo,1,648.0,0.0,106.09,UPI
+O10270,2025-05-30,C1234,Customer_234,Nashik,Furniture,Table,5,56463.25,0.05,10058.53,Cash
+O11380,2025-05-30,C1240,Customer_240,Pune,Electronics,Headphones,3,21252.0,0.0,3412.63,UPI
+O10758,2025-05-30,C1243,Customer_243,Nagpur,Clothing,Kurta,5,13468.25,0.15,1517.87,Debit Card
+O10494,2025-05-31,C1146,Customer_146,Pune,Clothing,Kurta,2,1341.0,0.1,241.98,Net Banking
+O11406,2025-05-31,C1070,Customer_70,Nagpur,Clothing,Shoes,3,8156.7,0.1,513.29,UPI
+O11339,2025-05-31,C1050,Customer_50,Nagpur,Electronics,Keyboard,1,6007.5,0.1,454.96,UPI
+O10648,2025-05-31,C1071,Customer_71,Mumbai,Grocery,Spices,1,683.1,0.1,79.57,Cash
+O10781,2025-06-01,C1186,Customer_186,Nagpur,Clothing,Jacket,2,5621.4,0.1,1251.69,UPI
+O11308,2025-06-01,C1048,Customer_48,Nashik,Beauty,Moisturizer,1,1272.8,0.2,132.64,Net Banking
+O10973,2025-06-01,C1021,Customer_21,Pune,Beauty,Face Wash,4,1951.2,0.1,183.28,Net Banking
+O10985,2025-06-02,C1090,Customer_90,Pune,Electronics,Mouse,2,1769.7,0.15,281.38,Credit Card
+O11272,2025-06-02,C1059,Customer_59,Thane,Beauty,Shampoo,4,7320.2,0.15,1722.24,UPI
+O11430,2025-06-02,C1182,Customer_182,Pune,Electronics,USB Cable,5,28665.0,0.1,4715.82,UPI
+O10385,2025-06-02,C1040,Customer_40,Aurangabad,Grocery,Spices,2,1489.6,0.05,121.5,Credit Card
+O11038,2025-06-02,C1091,Customer_91,Thane,Grocery,Tea,1,331.0,0.0,62.98,Debit Card
+O10573,2025-06-02,C1189,Customer_189,Mumbai,Clothing,Kurta,5,7569.0,0.1,577.41,Debit Card
+O11474,2025-06-03,C1116,Customer_116,Thane,Beauty,Lip Balm,2,3043.2,0.2,363.5,Cash
+O10662,2025-06-03,C1169,Customer_169,Thane,Electronics,Keyboard,2,3140.8,0.2,212.84,Net Banking
+O10054,2025-06-03,C1036,Customer_36,Thane,Grocery,Rice,2,1305.6,0.15,185.57,UPI
+O10556,2025-06-03,C1138,Customer_138,Thane,Electronics,Keyboard,1,2085.0,0.0,266.62,UPI
+O10219,2025-06-03,C1210,Customer_210,Pune,Furniture,Table,1,8290.65,0.05,558.92,UPI
+O11190,2025-06-03,C1232,Customer_232,Nashik,Grocery,Tea,3,847.2,0.2,22.22,UPI
+O10660,2025-06-04,C1173,Customer_173,Aurangabad,Electronics,USB Cable,4,24658.2,0.05,3180.6,Debit Card
+O11069,2025-06-04,C1070,Customer_70,Mumbai,Clothing,Jeans,4,10684.8,0.1,1003.1,Credit Card
+O10238,2025-06-04,C1101,Customer_101,Nashik,Furniture,Office Desk,2,7426.8,0.1,1645.62,Credit Card
+O10294,2025-06-04,C1168,Customer_168,Aurangabad,Clothing,Kurta,3,3675.0,0.0,928.3,Cash
+O11383,2025-06-04,C1241,Customer_241,Nashik,Furniture,Bookshelf,1,7778.7,0.1,1833.55,Credit Card
+O11273,2025-06-05,C1171,Customer_171,Pune,Electronics,Headphones,3,10018.95,0.15,1181.79,Debit Card
+O10007,2025-06-06,C1249,Customer_249,Aurangabad,Beauty,Lip Balm,2,1961.6,0.2,314.58,UPI
+O10869,2025-06-06,C1038,Customer_38,Pune,Furniture,Bookshelf,4,40494.0,0.15,9607.7,Debit Card
+O11244,2025-06-06,C1108,Customer_108,Nashik,Grocery,Spices,2,619.4,0.05,58.03,Net Banking
+O10129,2025-06-06,C1025,Customer_25,Nagpur,Grocery,Tea,5,3762.0,0.1,587.68,Credit Card
+O10546,2025-06-06,C1172,Customer_172,Mumbai,Grocery,Spices,2,1528.0,0.0,198.75,Credit Card
+O11020,2025-06-07,C1105,Customer_105,Nashik,Electronics,Keyboard,1,909.0,0.1,90.93,Credit Card
+O10909,2025-06-07,C1200,Customer_200,Thane,Furniture,Table,4,39438.0,0.1,4166.46,UPI
+O11145,2025-06-07,C1206,Customer_206,Pune,Electronics,Keyboard,2,2144.0,0.0,561.52,Debit Card
+O10091,2025-06-07,C1236,Customer_236,Pune,Beauty,Shampoo,1,538.0,0.0,54.93,UPI
+O10130,2025-06-08,C1144,Customer_144,Nashik,Electronics,Mouse,3,13791.0,0.0,3473.72,Credit Card
+O11368,2025-06-09,C1032,Customer_32,Nashik,Electronics,Mouse,5,18202.5,0.1,4386.03,Debit Card
+O11130,2025-06-09,C1087,Customer_87,Nagpur,Beauty,Moisturizer,1,231.0,0.0,55.58,Debit Card
+O11325,2025-06-09,C1114,Customer_114,Aurangabad,Electronics,USB Cable,2,10966.0,0.0,1362.57,Net Banking
+O10827,2025-06-09,C1057,Customer_57,Aurangabad,Electronics,USB Cable,4,14156.0,0.0,1216.12,Cash
+O10652,2025-06-09,C1018,Customer_18,Nagpur,Furniture,Table,3,23404.2,0.05,4299.08,Credit Card
+O11341,2025-06-09,C1137,Customer_137,Nagpur,Electronics,Headphones,5,28005.0,0.0,4941.27,UPI
+O10946,2025-06-10,C1111,Customer_111,Thane,Furniture,Table,3,2944.05,0.05,335.71,Net Banking
+O10197,2025-06-10,C1250,Customer_250,Nagpur,Grocery,Rice,1,948.6,0.1,189.75,UPI
+O11116,2025-06-10,C1172,Customer_172,Nagpur,Furniture,Lamp,5,24025.5,0.1,3125.89,UPI
+O11006,2025-06-10,C1062,Customer_62,Aurangabad,Clothing,T-Shirt,2,3626.0,0.0,875.72,Credit Card
+O11253,2025-06-10,C1032,Customer_32,Nashik,Electronics,Power Bank,2,6904.8,0.1,1510.67,Credit Card
+O10492,2025-06-10,C1211,Customer_211,Mumbai,Furniture,Table,5,24385.5,0.1,4139.39,Credit Card
+O10828,2025-06-10,C1168,Customer_168,Pune,Clothing,T-Shirt,1,447.1,0.15,94.56,UPI
+O11470,2025-06-11,C1018,Customer_18,Pune,Clothing,Jeans,5,13783.5,0.1,1817.99,Cash
+O10247,2025-06-11,C1016,Customer_16,Thane,Grocery,Spices,3,2285.7,0.05,509.85,Credit Card
+O10803,2025-06-12,C1101,Customer_101,Mumbai,Grocery,Cooking Oil,3,1866.75,0.05,405.0,Credit Card
+O10947,2025-06-12,C1117,Customer_117,Aurangabad,Electronics,Mouse,2,4998.0,0.0,672.41,Debit Card
+O10314,2025-06-12,C1034,Customer_34,Nagpur,Electronics,Mouse,5,7980.0,0.0,2141.09,Cash
+O10647,2025-06-12,C1188,Customer_188,Pune,Beauty,Face Wash,5,8304.5,0.15,743.23,UPI
+O10019,2025-06-12,C1164,Customer_164,Aurangabad,Beauty,Sunscreen,5,11750.0,0.0,1657.61,UPI
+O11467,2025-06-12,C1102,Customer_102,Mumbai,Grocery,Tea,1,1066.0,0.0,186.58,UPI
+O10791,2025-06-12,C1208,Customer_208,Thane,Furniture,Chair,3,6483.0,0.0,1314.99,Debit Card
+O11238,2025-06-12,C1064,Customer_64,Thane,Grocery,Rice,5,2547.0,0.1,422.14,UPI
+O10641,2025-06-13,C1157,Customer_157,Nashik,Electronics,Keyboard,1,6870.6,0.1,921.32,UPI
+O10699,2025-06-13,C1022,Customer_22,Thane,Beauty,Lip Balm,3,1158.3,0.1,114.47,UPI
+O10894,2025-06-14,C1155,Customer_155,Aurangabad,Clothing,T-Shirt,5,6234.75,0.15,922.99,UPI
+O11144,2025-06-14,C1136,Customer_136,Thane,Electronics,USB Cable,5,23705.0,0.0,6387.2,UPI
+O11370,2025-06-14,C1005,Customer_5,Nagpur,Grocery,Rice,2,131.4,0.1,25.25,UPI
+O10683,2025-06-14,C1122,Customer_122,Aurangabad,Furniture,Office Desk,3,16718.4,0.1,784.94,Credit Card
+O10577,2025-06-14,C1191,Customer_191,Mumbai,Grocery,Biscuits,4,3070.2,0.15,654.89,Net Banking
+O10654,2025-06-14,C1051,Customer_51,Pune,Beauty,Shampoo,1,2495.0,0.0,617.04,Credit Card
+O11469,2025-06-14,C1039,Customer_39,Aurangabad,Furniture,Chair,5,14135.0,0.0,2434.07,Credit Card
+O10462,2025-06-14,C1070,Customer_70,Nashik,Grocery,Tea,4,2764.0,0.0,577.07,Debit Card
+O11041,2025-06-15,C1153,Customer_153,Aurangabad,Clothing,Kurta,5,15075.0,0.1,1816.57,UPI
+O10436,2025-06-15,C1078,Customer_78,Aurangabad,Electronics,USB Cable,5,6816.0,0.2,402.42,UPI
+O10472,2025-06-15,C1029,Customer_29,Thane,Grocery,Biscuits,1,508.3,0.15,30.26,Net Banking
+O10453,2025-06-15,C1133,Customer_133,Nagpur,Clothing,Kurta,3,3777.0,0.0,503.68,Cash
+O10736,2025-06-15,C1024,Customer_24,Thane,Beauty,Shampoo,1,2155.5,0.1,138.39,Debit Card
+O11394,2025-06-15,C1231,Customer_231,Thane,Furniture,Bookshelf,2,3017.5,0.15,543.69,UPI
+O10320,2025-06-15,C1052,Customer_52,Mumbai,Electronics,Keyboard,2,11510.2,0.05,2635.88,UPI
+O11054,2025-06-16,C1057,Customer_57,Aurangabad,Electronics,Power Bank,5,7578.0,0.1,806.62,Debit Card
+O10549,2025-06-16,C1153,Customer_153,Nagpur,Furniture,Lamp,5,11245.5,0.1,1330.11,Credit Card
+O10173,2025-06-16,C1098,Customer_98,Thane,Clothing,Shoes,2,4738.0,0.0,1195.86,UPI
+O11234,2025-06-16,C1077,Customer_77,Nagpur,Electronics,Power Bank,3,6790.5,0.1,686.07,Credit Card
+O11429,2025-06-16,C1220,Customer_220,Mumbai,Grocery,Spices,3,3052.35,0.05,811.38,UPI
+O11357,2025-06-17,C1063,Customer_63,Aurangabad,Grocery,Cooking Oil,4,1839.6,0.1,354.02,Cash
+O11454,2025-06-17,C1087,Customer_87,Pune,Electronics,Mouse,1,5043.0,0.0,410.0,UPI
+O11355,2025-06-17,C1191,Customer_191,Mumbai,Clothing,Jacket,1,3186.9,0.1,195.59,Debit Card
+O11199,2025-06-17,C1103,Customer_103,Aurangabad,Grocery,Cooking Oil,4,3146.4,0.05,324.6,UPI
+O10800,2025-06-17,C1134,Customer_134,Thane,Furniture,Bookshelf,4,33972.0,0.05,7664.04,Debit Card
+O11153,2025-06-18,C1164,Customer_164,Nashik,Beauty,Sunscreen,4,5320.0,0.05,802.59,Debit Card
+O10422,2025-06-18,C1149,Customer_149,Pune,Grocery,Rice,2,833.6,0.2,121.01,Debit Card
+O10491,2025-06-18,C1207,Customer_207,Nashik,Electronics,Headphones,3,19899.0,0.1,1154.92,Credit Card
+O10003,2025-06-19,C1088,Customer_88,Nagpur,Grocery,Cooking Oil,5,2417.75,0.05,301.32,Net Banking
+O11204,2025-06-19,C1105,Customer_105,Aurangabad,Furniture,Bookshelf,2,2628.2,0.15,215.89,UPI
+O10089,2025-06-19,C1108,Customer_108,Pune,Clothing,T-Shirt,5,14980.5,0.1,1664.39,UPI
+O11087,2025-06-19,C1033,Customer_33,Thane,Clothing,Jacket,5,15652.0,0.2,807.5,UPI
+O10873,2025-06-20,C1083,Customer_83,Aurangabad,Electronics,Headphones,4,21474.0,0.1,4498.83,UPI
+O10352,2025-06-20,C1188,Customer_188,Aurangabad,Electronics,Headphones,4,29909.8,0.05,8090.95,Debit Card
+O10088,2025-06-20,C1222,Customer_222,Pune,Electronics,Headphones,3,13491.9,0.1,1936.26,Debit Card
+O11048,2025-06-20,C1165,Customer_165,Aurangabad,Electronics,USB Cable,5,31775.0,0.0,7403.98,Net Banking
+O10906,2025-06-21,C1083,Customer_83,Mumbai,Grocery,Tea,3,1561.8,0.05,292.69,UPI
+O10983,2025-06-21,C1174,Customer_174,Nagpur,Beauty,Sunscreen,4,6732.8,0.2,537.15,UPI
+O10727,2025-06-21,C1200,Customer_200,Nagpur,Electronics,USB Cable,5,4536.0,0.1,868.56,Debit Card
+O11365,2025-06-21,C1190,Customer_190,Thane,Electronics,Power Bank,5,9685.0,0.0,1605.76,UPI
+O11081,2025-06-22,C1002,Customer_2,Thane,Electronics,Headphones,1,2791.2,0.2,558.45,
+O11173,2025-06-22,C1015,Customer_15,Mumbai,Clothing,T-Shirt,2,4945.3,0.15,647.39,UPI
+O10626,2025-06-22,C1121,Customer_121,Pune,Electronics,Mouse,2,9412.2,0.1,919.57,Debit Card
+O10934,2025-06-22,C1017,Customer_17,Mumbai,Electronics,Mouse,2,2726.5,0.05,570.11,UPI
+O11191,2025-06-22,C1141,Customer_141,Pune,Electronics,Keyboard,1,1866.6,0.15,306.36,Debit Card
+O10081,2025-06-22,C1165,Customer_165,Nashik,Grocery,Cooking Oil,3,205.2,0.1,35.25,Credit Card
+O10414,2025-06-23,C1148,Customer_148,Nagpur,Clothing,Jacket,3,1362.0,0.0,241.72,Debit Card
+O10922,2025-06-23,C1014,Customer_14,Nashik,Grocery,Cooking Oil,5,3230.0,0.15,797.3,UPI
+O10372,2025-06-24,C1249,Customer_249,Nagpur,Electronics,Headphones,2,5897.3,0.15,1041.47,UPI
+O10132,2025-06-24,C1170,Customer_170,Nashik,Beauty,Face Wash,3,796.5,0.1,114.39,Debit Card
+O10872,2025-06-24,C1191,Customer_191,Thane,Clothing,Shoes,1,2515.0,0.0,227.4,Cash
+O10463,2025-06-25,C1022,Customer_22,Nagpur,Grocery,Spices,3,1266.0,0.0,239.38,Cash
+O11282,2025-06-25,C1233,Customer_233,Aurangabad,Grocery,Rice,3,1948.2,0.15,389.4,Debit Card
+O10981,2025-06-25,C1154,Customer_154,Thane,Furniture,Lamp,1,8720.0,0.0,1974.38,Debit Card
+O10457,2025-06-25,C1211,Customer_211,Thane,Furniture,Table,3,33521.7,0.05,5308.04,UPI
+O11138,2025-06-25,C1060,Customer_60,Nashik,Clothing,Jeans,4,1272.0,0.0,323.86,Credit Card
+O10688,2025-06-25,C1164,Customer_164,Nagpur,Furniture,Table,5,56560.0,0.0,6600.08,UPI
+O11257,2025-06-25,C1034,Customer_34,Nagpur,Furniture,Chair,4,14456.0,0.0,1864.65,UPI
+O10529,2025-06-26,C1006,Customer_6,Nashik,Clothing,T-Shirt,2,2878.2,0.1,329.36,Net Banking
+O10045,2025-06-26,C1109,Customer_109,Aurangabad,Electronics,Keyboard,5,22360.5,0.1,2840.11,UPI
+O10698,2025-06-26,C1210,Customer_210,Thane,Clothing,Jeans,2,4890.6,0.05,925.59,Credit Card
+O10892,2025-06-27,C1048,Customer_48,Nashik,Furniture,Bookshelf,2,10945.8,0.1,1134.41,Net Banking
+O10432,2025-06-27,C1218,Customer_218,Pune,Clothing,Kurta,5,15650.0,0.0,3503.2,Credit Card
+O10691,2025-06-27,C1202,Customer_202,Nashik,Clothing,Kurta,4,4732.8,0.15,1078.03,UPI
+O10846,2025-06-27,C1004,Customer_4,Mumbai,Clothing,Kurta,5,8749.5,0.05,1659.66,Cash
+O10171,2025-06-27,C1082,Customer_82,Aurangabad,Electronics,Mouse,5,34321.5,0.1,4551.7,UPI
+O11478,2025-06-27,C1175,Customer_175,Thane,Electronics,Mouse,4,22202.0,0.15,3546.4,UPI
+O10144,2025-06-27,C1043,Customer_43,Aurangabad,Clothing,Kurta,3,7902.0,0.0,966.82,Debit Card
+O10071,2025-06-28,C1035,Customer_35,Thane,Furniture,Chair,3,31674.9,0.05,3575.99,UPI
+O10960,2025-06-28,C1210,Customer_210,Thane,Grocery,Tea,4,3080.0,0.0,728.79,UPI
+O10387,2025-06-28,C1217,Customer_217,Pune,Furniture,Bookshelf,3,20114.4,0.15,4628.87,UPI
+O10403,2025-06-28,C1195,Customer_195,Nashik,Clothing,Jacket,1,1534.25,0.15,251.76,UPI
+O10210,2025-06-28,C1236,Customer_236,Aurangabad,Grocery,Cooking Oil,3,1231.2,0.1,187.04,Net Banking
+O10389,2025-06-28,C1026,Customer_26,Nagpur,Electronics,Mouse,5,8131.5,0.1,758.29,UPI
+O10788,2025-06-29,C1118,Customer_118,Nashik,Electronics,Mouse,4,16953.6,0.2,3056.48,Credit Card
+O11132,2025-06-29,C1236,Customer_236,Aurangabad,Electronics,Headphones,4,11590.0,0.05,1845.07,UPI
+O10501,2025-06-29,C1174,Customer_174,Aurangabad,Electronics,USB Cable,3,1590.0,0.0,317.8,Net Banking
+O10750,2025-06-29,C1050,Customer_50,Pune,Clothing,Jacket,4,6076.8,0.2,1174.02,UPI
+O11488,2025-06-29,C1024,Customer_24,Pune,Beauty,Face Wash,2,3818.0,0.0,421.55,UPI
+O11492,2025-06-29,C1075,Customer_75,Aurangabad,Electronics,Power Bank,1,590.9,0.05,62.66,UPI
+O10530,2025-06-29,C1190,Customer_190,Thane,Clothing,Shoes,4,11939.2,0.2,2134.19,Cash
+O11344,2025-06-29,C1056,Customer_56,Nagpur,Clothing,Kurta,4,7480.0,0.15,247.84,Credit Card
+O10106,2025-06-30,C1208,Customer_208,Nagpur,Clothing,Kurta,3,5049.0,0.15,963.95,Net Banking
+O10339,2025-06-30,C1077,Customer_77,Pune,Beauty,Shampoo,3,3596.4,0.1,835.92,Credit Card
+O11479,2025-06-30,C1235,Customer_235,Nashik,Furniture,Office Desk,4,18348.8,0.2,3835.87,Credit Card
+O10231,2025-06-30,C1143,Customer_143,Nagpur,Clothing,T-Shirt,1,1201.05,0.15,202.68,UPI
+O11418,2025-06-30,C1166,Customer_166,Nagpur,Electronics,USB Cable,4,17077.2,0.05,1506.84,Debit Card
+O10265,2025-07-01,C1091,Customer_91,Aurangabad,Clothing,Jacket,3,8283.6,0.1,922.81,Debit Card
+O11501,2025-07-01,C1074,Customer_74,Mumbai,Furniture,Bookshelf,4,30088.0,0.0,4276.69,UPI
+O10841,2025-07-01,C1231,Customer_231,Thane,Electronics,Headphones,1,6560.7,0.05,1368.75,UPI
+O10769,2025-07-01,C1112,Customer_112,Mumbai,Furniture,Bookshelf,2,5427.0,0.1,901.4,Net Banking
+O10839,2025-07-02,C1080,Customer_80,Aurangabad,Beauty,Moisturizer,2,1259.2,0.2,161.52,Debit Card
+O10834,2025-07-02,C1163,Customer_163,Nagpur,Furniture,Table,1,3939.2,0.2,475.9,UPI
+O11283,2025-07-02,C1209,Customer_209,Mumbai,Grocery,Spices,2,1652.4,0.15,236.07,UPI
+O10958,2025-07-02,C1129,Customer_129,Pune,Beauty,Sunscreen,1,318.25,0.05,53.1,Net Banking
+O10051,2025-07-03,C1235,Customer_235,Nashik,Clothing,Jacket,3,3180.0,0.0,662.0,Net Banking
+O10319,2025-07-03,C1076,Customer_76,Pune,Beauty,Lip Balm,4,5155.2,0.2,325.53,UPI
+O11125,2025-07-03,C1110,Customer_110,Nashik,Electronics,Keyboard,2,8228.0,0.15,1825.65,UPI
+O10826,2025-07-04,C1186,Customer_186,Thane,Clothing,Jeans,1,2302.8,0.05,222.62,Net Banking
+O10396,2025-07-04,C1132,Customer_132,Pune,Clothing,Jeans,3,3894.0,0.0,470.58,UPI
+O11320,2025-07-05,C1179,Customer_179,Aurangabad,Clothing,Shoes,3,8265.0,0.0,715.09,UPI
+O10528,2025-07-05,C1096,Customer_96,Aurangabad,Clothing,T-Shirt,5,11005.0,0.0,2934.84,UPI
+O10799,2025-07-05,C1168,Customer_168,Thane,Clothing,Jeans,2,6166.8,0.1,1310.74,UPI
+O10576,2025-07-05,C1175,Customer_175,Pune,Beauty,Sunscreen,2,4628.4,0.05,433.56,Credit Card
+O11097,2025-07-05,C1134,Customer_134,Pune,Beauty,Sunscreen,2,3124.8,0.1,672.19,Credit Card
+O11068,2025-07-05,C1005,Customer_5,Thane,Beauty,Sunscreen,1,1196.0,0.0,300.09,UPI
+O11236,2025-07-06,C1073,Customer_73,Pune,Grocery,Rice,4,3100.8,0.05,460.3,UPI
+O10391,2025-07-06,C1208,Customer_208,Nashik,Grocery,Biscuits,5,4014.0,0.1,537.08,Credit Card
+O11373,2025-07-06,C1231,Customer_231,Pune,Electronics,Power Bank,2,12028.9,0.05,2812.74,Net Banking
+O11139,2025-07-06,C1248,Customer_248,Nagpur,Furniture,Lamp,1,9807.0,0.0,815.17,Credit Card
+O10903,2025-07-08,C1096,Customer_96,Nashik,Beauty,Moisturizer,2,3506.4,0.1,864.61,Cash
+O11169,2025-07-08,C1166,Customer_166,Mumbai,Furniture,Chair,2,12884.0,0.0,3142.25,UPI
+O10507,2025-07-08,C1186,Customer_186,Thane,Clothing,Kurta,1,3170.5,0.15,406.47,Credit Card
+O11451,2025-07-08,C1189,Customer_189,Thane,Electronics,Keyboard,3,10581.3,0.1,904.52,Debit Card
+O10614,2025-07-08,C1173,Customer_173,Mumbai,Grocery,Cooking Oil,2,1742.3,0.05,247.77,Debit Card
+O11465,2025-07-09,C1202,Customer_202,Aurangabad,Grocery,Cooking Oil,2,514.9,0.05,44.44,UPI
+O11120,2025-07-09,C1150,Customer_150,Nashik,Electronics,Power Bank,1,2062.45,0.05,346.24,UPI
+O10936,2025-07-09,C1227,Customer_227,Thane,Electronics,Power Bank,5,26639.0,0.15,3778.48,Cash
+O11030,2025-07-09,C1216,Customer_216,Nagpur,Grocery,Rice,3,2342.7,0.05,281.93,Debit Card
+O10968,2025-07-09,C1186,Customer_186,Aurangabad,Electronics,Power Bank,2,10490.0,0.0,1143.6,Cash
+O10298,2025-07-09,C1049,Customer_49,Aurangabad,Furniture,Lamp,2,5011.6,0.15,903.68,Credit Card
+O11134,2025-07-10,C1118,Customer_118,Nashik,Grocery,Tea,1,910.0,0.0,158.79,UPI
+O10842,2025-07-10,C1081,Customer_81,Pune,Furniture,Bookshelf,4,4803.2,0.05,1241.92,UPI
+O11391,2025-07-11,C1162,Customer_162,Nashik,Electronics,Keyboard,1,6618.65,0.05,1109.05,Debit Card
+O10034,2025-07-11,C1105,Customer_105,Mumbai,Clothing,Jeans,5,13784.0,0.2,1966.36,Net Banking
+O10195,2025-07-11,C1126,Customer_126,Mumbai,Furniture,Lamp,3,13892.4,0.15,2383.46,UPI
+O10124,2025-07-11,C1072,Customer_72,Thane,Grocery,Biscuits,5,5067.0,0.1,666.46,UPI
+O10933,2025-07-11,C1031,Customer_31,Aurangabad,Clothing,T-Shirt,5,3555.0,0.0,311.73,UPI
+O10631,2025-07-11,C1071,Customer_71,Thane,Grocery,Spices,4,774.0,0.1,61.68,UPI
+O11447,2025-07-12,C1225,Customer_225,Nagpur,Beauty,Shampoo,2,740.0,0.0,63.66,UPI
+O10038,2025-07-13,C1235,Customer_235,Aurangabad,Grocery,Biscuits,5,2705.0,0.0,430.99,Credit Card
+O11384,2025-07-14,C1035,Customer_35,Mumbai,Electronics,Headphones,1,5563.2,0.05,1169.22,UPI
+O10498,2025-07-14,C1233,Customer_233,Pune,Electronics,Mouse,2,8128.8,0.1,1846.5,Cash
+O10440,2025-07-14,C1215,Customer_215,Thane,Electronics,Headphones,3,18325.5,0.05,2999.17,Debit Card
+O10148,2025-07-15,C1173,Customer_173,Pune,Electronics,Keyboard,5,15053.5,0.15,940.38,UPI
+O11260,2025-07-15,C1226,Customer_226,Pune,Electronics,USB Cable,1,4184.1,0.1,745.17,Debit Card
+O11242,2025-07-15,C1093,Customer_93,Thane,Beauty,Sunscreen,3,405.0,0.1,26.33,UPI
+O10423,2025-07-16,C1145,Customer_145,Mumbai,Grocery,Tea,2,1073.5,0.05,199.93,Net Banking
+O10711,2025-07-16,C1043,Customer_43,Thane,Grocery,Rice,4,1171.2,0.2,199.52,Cash
+O10598,2025-07-17,C1015,Customer_15,Thane,Grocery,Rice,3,1763.1,0.1,102.61,UPI
+O10064,2025-07-17,C1125,Customer_125,Thane,Furniture,Chair,2,5385.6,0.1,1259.21,UPI
+O10166,2025-07-17,C1103,Customer_103,Nashik,Clothing,Shoes,3,5688.0,0.0,482.56,Net Banking
+O11055,2025-07-17,C1157,Customer_157,Thane,Beauty,Lip Balm,1,1847.0,0.0,272.22,Net Banking
+O10714,2025-07-17,C1170,Customer_170,Mumbai,Clothing,Shoes,4,12316.0,0.0,1676.72,UPI
+O10461,2025-07-18,C1106,Customer_106,Nashik,Grocery,Tea,1,888.0,0.0,186.92,Credit Card
+O10317,2025-07-19,C1047,Customer_47,Mumbai,Electronics,Headphones,3,2932.65,0.05,513.77,Cash
+O10452,2025-07-19,C1177,Customer_177,Mumbai,Clothing,Kurta,4,6847.6,0.05,977.33,Net Banking
+O11220,2025-07-19,C1128,Customer_128,Aurangabad,Electronics,Mouse,2,7874.0,0.0,1221.09,Net Banking
+O11061,2025-07-19,C1015,Customer_15,Thane,Clothing,Jacket,1,2246.0,0.0,581.58,UPI
+O11029,2025-07-19,C1057,Customer_57,Nagpur,Furniture,Office Desk,3,11853.15,0.05,2354.26,UPI
+O11411,2025-07-20,C1203,Customer_203,Nagpur,Electronics,Mouse,4,31628.0,0.0,4693.71,Debit Card
+O11314,2025-07-20,C1011,Customer_11,Mumbai,Grocery,Spices,2,1744.0,0.0,452.64,Net Banking
+O10930,2025-07-20,C1112,Customer_112,Thane,Clothing,Jeans,2,2710.8,0.1,448.65,Debit Card
+O11073,2025-07-20,C1031,Customer_31,Pune,Clothing,Kurta,4,3434.4,0.1,763.9,UPI
+O10043,2025-07-20,C1117,Customer_117,Nashik,Furniture,Office Desk,1,4519.0,0.0,771.16,Credit Card
+O10222,2025-07-20,C1183,Customer_183,Aurangabad,Electronics,Power Bank,4,17952.0,0.0,3863.66,Credit Card
+O10659,2025-07-20,C1193,Customer_193,Aurangabad,Beauty,Face Wash,3,6657.6,0.05,1347.2,Credit Card
+O10747,2025-07-20,C1093,Customer_93,Mumbai,Electronics,Mouse,2,15067.0,0.05,3428.81,UPI
+O11241,2025-07-21,C1220,Customer_220,Pune,Beauty,Sunscreen,5,2415.0,0.0,425.89,UPI
+O11223,2025-07-21,C1068,Customer_68,Thane,Clothing,Jeans,2,1226.0,0.0,265.49,Net Banking
+O10868,2025-07-21,C1244,Customer_244,Thane,Furniture,Office Desk,3,15641.1,0.1,1726.02,UPI
+O10895,2025-07-21,C1084,Customer_84,Pune,Electronics,Power Bank,1,1464.3,0.1,150.6,Debit Card
+O11468,2025-07-21,C1067,Customer_67,Aurangabad,Grocery,Spices,2,208.8,0.1,46.69,Net Banking
+O11334,2025-07-21,C1131,Customer_131,Nagpur,Beauty,Moisturizer,5,10025.0,0.0,964.57,Cash
+O11193,2025-07-21,C1050,Customer_50,Nashik,Grocery,Tea,5,3109.5,0.1,281.31,Debit Card
+O11293,2025-07-21,C1023,Customer_23,Nashik,Clothing,T-Shirt,1,3972.0,0.0,866.38,Cash
+O11007,2025-07-21,C1053,Customer_53,Nashik,Clothing,T-Shirt,3,5783.4,0.1,571.16,Debit Card
+O10555,2025-07-22,C1169,Customer_169,Aurangabad,Clothing,T-Shirt,3,9784.8,0.1,1983.18,Net Banking
+O11225,2025-07-22,C1071,Customer_71,Pune,Electronics,Mouse,5,23323.5,0.1,3208.32,Cash
+O10561,2025-07-23,C1110,Customer_110,Pune,Grocery,Rice,5,2025.0,0.0,255.99,Cash
+O11203,2025-07-23,C1015,Customer_15,Mumbai,Grocery,Cooking Oil,4,3472.0,0.0,619.52,Debit Card
+O10119,2025-07-23,C1105,Customer_105,Aurangabad,Clothing,Kurta,4,10868.0,0.05,2065.36,Cash
+O10559,2025-07-23,C1179,Customer_179,Pune,Electronics,Power Bank,5,35244.0,0.1,2246.62,Cash
+O10218,2025-07-24,C1228,Customer_228,Mumbai,Clothing,Kurta,5,14386.25,0.15,2192.39,Debit Card
+O11441,2025-07-24,C1142,Customer_142,Nashik,Grocery,Cooking Oil,5,4309.5,0.15,874.7,Credit Card
+O10347,2025-07-25,C1148,Customer_148,Thane,Beauty,Moisturizer,4,4233.2,0.05,396.36,Debit Card
+O10523,2025-07-25,C1116,Customer_116,Nashik,Electronics,Keyboard,4,12996.0,0.1,2282.7,Net Banking
+O11456,2025-07-25,C1019,Customer_19,Nagpur,Beauty,Lip Balm,1,1888.0,0.0,227.5,UPI
+O10141,2025-07-25,C1035,Customer_35,Nagpur,Grocery,Cooking Oil,1,1083.0,0.05,81.81,Credit Card
+O11322,2025-07-25,C1048,Customer_48,Nagpur,Electronics,USB Cable,2,9138.0,0.0,2389.11,UPI
+O10005,2025-07-25,C1014,Customer_14,Nashik,Grocery,Rice,4,564.0,0.0,100.98,UPI
+O10661,2025-07-26,C1225,Customer_225,Pune,Electronics,USB Cable,1,7352.0,0.0,1337.71,Debit Card
+O10402,2025-07-26,C1203,Customer_203,Thane,Beauty,Lip Balm,2,4268.0,0.0,595.87,Net Banking
+O10275,2025-07-26,C1013,Customer_13,Aurangabad,Furniture,Chair,1,1454.4,0.1,324.33,Debit Card
+O10875,2025-07-27,C1173,Customer_173,Nashik,Clothing,Jacket,1,1721.4,0.05,271.93,Credit Card
+O10961,2025-07-27,C1108,Customer_108,Aurangabad,Clothing,Kurta,4,1416.0,0.0,133.97,Net Banking
+O10228,2025-07-27,C1027,Customer_27,Mumbai,Clothing,Jeans,2,6184.0,0.0,1288.57,Debit Card
+O10756,2025-07-28,C1053,Customer_53,Mumbai,Grocery,Biscuits,5,2144.0,0.2,190.0,Credit Card
+O11352,2025-07-28,C1200,Customer_200,Nashik,Beauty,Sunscreen,1,1464.55,0.15,320.32,Credit Card
+O11259,2025-07-28,C1231,Customer_231,Mumbai,Furniture,Bookshelf,4,37980.0,0.1,5803.16,Credit Card
+O10988,2025-07-28,C1023,Customer_23,Nagpur,Grocery,Spices,4,464.0,0.0,119.38,Credit Card
+O11032,2025-07-28,C1171,Customer_171,Mumbai,Electronics,Mouse,1,3258.0,0.0,430.45,Debit Card
+O11178,2025-07-28,C1033,Customer_33,Thane,Grocery,Tea,2,2228.7,0.05,246.97,Credit Card
+O11453,2025-07-28,C1090,Customer_90,Pune,Electronics,Headphones,3,5397.3,0.1,1331.59,Credit Card
+O10192,2025-07-29,C1076,Customer_76,Nashik,Clothing,Kurta,1,1485.0,0.0,239.67,UPI
+O10233,2025-07-29,C1052,Customer_52,Thane,Electronics,Keyboard,5,13972.0,0.2,1914.66,Credit Card
+O10639,2025-07-29,C1073,Customer_73,Nagpur,Grocery,Tea,5,4084.25,0.15,585.22,Credit Card
+O10467,2025-07-29,C1091,Customer_91,Thane,Electronics,Mouse,3,7609.5,0.05,584.92,Debit Card
+O11201,2025-07-29,C1152,Customer_152,Nashik,Clothing,Kurta,2,6716.7,0.15,1091.74,UPI
+O10306,2025-07-29,C1023,Customer_23,Nashik,Furniture,Bookshelf,4,6575.6,0.15,485.15,Debit Card
+O11486,2025-07-29,C1141,Customer_141,Thane,Clothing,Jacket,1,1552.1,0.15,271.2,Net Banking
+O11473,2025-07-29,C1080,Customer_80,Nagpur,Furniture,Lamp,1,7536.1,0.15,1470.01,Net Banking
+O10722,2025-07-29,C1035,Customer_35,Thane,Beauty,Moisturizer,2,4294.0,0.0,490.98,UPI
+O10515,2025-07-30,C1227,Customer_227,Thane,Electronics,USB Cable,3,12093.0,0.0,2765.31,Credit Card
+O10784,2025-07-30,C1101,Customer_101,Pune,Grocery,Rice,3,1101.6,0.1,88.43,UPI
+O10963,2025-07-30,C1147,Customer_147,Nagpur,Electronics,USB Cable,5,3391.5,0.15,474.4,Cash
+O11154,2025-07-30,C1193,Customer_193,Aurangabad,Clothing,Jacket,4,11973.6,0.1,1407.96,Debit Card
+O11174,2025-07-30,C1203,Customer_203,Pune,Furniture,Chair,2,2514.3,0.15,286.47,Credit Card
+O10262,2025-07-31,C1153,Customer_153,Aurangabad,Clothing,Kurta,4,1339.2,0.1,251.36,UPI
+O11243,2025-07-31,C1244,Customer_244,Aurangabad,Electronics,Mouse,2,6640.2,0.15,575.34,Credit Card
+O11126,2025-07-31,C1068,Customer_68,Aurangabad,Clothing,Shoes,4,2212.0,0.0,555.05,UPI
+O11425,2025-07-31,C1029,Customer_29,Pune,Electronics,Keyboard,4,23889.6,0.1,3712.48,Cash
+O10830,2025-07-31,C1053,Customer_53,Mumbai,Electronics,Mouse,3,6671.85,0.05,807.96,Debit Card
+O10424,2025-07-31,C1081,Customer_81,Nagpur,Grocery,Spices,2,1793.6,0.05,312.78,UPI
+O10865,2025-08-01,C1132,Customer_132,Nagpur,Grocery,Biscuits,5,4645.0,0.0,1138.22,Credit Card
+O10155,2025-08-01,C1017,Customer_17,Nagpur,Beauty,Face Wash,2,4177.8,0.1,1039.44,UPI
+O10147,2025-08-01,C1183,Customer_183,Aurangabad,Furniture,Bookshelf,5,15465.0,0.0,1274.69,Cash
+O10375,2025-08-02,C1168,Customer_168,Aurangabad,Clothing,Shoes,4,8502.4,0.2,195.63,Credit Card
+O10373,2025-08-02,C1114,Customer_114,Thane,Clothing,Jacket,5,8160.0,0.0,1304.51,UPI
+O11313,2025-08-02,C1100,Customer_100,Thane,Clothing,Jacket,1,2767.0,0.0,526.72,UPI
+O11346,2025-08-02,C1109,Customer_109,Pune,Furniture,Lamp,2,11264.2,0.15,2098.39,Net Banking
+O10311,2025-08-02,C1104,Customer_104,Pune,Beauty,Sunscreen,2,2161.8,0.1,377.88,Net Banking
+O11317,2025-08-02,C1235,Customer_235,Pune,Clothing,Kurta,5,10971.0,0.1,2200.94,UPI
+O10366,2025-08-03,C1185,Customer_185,Aurangabad,Electronics,Headphones,3,12795.3,0.1,2247.17,Debit Card
+O10025,2025-08-03,C1057,Customer_57,Thane,Clothing,Kurta,3,1992.15,0.05,292.2,UPI
+O10704,2025-08-03,C1082,Customer_82,Aurangabad,Grocery,Rice,1,489.0,0.0,121.6,Net Banking
+O11247,2025-08-03,C1102,Customer_102,Mumbai,Clothing,Jeans,3,11433.0,0.0,1794.65,UPI
+O10945,2025-08-03,C1030,Customer_30,Mumbai,Grocery,Spices,4,1900.0,0.0,379.1,Net Banking
+O10617,2025-08-04,C1218,Customer_218,Nashik,Grocery,Rice,5,324.0,0.1,51.1,Credit Card
+O10251,2025-08-04,C1128,Customer_128,Mumbai,Beauty,Face Wash,2,408.6,0.1,94.67,Credit Card
+O10386,2025-08-04,C1220,Customer_220,Nashik,Electronics,Headphones,3,9735.0,0.0,1797.87,UPI
+O10500,2025-08-04,C1017,Customer_17,Nashik,Beauty,Shampoo,5,12495.0,0.0,3379.3,UPI
+O11490,2025-08-04,C1163,Customer_163,Mumbai,Furniture,Chair,4,10529.8,0.15,1260.37,UPI
+O10296,2025-08-04,C1064,Customer_64,Pune,Beauty,Lip Balm,4,8476.0,0.0,1483.22,UPI
+O11448,2025-08-05,C1187,Customer_187,Pune,Electronics,Mouse,2,13866.0,0.0,3109.46,UPI
+O10248,2025-08-05,C1139,Customer_139,Mumbai,Clothing,T-Shirt,3,7096.65,0.15,444.16,UPI
+O10153,2025-08-05,C1224,Customer_224,Pune,Clothing,T-Shirt,1,659.0,0.0,87.08,Credit Card
+O10346,2025-08-05,C1078,Customer_78,Nashik,Grocery,Cooking Oil,4,306.0,0.1,61.83,Cash
+O10677,2025-08-06,C1144,Customer_144,Nashik,Clothing,Jeans,4,11992.0,0.0,959.94,Cash
+O11476,2025-08-06,C1207,Customer_207,Pune,Beauty,Face Wash,4,1311.0,0.05,177.52,Net Banking
+O11119,2025-08-06,C1169,Customer_169,Thane,Grocery,Spices,3,2522.25,0.05,568.14,UPI
+O11462,2025-08-07,C1015,Customer_15,Aurangabad,Furniture,Office Desk,2,7399.8,0.1,554.12,UPI
+O10300,2025-08-07,C1176,Customer_176,Aurangabad,Clothing,Kurta,5,6888.0,0.2,1467.46,Credit Card
+O11096,2025-08-07,C1250,Customer_250,Pune,Clothing,T-Shirt,5,13442.5,0.05,1183.77,Credit Card
+O11388,2025-08-07,C1119,Customer_119,Aurangabad,Electronics,Mouse,1,7214.0,0.0,607.08,Cash
+O10527,2025-08-07,C1190,Customer_190,Nagpur,Electronics,Mouse,3,4927.5,0.1,425.79,UPI
+O10982,2025-08-08,C1109,Customer_109,Thane,Grocery,Biscuits,3,2604.9,0.05,247.64,UPI
+O10838,2025-08-08,C1030,Customer_30,Mumbai,Beauty,Lip Balm,3,1336.5,0.1,148.9,Net Banking
+O10796,2025-08-08,C1035,Customer_35,Nagpur,Electronics,Keyboard,1,870.0,0.0,172.81,UPI
+O10281,2025-08-08,C1101,Customer_101,Thane,Clothing,Jeans,4,13413.6,0.1,1275.32,Debit Card
+O10451,2025-08-08,C1177,Customer_177,Pune,Grocery,Cooking Oil,4,4208.4,0.1,977.9,Debit Card
+O10519,2025-08-08,C1076,Customer_76,Pune,Electronics,USB Cable,4,11350.4,0.2,1001.37,Net Banking
+O10371,2025-08-08,C1043,Customer_43,Nashik,Clothing,Jeans,3,4498.2,0.15,542.69,UPI
+O11034,2025-08-09,C1051,Customer_51,Mumbai,Electronics,Mouse,5,5004.0,0.2,654.85,Credit Card
+O10241,2025-08-09,C1148,Customer_148,Nagpur,Electronics,Mouse,2,7856.0,0.2,412.08,Credit Card
+O11114,2025-08-09,C1173,Customer_173,Pune,Furniture,Table,5,24637.5,0.1,1304.72,UPI
+O10309,2025-08-09,C1206,Customer_206,Aurangabad,Beauty,Moisturizer,3,2786.4,0.1,532.45,Credit Card
+O11159,2025-08-09,C1098,Customer_98,Nagpur,Grocery,Tea,1,963.0,0.0,233.74,Credit Card
+O10687,2025-08-10,C1114,Customer_114,Pune,Grocery,Cooking Oil,5,4740.0,0.0,749.63,UPI
+O10508,2025-08-10,C1219,Customer_219,Nashik,Beauty,Lip Balm,5,6875.0,0.0,1620.34,UPI
+O10413,2025-08-11,C1157,Customer_157,Nagpur,Clothing,Shoes,5,8915.75,0.05,1242.13,Net Banking
+O11498,2025-08-11,C1227,Customer_227,Mumbai,Clothing,T-Shirt,2,6694.0,0.0,1504.58,Credit Card
+O10808,2025-08-12,C1214,Customer_214,Thane,Furniture,Table,1,9162.4,0.2,143.25,UPI
+O10301,2025-08-12,C1208,Customer_208,Thane,Grocery,Biscuits,2,1620.0,0.0,355.92,Net Banking
+O11142,2025-08-13,C1001,Customer_1,Mumbai,Electronics,Mouse,5,20265.0,0.0,5455.35,Credit Card
+O10184,2025-08-13,C1153,Customer_153,Thane,Electronics,Power Bank,1,5839.5,0.15,1066.81,Debit Card
+O11010,2025-08-13,C1225,Customer_225,Mumbai,Beauty,Shampoo,2,3358.8,0.1,416.18,Cash
+O10866,2025-08-13,C1247,Customer_247,Thane,Beauty,Face Wash,1,286.2,0.1,44.56,UPI
+O11263,2025-08-13,C1146,Customer_146,Aurangabad,Furniture,Lamp,3,32092.2,0.1,6295.26,Net Banking
+O10096,2025-08-14,C1098,Customer_98,Nagpur,Clothing,Jacket,2,6650.4,0.15,1144.02,UPI
+O10627,2025-08-14,C1062,Customer_62,Nashik,Furniture,Table,1,5155.2,0.1,1227.97,UPI
+O10154,2025-08-14,C1114,Customer_114,Mumbai,Furniture,Office Desk,5,27112.0,0.2,3510.83,UPI
+O10344,2025-08-14,C1212,Customer_212,Nagpur,Grocery,Tea,1,57.95,0.05,4.31,Credit Card
+O11285,2025-08-14,C1216,Customer_216,Mumbai,Grocery,Biscuits,3,434.7,0.1,66.18,Debit Card
+O11105,2025-08-14,C1038,Customer_38,Nashik,Beauty,Sunscreen,4,6608.0,0.0,1076.27,UPI
+O10083,2025-08-15,C1039,Customer_39,Nagpur,Clothing,Jeans,5,14302.25,0.05,1731.77,UPI
+O11299,2025-08-15,C1229,Customer_229,Thane,Clothing,Shoes,4,15920.0,0.0,1374.98,Debit Card
+O11005,2025-08-15,C1171,Customer_171,Nagpur,Furniture,Table,5,37719.75,0.05,3498.17,Debit Card
+O10161,2025-08-15,C1020,Customer_20,Pune,Furniture,Bookshelf,4,22758.2,0.05,4400.73,UPI
+O10009,2025-08-15,C1041,Customer_41,Aurangabad,Beauty,Face Wash,5,8554.5,0.1,1495.05,Net Banking
+O10223,2025-08-15,C1211,Customer_211,Nagpur,Clothing,Jeans,1,1733.75,0.05,153.18,UPI
+O11251,2025-08-16,C1160,Customer_160,Nashik,Furniture,Bookshelf,3,32136.0,0.0,8897.7,Debit Card
+O10613,2025-08-16,C1227,Customer_227,Mumbai,Clothing,Shoes,3,7016.7,0.05,1260.96,Net Banking
+O10335,2025-08-16,C1093,Customer_93,Thane,Clothing,Shoes,5,8946.25,0.15,1677.35,Credit Card
+O10146,2025-08-17,C1052,Customer_52,Aurangabad,Grocery,Cooking Oil,3,2328.45,0.05,342.4,Debit Card
+O11371,2025-08-18,C1202,Customer_202,Nashik,Electronics,Keyboard,4,24072.0,0.15,5454.13,UPI
+O10790,2025-08-18,C1090,Customer_90,Mumbai,Grocery,Rice,5,2511.0,0.1,596.76,Cash
+O11079,2025-08-18,C1102,Customer_102,Aurangabad,Electronics,USB Cable,5,27591.0,0.15,1689.74,UPI
+O10495,2025-08-18,C1213,Customer_213,Mumbai,Clothing,Shoes,1,1475.2,0.2,258.64,UPI
+O10354,2025-08-18,C1020,Customer_20,Nashik,Grocery,Tea,3,1716.0,0.2,246.71,Debit Card
+O10456,2025-08-19,C1101,Customer_101,Nashik,Clothing,Jacket,1,335.7,0.1,57.55,UPI
+O10010,2025-08-19,C1131,Customer_131,Nashik,Grocery,Cooking Oil,2,1840.0,0.0,186.9,UPI
+O10531,2025-08-19,C1196,Customer_196,Pune,Grocery,Spices,3,3498.0,0.0,286.92,Credit Card
+O11292,2025-08-20,C1095,Customer_95,Pune,Furniture,Lamp,3,6944.4,0.1,1631.35,UPI
+O10887,2025-08-22,C1041,Customer_41,Pune,Clothing,T-Shirt,4,8561.4,0.05,2183.93,Debit Card
+O11023,2025-08-22,C1163,Customer_163,Pune,Electronics,USB Cable,1,3551.1,0.05,513.79,UPI
+O10668,2025-08-22,C1031,Customer_31,Pune,Electronics,Keyboard,2,12296.1,0.15,1109.26,UPI
+O11307,2025-08-22,C1176,Customer_176,Mumbai,Clothing,Jacket,1,3021.75,0.15,277.22,Credit Card
+O11148,2025-08-22,C1233,Customer_233,Mumbai,Electronics,Keyboard,4,25972.0,0.0,5029.26,Cash
+O10651,2025-08-23,C1154,Customer_154,Mumbai,Electronics,Keyboard,5,29011.5,0.1,5129.49,Debit Card
+O11099,2025-08-23,C1038,Customer_38,Mumbai,Furniture,Chair,1,7122.4,0.2,1443.18,UPI
+O10675,2025-08-23,C1075,Customer_75,Nagpur,Furniture,Bookshelf,3,2226.15,0.15,441.92,Net Banking
+O10512,2025-08-23,C1037,Customer_37,Mumbai,Grocery,Biscuits,2,1737.0,0.1,179.28,Cash
+O10090,2025-08-24,C1247,Customer_247,Nashik,Electronics,Mouse,4,24908.0,0.0,2433.73,Credit Card
+O10380,2025-08-24,C1144,Customer_144,Pune,Clothing,Jacket,1,3056.4,0.1,292.75,UPI
+O10485,2025-08-24,C1020,Customer_20,Aurangabad,Grocery,Rice,1,605.6,0.2,129.02,UPI
+O10079,2025-08-25,C1053,Customer_53,Nashik,Furniture,Office Desk,1,11298.35,0.05,1893.32,UPI
+O10542,2025-08-25,C1040,Customer_40,Pune,Clothing,Jeans,2,7012.9,0.05,1670.54,Debit Card
+O11037,2025-08-26,C1184,Customer_184,Mumbai,Furniture,Table,4,20204.6,0.05,1664.24,Net Banking
+O11397,2025-08-26,C1230,Customer_230,Aurangabad,Electronics,Headphones,5,13743.0,0.1,2001.42,Credit Card
+O10558,2025-08-26,C1014,Customer_14,Nashik,Beauty,Moisturizer,5,8170.0,0.0,1560.95,UPI
+O10028,2025-08-27,C1145,Customer_145,Pune,Furniture,Bookshelf,1,5379.3,0.1,313.8,UPI
+O11252,2025-08-27,C1177,Customer_177,Pune,Grocery,Rice,2,788.8,0.15,40.27,Debit Card
+O10999,2025-08-27,C1104,Customer_104,Pune,Beauty,Shampoo,3,3252.0,0.0,763.36,Cash
+O10938,2025-08-27,C1113,Customer_113,Aurangabad,Clothing,Jacket,5,17035.0,0.0,4540.45,UPI
+O11248,2025-08-27,C1171,Customer_171,Thane,Grocery,Biscuits,2,203.4,0.1,18.74,UPI
+O10605,2025-08-28,C1004,Customer_4,Aurangabad,Beauty,Face Wash,3,3366.9,0.1,249.9,Credit Card
+O11035,2025-08-28,C1010,Customer_10,Nagpur,Clothing,T-Shirt,5,10348.75,0.15,1680.57,UPI
+O10774,2025-08-28,C1069,Customer_69,Thane,Grocery,Spices,4,1288.0,0.0,210.71,UPI
+O11059,2025-08-28,C1221,Customer_221,Nashik,Electronics,Keyboard,4,19288.8,0.1,1231.79,Debit Card
+O10232,2025-08-29,C1156,Customer_156,Pune,Clothing,T-Shirt,1,2952.05,0.15,582.08,UPI
+O11415,2025-08-29,C1078,Customer_78,Aurangabad,Beauty,Sunscreen,2,3682.0,0.0,501.72,UPI
+O10620,2025-08-29,C1059,Customer_59,Thane,Electronics,Headphones,1,7734.0,0.0,2029.13,Debit Card
+O10657,2025-08-29,C1166,Customer_166,Nashik,Grocery,Cooking Oil,3,1420.8,0.2,175.49,UPI
+O11089,2025-08-29,C1026,Customer_26,Pune,Furniture,Office Desk,3,19422.75,0.05,3324.21,Credit Card
+O10101,2025-08-30,C1074,Customer_74,Nagpur,Clothing,Jeans,5,4355.0,0.0,1164.73,UPI
+O10783,2025-08-30,C1100,Customer_100,Aurangabad,Electronics,Headphones,4,5705.2,0.15,1141.65,Net Banking
+O10526,2025-08-30,C1197,Customer_197,Nashik,Electronics,Keyboard,3,16658.4,0.2,2563.21,UPI
+O10636,2025-08-30,C1210,Customer_210,Aurangabad,Beauty,Moisturizer,3,6178.65,0.15,1275.24,UPI
+O11167,2025-08-30,C1135,Customer_135,Pune,Furniture,Chair,4,35664.0,0.0,5383.27,UPI
+O11101,2025-08-30,C1019,Customer_19,Pune,Clothing,Jacket,1,1413.55,0.15,256.49,UPI
+O10669,2025-08-31,C1160,Customer_160,Pune,Grocery,Spices,5,4131.0,0.1,905.31,Cash
+O10821,2025-08-31,C1233,Customer_233,Nashik,Grocery,Tea,4,2090.0,0.05,498.29,Credit Card
+O11157,2025-08-31,C1187,Customer_187,Nagpur,Furniture,Lamp,3,13947.9,0.05,2753.8,Credit Card
+O10093,2025-08-31,C1124,Customer_124,Aurangabad,Furniture,Bookshelf,3,7603.8,0.05,1807.88,UPI
+O11305,2025-09-01,C1094,Customer_94,Mumbai,Clothing,T-Shirt,2,6804.0,0.1,943.94,Credit Card
+O10850,2025-09-01,C1196,Customer_196,Aurangabad,Electronics,USB Cable,4,15850.8,0.1,1156.03,Net Banking
+O10481,2025-09-01,C1103,Customer_103,Thane,Electronics,Power Bank,3,13813.35,0.15,3466.0,Credit Card
+O10882,2025-09-01,C1231,Customer_231,Nagpur,Clothing,Kurta,1,1480.7,0.15,268.16,UPI
+O10602,2025-09-01,C1083,Customer_83,Mumbai,Electronics,Headphones,1,4393.8,0.1,719.95,Credit Card
+O10381,2025-09-01,C1125,Customer_125,Pune,Clothing,Shoes,3,6561.0,0.0,750.35,UPI
+O11074,2025-09-01,C1127,Customer_127,Pune,Furniture,Table,2,1636.0,0.0,451.03,Cash
+O10261,2025-09-01,C1137,Customer_137,Mumbai,Clothing,T-Shirt,1,871.15,0.05,189.73,UPI
+O10513,2025-09-01,C1240,Customer_240,Nagpur,Clothing,Jacket,2,3872.0,0.0,552.52,Debit Card
+O10832,2025-09-02,C1194,Customer_194,Thane,Grocery,Spices,1,102.6,0.05,10.76,Net Banking
+O11329,2025-09-02,C1115,Customer_115,Aurangabad,Grocery,Tea,2,1230.0,0.0,328.59,UPI
+O11124,2025-09-03,C1156,Customer_156,Mumbai,Grocery,Cooking Oil,1,822.4,0.2,106.03,Net Banking
+O10343,2025-09-03,C1166,Customer_166,Aurangabad,Electronics,Power Bank,5,24178.5,0.1,4604.2,Debit Card
+O10819,2025-09-03,C1027,Customer_27,Mumbai,Furniture,Lamp,2,11381.0,0.05,2188.13,Net Banking
+O11064,2025-09-03,C1029,Customer_29,Aurangabad,Grocery,Tea,5,3631.5,0.1,375.38,UPI
+O10178,2025-09-03,C1027,Customer_27,Mumbai,Furniture,Chair,4,13600.0,0.15,1307.97,Net Banking
+O10759,2025-09-04,C1070,Customer_70,Pune,Grocery,Tea,5,2392.75,0.15,192.63,Credit Card
+O10913,2025-09-04,C1042,Customer_42,Nashik,Clothing,Kurta,2,5107.2,0.2,202.47,Net Banking
+O11412,2025-09-04,C1247,Customer_247,Thane,Electronics,USB Cable,4,19684.0,0.05,5132.52,UPI
+O11016,2025-09-04,C1165,Customer_165,Aurangabad,Electronics,Power Bank,5,39425.0,0.0,9167.78,Net Banking
+O10179,2025-09-04,C1012,Customer_12,Mumbai,Grocery,Rice,2,1438.0,0.0,368.68,Debit Card
+O10014,2025-09-04,C1081,Customer_81,Nagpur,Furniture,Table,2,2977.2,0.1,427.22,UPI
+O10181,2025-09-05,C1121,Customer_121,Pune,Clothing,Kurta,4,11673.6,0.05,1168.9,UPI
+O10139,2025-09-06,C1150,Customer_150,Nashik,Electronics,Keyboard,2,2872.8,0.05,417.18,Credit Card
+O11057,2025-09-06,C1214,Customer_214,Mumbai,Grocery,Biscuits,5,1177.25,0.15,283.21,Debit Card
+O11290,2025-09-06,C1044,Customer_44,Nashik,Electronics,Keyboard,3,18546.3,0.1,2985.47,UPI
+O10582,2025-09-06,C1015,Customer_15,Thane,Beauty,Sunscreen,4,6544.0,0.0,1278.78,UPI
+O10521,2025-09-07,C1206,Customer_206,Nagpur,Electronics,USB Cable,4,24436.0,0.0,4404.16,UPI
+O10744,2025-09-07,C1095,Customer_95,Thane,Electronics,Power Bank,3,2643.3,0.1,601.24,UPI
+O11286,2025-09-08,C1216,Customer_216,Nagpur,Grocery,Cooking Oil,1,877.2,0.15,109.56,Net Banking
+O10102,2025-09-08,C1017,Customer_17,Mumbai,Grocery,Rice,2,836.8,0.2,140.06,Credit Card
+O11118,2025-09-08,C1044,Customer_44,Mumbai,Furniture,Office Desk,1,2105.0,0.0,198.48,Debit Card
+O10249,2025-09-08,C1233,Customer_233,Nashik,Clothing,Jeans,2,6240.6,0.1,1446.93,UPI
+O10041,2025-09-09,C1113,Customer_113,Aurangabad,Electronics,Keyboard,5,26262.75,0.05,1889.18,UPI
+O11402,2025-09-09,C1093,Customer_93,Thane,Furniture,Chair,3,24276.0,0.15,2014.07,Net Banking
+O11491,2025-09-09,C1079,Customer_79,Aurangabad,Clothing,T-Shirt,2,5144.4,0.1,1193.59,Net Banking
+O10207,2025-09-09,C1021,Customer_21,Pune,Beauty,Sunscreen,2,2010.2,0.05,287.29,Debit Card
+O10760,2025-09-10,C1103,Customer_103,Thane,Electronics,Keyboard,3,12133.8,0.1,2064.09,Credit Card
+O11489,2025-09-10,C1061,Customer_61,Nashik,Clothing,Jeans,2,3152.0,0.0,713.31,UPI
+O11395,2025-09-10,C1098,Customer_98,Aurangabad,Clothing,T-Shirt,3,4582.8,0.05,534.11,UPI
+O10362,2025-09-10,C1039,Customer_39,Nashik,Beauty,Shampoo,4,7837.0,0.15,1613.5,UPI
+O10563,2025-09-10,C1066,Customer_66,Mumbai,Grocery,Biscuits,4,1994.4,0.1,405.27,Credit Card
+O11184,2025-09-11,C1126,Customer_126,Thane,Electronics,Headphones,5,35419.5,0.1,4989.86,Cash
+O11417,2025-09-11,C1167,Customer_167,Pune,Electronics,USB Cable,3,20022.0,0.0,5517.71,Debit Card
+O11026,2025-09-11,C1082,Customer_82,Aurangabad,Clothing,Shoes,4,8712.0,0.0,1704.6,UPI
+O10948,2025-09-11,C1082,Customer_82,Pune,Electronics,Mouse,2,15196.0,0.0,2678.86,UPI
+O10795,2025-09-11,C1192,Customer_192,Nagpur,Grocery,Spices,2,968.0,0.2,229.11,UPI
+O10674,2025-09-11,C1017,Customer_17,Aurangabad,Grocery,Cooking Oil,2,292.0,0.0,37.36,Net Banking
+O10304,2025-09-11,C1138,Customer_138,Aurangabad,Furniture,Bookshelf,5,49090.0,0.0,10532.4,Cash
+O11090,2025-09-11,C1228,Customer_228,Thane,Furniture,Table,4,4411.8,0.05,450.85,UPI
+O10017,2025-09-11,C1185,Customer_185,Nagpur,Electronics,Mouse,1,5607.0,0.1,545.23,Credit Card
+O11172,2025-09-12,C1004,Customer_4,Thane,Electronics,USB Cable,1,5931.8,0.05,1193.14,Cash
+O10974,2025-09-12,C1215,Customer_215,Thane,Furniture,Bookshelf,5,42190.0,0.0,7556.31,Debit Card
+O10848,2025-09-13,C1099,Customer_99,Mumbai,Clothing,Jeans,1,644.1,0.05,156.27,UPI
+O10288,2025-09-13,C1203,Customer_203,Mumbai,Furniture,Bookshelf,2,13399.2,0.1,1663.35,UPI
+O11400,2025-09-13,C1137,Customer_137,Nagpur,Clothing,T-Shirt,2,1822.0,0.0,364.2,UPI
+O10393,2025-09-13,C1206,Customer_206,Thane,Furniture,Bookshelf,5,27285.0,0.0,6414.73,Net Banking
+O10286,2025-09-13,C1134,Customer_134,Thane,Furniture,Bookshelf,2,15116.4,0.15,1360.49,UPI
+O10733,2025-09-13,C1047,Customer_47,Nagpur,Clothing,Shoes,5,10624.0,0.2,1346.51,UPI
+O10078,2025-09-13,C1002,Customer_2,Thane,Beauty,Lip Balm,3,4209.3,0.1,446.73,UPI
+O10809,2025-09-14,C1129,Customer_129,Nashik,Grocery,Rice,3,1857.6,0.2,278.67,UPI
+O10069,2025-09-14,C1037,Customer_37,Thane,Grocery,Cooking Oil,5,5315.0,0.0,1318.59,UPI
+O11369,2025-09-14,C1127,Customer_127,Nagpur,Furniture,Chair,1,3057.0,0.0,283.66,Credit Card
+O10891,2025-09-14,C1091,Customer_91,Nashik,Electronics,Power Bank,4,5024.0,0.0,535.56,Net Banking
+O10469,2025-09-14,C1133,Customer_133,Aurangabad,Furniture,Lamp,2,7318.8,0.05,665.98,UPI
+O10240,2025-09-14,C1113,Customer_113,Pune,Clothing,Jeans,4,3542.4,0.1,464.68,Cash
+O11100,2025-09-14,C1192,Customer_192,Pune,Furniture,Lamp,1,1592.0,0.0,289.46,UPI
+O11036,2025-09-14,C1242,Customer_242,Nagpur,Furniture,Lamp,5,39575.0,0.0,4124.81,UPI
+O10608,2025-09-14,C1127,Customer_127,Pune,Grocery,Rice,5,420.0,0.2,65.9,Net Banking
+O10780,2025-09-14,C1218,Customer_218,Pune,Furniture,Bookshelf,3,5856.0,0.0,875.75,UPI
+O10524,2025-09-15,C1083,Customer_83,Aurangabad,Beauty,Moisturizer,4,7592.4,0.1,884.01,Credit Card
+O10431,2025-09-15,C1013,Customer_13,Aurangabad,Furniture,Bookshelf,4,11081.6,0.2,1965.59,UPI
+O10133,2025-09-15,C1226,Customer_226,Mumbai,Clothing,Shoes,2,5532.0,0.0,1141.82,Credit Card
+O10458,2025-09-15,C1056,Customer_56,Nashik,Clothing,Shoes,1,1145.0,0.0,144.82,Debit Card
+O10637,2025-09-15,C1155,Customer_155,Pune,Electronics,Keyboard,1,5817.6,0.1,573.84,UPI
+O10199,2025-09-15,C1210,Customer_210,Nashik,Electronics,Keyboard,2,11086.2,0.1,2338.95,Debit Card
+O11280,2025-09-16,C1172,Customer_172,Thane,Grocery,Rice,4,4358.6,0.05,878.38,UPI
+O10015,2025-09-16,C1184,Customer_184,Nagpur,Electronics,Power Bank,1,3431.0,0.0,623.21,UPI
+O10804,2025-09-16,C1214,Customer_214,Thane,Electronics,USB Cable,2,8582.4,0.1,1014.94,UPI
+O10966,2025-09-16,C1070,Customer_70,Thane,Grocery,Rice,4,1128.8,0.15,138.59,UPI
+O10060,2025-09-16,C1225,Customer_225,Nashik,Grocery,Biscuits,5,3163.5,,775.03,UPI
+O10012,2025-09-16,C1185,Customer_185,Thane,Electronics,USB Cable,1,5082.3,0.1,295.04,Credit Card
+O10341,2025-09-17,C1140,Customer_140,Nagpur,Electronics,Keyboard,4,15442.8,0.15,3053.33,UPI
+O10694,2025-09-17,C1080,Customer_80,Mumbai,Grocery,Spices,5,2647.75,0.15,318.49,UPI
+O11083,2025-09-17,C1194,Customer_194,Nagpur,Electronics,USB Cable,3,18352.8,0.2,4235.27,UPI
+O10741,2025-09-17,C1223,Customer_223,Nagpur,Electronics,Keyboard,4,22464.0,0.1,4403.21,UPI
+O11379,2025-09-18,C1231,Customer_231,Pune,Furniture,Lamp,4,15930.0,0.1,4178.16,UPI
+O10008,2025-09-18,C1071,Customer_71,Pune,Furniture,Chair,3,9436.5,0.1,1843.67,UPI
+O11446,2025-09-18,C1118,Customer_118,Thane,Electronics,USB Cable,2,11174.1,0.15,1809.3,Debit Card
+O10899,2025-09-18,C1157,Customer_157,Nashik,Grocery,Spices,1,226.8,0.1,26.11,Debit Card
+O10897,2025-09-19,C1124,Customer_124,Aurangabad,Clothing,T-Shirt,5,2151.75,0.05,238.45,Debit Card
+O11416,2025-09-19,C1035,Customer_35,Nashik,Electronics,Power Bank,4,23440.0,0.0,4509.74,Credit Card
+O11326,2025-09-19,C1210,Customer_210,Aurangabad,Electronics,USB Cable,4,6885.6,0.05,1281.5,Credit Card
+O10420,2025-09-19,C1238,Customer_238,Nagpur,Electronics,USB Cable,5,3690.75,0.05,585.51,Cash
+O10664,2025-09-20,C1221,Customer_221,Aurangabad,Grocery,Spices,3,3108.0,0.0,260.41,UPI
+O10177,2025-09-20,C1152,Customer_152,Mumbai,Furniture,Chair,2,18952.0,0.0,4153.9,UPI
+O11482,2025-09-20,C1035,Customer_35,Thane,Electronics,Power Bank,3,8949.0,0.0,1212.8,UPI
+O11131,2025-09-20,C1156,Customer_156,Nagpur,Electronics,Mouse,2,5728.5,0.05,1293.34,Net Banking
+O11496,2025-09-20,C1210,Customer_210,Nagpur,Grocery,Rice,4,339.2,0.2,9.11,Credit Card
+O11440,2025-09-20,C1007,Customer_7,Thane,Electronics,Mouse,4,20413.6,0.05,3401.73,UPI
+O10026,2025-09-21,C1186,Customer_186,Aurangabad,Clothing,Shoes,2,4958.9,0.15,623.46,UPI
+O10854,2025-09-22,C1146,Customer_146,Nagpur,Furniture,Chair,4,35792.2,0.05,7610.75,Debit Card
+O10738,2025-09-22,C1146,Customer_146,Nagpur,Electronics,Mouse,2,11886.4,0.2,1698.56,Credit Card
+O10471,2025-09-22,C1230,Customer_230,Thane,Electronics,Headphones,2,10096.2,0.1,1825.75,Debit Card
+O10299,2025-09-22,C1010,Customer_10,Thane,Clothing,Jacket,2,3656.7,0.15,206.01,Debit Card
+O11457,2025-09-22,C1182,Customer_182,Nashik,Clothing,T-Shirt,1,3721.15,0.05,588.14,Net Banking
+O10618,2025-09-23,C1090,Customer_90,Aurangabad,Clothing,Shoes,3,8208.0,0.05,886.49,UPI
+O10257,2025-09-23,C1066,Customer_66,Pune,Beauty,Lip Balm,1,1641.0,0.0,301.85,Credit Card
+O11327,2025-09-23,C1120,Customer_120,Mumbai,Grocery,Rice,5,3030.0,0.0,775.27,UPI
+O11180,2025-09-23,C1038,Customer_38,Nashik,Clothing,Jacket,1,773.0,0.0,77.92,Net Banking
+O11187,2025-09-23,C1113,Customer_113,Mumbai,Electronics,Headphones,2,6581.6,0.05,1442.17,Credit Card
+O10108,2025-09-24,C1209,Customer_209,Thane,Electronics,Mouse,3,6785.1,0.1,1502.41,Debit Card
+O10935,2025-09-24,C1151,Customer_151,Thane,Clothing,Jeans,3,2019.6,0.1,125.2,Credit Card
+O10329,2025-09-24,C1145,Customer_145,Aurangabad,Grocery,Biscuits,3,1116.0,0.2,110.16,Net Banking
+O10176,2025-09-24,C1131,Customer_131,Nagpur,Beauty,Face Wash,1,1865.8,0.05,161.9,Credit Card
+O11070,2025-09-25,C1074,Customer_74,Thane,Electronics,Headphones,1,5782.4,0.2,356.37,UPI
+O10820,2025-09-26,C1179,Customer_179,Nashik,Clothing,Kurta,1,1241.1,0.1,306.9,Cash
+O10794,2025-09-26,C1044,Customer_44,Nagpur,Clothing,Shoes,5,1714.5,0.1,279.42,Net Banking
+O10287,2025-09-26,C1020,Customer_20,Nashik,Beauty,Lip Balm,5,7714.0,0.05,1417.0,Net Banking
+O10829,2025-09-26,C1215,Customer_215,Nagpur,Electronics,Keyboard,1,7200.0,0.0,690.82,UPI
+O10357,2025-09-27,C1092,Customer_92,Thane,Beauty,Lip Balm,2,785.4,0.15,116.67,UPI
+O10862,2025-09-27,C1134,Customer_134,Pune,Grocery,Cooking Oil,1,587.1,0.05,94.43,Credit Card
+O10971,2025-09-27,C1233,Customer_233,Nashik,Furniture,Office Desk,3,15452.1,0.1,3919.92,Net Banking
+O10482,2025-09-27,C1097,Customer_97,Nagpur,Beauty,Shampoo,3,5779.2,0.2,585.67,UPI
+O11392,2025-09-27,C1240,Customer_240,Nashik,Electronics,USB Cable,1,931.0,0.0,237.05,UPI
+O10250,2025-09-28,C1141,Customer_141,Nagpur,Electronics,USB Cable,5,7324.0,0.2,981.64,Cash
+O11082,2025-09-28,C1021,Customer_21,Thane,Electronics,Headphones,4,31120.0,0.0,5251.05,UPI
+O10006,2025-09-28,C1104,Customer_104,Thane,Grocery,Cooking Oil,2,1428.8,0.05,358.0,UPI
+O10336,2025-09-29,C1205,Customer_205,Pune,Clothing,Shoes,1,3359.0,0.0,511.29,UPI
+O10695,2025-09-29,C1085,Customer_85,Mumbai,Grocery,Tea,4,2648.6,0.15,169.57,Cash
+O10395,2025-09-30,C1209,Customer_209,Pune,Clothing,T-Shirt,3,7507.2,0.15,1561.06,UPI
+O11354,2025-09-30,C1154,Customer_154,Mumbai,Clothing,Kurta,5,16402.5,0.1,2382.32,Debit Card
+O10055,2025-09-30,C1115,Customer_115,Thane,Grocery,Tea,1,769.5,0.1,69.39,UPI
+O11003,2025-10-01,C1171,Customer_171,Mumbai,Clothing,Jacket,3,2177.7,0.15,176.73,Debit Card
+O11375,2025-10-01,C1122,Customer_122,Mumbai,Furniture,Chair,5,36845.0,0.0,5129.69,Cash
+O10686,2025-10-01,C1134,Customer_134,Mumbai,Electronics,Power Bank,5,23301.0,0.1,4915.54,Debit Card
+O10364,2025-10-01,C1118,Customer_118,Mumbai,Clothing,T-Shirt,5,5429.25,0.05,1072.18,UPI
+O10004,2025-10-01,C1015,Customer_15,Nagpur,Clothing,Jacket,3,3995.85,0.15,719.44,Net Banking
+O11215,2025-10-01,C1210,Customer_210,Aurangabad,Beauty,Face Wash,4,8006.6,0.05,796.57,UPI
+O10928,2025-10-02,C1224,Customer_224,Aurangabad,Electronics,Keyboard,5,8475.0,0.0,1931.49,Net Banking
+O11047,2025-10-02,C1197,Customer_197,Pune,Beauty,Face Wash,5,5054.0,0.05,374.32,UPI
+O10907,2025-10-02,C1068,Customer_68,Nashik,Electronics,Power Bank,4,11972.0,0.0,1116.19,Cash
+O10202,2025-10-02,C1250,Customer_250,Aurangabad,Furniture,Office Desk,4,19200.0,0.0,4461.72,Credit Card
+O11294,2025-10-02,C1125,Customer_125,Nagpur,Clothing,T-Shirt,3,6772.8,0.15,619.97,Credit Card
+O11102,2025-10-02,C1041,Customer_41,Nashik,Grocery,Cooking Oil,2,227.8,0.15,50.98,Credit Card
+O10812,2025-10-02,C1088,Customer_88,Pune,Clothing,Jeans,3,3734.1,0.1,534.99,Debit Card
+O10593,2025-10-03,C1172,Customer_172,Pune,Furniture,Lamp,4,15344.0,0.0,4170.57,Debit Card
+O11164,2025-10-03,C1155,Customer_155,Nashik,Beauty,Lip Balm,5,2118.5,0.05,360.55,Net Banking
+O10667,2025-10-03,C1249,Customer_249,Aurangabad,Grocery,Rice,2,540.0,0.0,86.9,UPI
+O11039,2025-10-03,C1029,Customer_29,Mumbai,Beauty,Face Wash,2,1601.7,0.05,238.75,UPI
+O11269,2025-10-03,C1009,Customer_9,Mumbai,Beauty,Sunscreen,3,1966.5,0.05,338.2,Net Banking
+O11040,2025-10-03,C1055,Customer_55,Pune,Clothing,Jeans,4,5472.0,0.1,390.54,UPI
+O10844,2025-10-04,C1034,Customer_34,Nagpur,Electronics,Keyboard,2,11072.0,0.0,1112.81,UPI
+O11088,2025-10-04,C1061,Customer_61,Nashik,Furniture,Bookshelf,4,6296.4,0.1,863.04,Credit Card
+O10776,2025-10-05,C1070,Customer_70,Nashik,Grocery,Biscuits,5,990.0,0.0,230.79,UPI
+O10900,2025-10-05,C1181,Customer_181,Aurangabad,Grocery,Tea,4,3182.4,0.1,681.49,Debit Card
+O10855,2025-10-05,C1155,Customer_155,Thane,Beauty,Shampoo,2,2356.8,0.2,409.68,Cash
+O11374,2025-10-06,C1108,Customer_108,Aurangabad,Grocery,Tea,3,180.0,0.2,20.27,Debit Card
+O10506,2025-10-06,C1007,Customer_7,Nashik,Furniture,Lamp,5,41390.0,0.0,7501.03,UPI
+O10023,2025-10-07,C1191,Customer_191,Pune,Furniture,Chair,2,6710.4,0.2,1116.63,Debit Card
+O10464,2025-10-07,C1225,Customer_225,Aurangabad,Electronics,Headphones,5,19075.5,0.1,4235.45,UPI
+O11494,2025-10-07,C1087,Customer_87,Nagpur,Electronics,Keyboard,3,11856.0,0.0,1086.64,Net Banking
+O11209,2025-10-08,C1069,Customer_69,Aurangabad,Furniture,Table,2,10542.4,0.2,411.04,Credit Card
+O11264,2025-10-08,C1109,Customer_109,Thane,Clothing,Shoes,5,12342.0,0.15,1320.06,UPI
+O11499,2025-10-08,C1155,Customer_155,Aurangabad,Electronics,Power Bank,3,9501.0,0.0,1796.17,Debit Card
+O10490,2025-10-08,C1187,Customer_187,Mumbai,Clothing,Jacket,2,2382.0,0.0,647.78,Credit Card
+O11461,2025-10-08,C1081,Customer_81,Nashik,Grocery,Tea,4,2633.4,0.05,643.72,Net Banking
+O10158,2025-10-08,C1243,Customer_243,Aurangabad,Electronics,USB Cable,3,2880.0,0.0,284.4,UPI
+O10889,2025-10-08,C1240,Customer_240,Nashik,Furniture,Lamp,3,12060.9,0.1,1923.51,Net Banking
+O10185,2025-10-08,C1151,Customer_151,Thane,Electronics,Mouse,3,21463.35,0.05,4897.51,Net Banking
+O11239,2025-10-09,C1053,Customer_53,Nashik,Grocery,Cooking Oil,3,2047.65,0.15,94.46,UPI
+O10918,2025-10-09,C1195,Customer_195,Nagpur,Clothing,Jeans,3,8373.3,0.05,925.53,UPI
+O10684,2025-10-09,C1090,Customer_90,Mumbai,Furniture,Chair,5,47838.0,0.15,9223.69,UPI
+O10600,2025-10-09,C1157,Customer_157,Mumbai,Electronics,USB Cable,3,9590.4,0.1,1255.83,UPI
+O10157,2025-10-10,C1135,Customer_135,Pune,Electronics,Headphones,4,19404.0,0.0,2191.93,UPI
+O10590,2025-10-10,C1238,Customer_238,Pune,Beauty,Shampoo,5,2095.0,0.0,419.4,UPI
+O10473,2025-10-10,C1249,Customer_249,Pune,Furniture,Bookshelf,5,49446.0,0.1,4901.42,UPI
+O10870,2025-10-10,C1120,Customer_120,Mumbai,Furniture,Table,3,14532.45,0.15,3546.96,Debit Card
+O11398,2025-10-11,C1039,Customer_39,Pune,Grocery,Cooking Oil,2,1024.1,0.05,108.98,Net Banking
+O10312,2025-10-11,C1164,Customer_164,Nashik,Beauty,Sunscreen,3,4750.95,0.05,663.73,UPI
+O10951,2025-10-12,C1109,Customer_109,Nashik,Furniture,Chair,5,23255.0,0.0,6241.2,Credit Card
+O10877,2025-10-12,C1085,Customer_85,Thane,Furniture,Table,5,27490.5,0.1,6260.49,Credit Card
+O10073,2025-10-12,C1118,Customer_118,Nashik,Beauty,Lip Balm,3,7236.0,0.0,1878.54,UPI
+O11212,2025-10-13,C1085,Customer_85,Nashik,Clothing,T-Shirt,5,13725.0,0.1,1344.77,Net Banking
+O10138,2025-10-13,C1003,Customer_3,Aurangabad,Beauty,Lip Balm,5,3505.5,0.1,749.64,UPI
+O10326,2025-10-13,C1194,Customer_194,Pune,Clothing,Jacket,3,5358.0,0.05,712.4,UPI
+O10557,2025-10-13,C1133,Customer_133,Thane,Furniture,Table,4,21523.2,0.05,4732.28,UPI
+O11133,2025-10-13,C1226,Customer_226,Nashik,Grocery,Cooking Oil,3,2403.0,0.0,305.19,Credit Card
+O11472,2025-10-14,C1065,Customer_65,Aurangabad,Electronics,Keyboard,1,1341.9,0.1,73.16,UPI
+O10554,2025-10-14,C1246,Customer_246,Nashik,Grocery,Rice,2,1377.0,0.1,187.64,Net Banking
+O11493,2025-10-14,C1076,Customer_76,Nashik,Grocery,Cooking Oil,1,558.45,0.15,114.24,UPI
+O10308,2025-10-15,C1108,Customer_108,Nagpur,Clothing,Kurta,1,1825.8,0.15,368.41,Debit Card
+O10047,2025-10-15,C1202,Customer_202,Pune,Grocery,Rice,5,225.0,0.1,21.89,UPI
+O11044,2025-10-15,C1208,Customer_208,Thane,Furniture,Office Desk,4,5936.0,0.0,568.29,UPI
+O10798,2025-10-16,C1094,Customer_94,Pune,Clothing,Jeans,4,12898.8,0.1,1728.78,Net Banking
+O11135,2025-10-16,C1031,Customer_31,Nagpur,Clothing,Jeans,3,7207.2,0.2,1647.74,Net Banking
+O11360,2025-10-16,C1215,Customer_215,Mumbai,Beauty,Moisturizer,1,1608.0,0.0,319.83,Net Banking
+O10748,2025-10-16,C1153,Customer_153,Nashik,Grocery,Rice,5,895.5,0.1,124.02,Debit Card
+O10581,2025-10-16,C1043,Customer_43,Thane,Clothing,Jacket,1,805.5,0.1,197.81,Net Banking
+O10525,2025-10-16,C1226,Customer_226,Thane,Beauty,Lip Balm,5,6340.5,0.1,1288.17,Credit Card
+O10065,2025-10-16,C1179,Customer_179,Thane,Furniture,Office Desk,3,16682.1,0.15,1309.27,UPI
+O10596,2025-10-17,C1090,Customer_90,Nashik,Clothing,Jeans,3,5670.0,0.1,838.59,Debit Card
+O10570,2025-10-17,C1178,Customer_178,Mumbai,Grocery,Rice,2,1730.6,0.15,320.14,Debit Card
+O11002,2025-10-17,C1129,Customer_129,Aurangabad,Beauty,Lip Balm,4,3920.2,0.15,637.97,Credit Card
+O11166,2025-10-17,C1234,Customer_234,Nashik,Clothing,T-Shirt,3,7489.35,0.15,753.88,Debit Card
+O11356,2025-10-17,C1179,Customer_179,Nashik,Clothing,Kurta,5,7175.0,0.0,1830.8,Net Banking
+O10544,2025-10-17,C1024,Customer_24,Mumbai,Electronics,USB Cable,3,1441.8,0.1,86.23,Credit Card
+O10214,2025-10-17,C1001,Customer_1,Thane,Electronics,Power Bank,4,8161.2,0.1,635.75,UPI
+O10619,2025-10-18,C1028,Customer_28,Aurangabad,Furniture,Bookshelf,2,18495.0,0.1,3559.04,Credit Card
+O10360,2025-10-18,C1181,Customer_181,Aurangabad,Grocery,Biscuits,4,1983.6,0.1,330.48,UPI
+O10268,2025-10-18,C1242,Customer_242,Nagpur,Furniture,Lamp,2,16857.2,0.15,3367.58,UPI
+O10719,2025-10-18,C1221,Customer_221,Mumbai,Furniture,Table,2,11726.0,0.0,1019.69,Credit Card
+O10428,2025-10-18,C1232,Customer_232,Mumbai,Grocery,Spices,2,676.0,0.0,111.1,Credit Card
+O11051,2025-10-19,C1157,Customer_157,Pune,Clothing,T-Shirt,4,4672.8,0.1,764.31,UPI
+O11080,2025-10-20,C1241,Customer_241,Pune,Furniture,Table,1,7986.65,0.05,2134.92,Debit Card
+O11052,2025-10-20,C1073,Customer_73,Thane,Clothing,Shoes,3,2759.4,0.1,327.77,UPI
+O10120,2025-10-20,C1120,Customer_120,Nagpur,Grocery,Biscuits,5,3345.0,0.0,927.7,UPI
+O11067,2025-10-20,C1215,Customer_215,Mumbai,Clothing,Shoes,5,7227.0,0.1,892.16,UPI
+O10092,2025-10-20,C1190,Customer_190,Aurangabad,Clothing,T-Shirt,1,2183.1,0.05,191.73,UPI
+O10200,2025-10-21,C1012,Customer_12,Nagpur,Furniture,Chair,5,37315.0,0.15,3235.66,UPI
+O11013,2025-10-21,C1010,Customer_10,Thane,Furniture,Chair,4,3348.0,0.1,743.61,UPI
+O11381,2025-10-21,C1139,Customer_139,Nashik,Electronics,Mouse,3,12393.0,0.1,3201.46,Net Banking
+O10939,2025-10-21,C1172,Customer_172,Aurangabad,Grocery,Tea,2,512.0,0.0,66.08,Cash
+O11128,2025-10-22,C1100,Customer_100,Thane,Electronics,USB Cable,5,18876.5,0.05,1680.73,UPI
+O10167,2025-10-22,C1051,Customer_51,Pune,Beauty,Shampoo,5,3838.5,0.1,730.23,Net Banking
+O10792,2025-10-22,C1209,Customer_209,Thane,Electronics,USB Cable,5,12815.0,0.0,3157.59,Credit Card
+O10274,2025-10-22,C1178,Customer_178,Pune,Furniture,Lamp,5,12240.0,0.1,1780.65,Credit Card
+O10063,2025-10-23,C1105,Customer_105,Thane,Grocery,Biscuits,2,86.4,0.2,7.75,Net Banking
+O10377,2025-10-23,C1210,Customer_210,Aurangabad,Electronics,Headphones,1,1062.9,0.1,152.6,Credit Card
+O10680,2025-10-24,C1120,Customer_120,Nashik,Grocery,Tea,3,528.0,0.2,30.89,UPI
+O10955,2025-10-25,C1017,Customer_17,Nagpur,Grocery,Spices,3,2085.0,0.0,509.9,Credit Card
+O11298,2025-10-25,C1111,Customer_111,Nashik,Beauty,Moisturizer,3,6644.7,0.1,1388.07,UPI
+O11321,2025-10-25,C1130,Customer_130,Nagpur,Furniture,Chair,5,56630.0,0.0,10132.08,Credit Card
+O10400,2025-10-25,C1070,Customer_70,Mumbai,Electronics,Keyboard,5,25591.5,0.1,5892.05,UPI
+O10965,2025-10-25,C1127,Customer_127,Nashik,Furniture,Lamp,1,9077.15,0.15,1827.31,Debit Card
+O11330,2025-10-25,C1053,Customer_53,Pune,Furniture,Office Desk,2,4072.0,0.2,834.83,UPI
+O10121,2025-10-26,C1001,Customer_1,Thane,Electronics,Power Bank,4,17312.0,0.0,4801.07,Net Banking
+O10353,2025-10-26,C1185,Customer_185,Aurangabad,Furniture,Office Desk,4,39470.4,0.1,6475.81,Credit Card
+O10434,2025-10-27,C1219,Customer_219,Nagpur,Grocery,Spices,4,3532.6,0.15,740.7,UPI
+O10853,2025-10-28,C1221,Customer_221,Nagpur,Furniture,Lamp,5,48763.5,0.05,11696.64,Debit Card
+O10260,2025-10-28,C1010,Customer_10,Nagpur,Clothing,Jacket,4,3092.4,0.1,596.4,Net Banking
+O11409,2025-10-28,C1136,Customer_136,Aurangabad,Electronics,Keyboard,3,17721.3,0.05,2425.05,Cash
+O10196,2025-10-28,C1139,Customer_139,Pune,Electronics,Power Bank,5,20682.0,0.1,3730.9,Net Banking
+O10632,2025-10-28,C1092,Customer_92,Pune,Grocery,Tea,1,639.0,0.1,125.47,Cash
+O10510,2025-10-29,C1166,Customer_166,Pune,Furniture,Chair,5,42993.0,0.15,3048.52,Credit Card
+O11399,2025-10-29,C1126,Customer_126,Thane,Electronics,USB Cable,1,5217.0,0.0,937.43,UPI
+O10076,2025-10-29,C1187,Customer_187,Mumbai,Clothing,T-Shirt,2,4974.2,0.15,1179.63,Net Banking
+O10923,2025-10-29,C1246,Customer_246,Mumbai,Furniture,Bookshelf,1,7617.6,0.2,1579.2,Credit Card
+O11439,2025-10-29,C1151,Customer_151,Mumbai,Grocery,Tea,3,420.75,0.15,68.85,UPI
+O11152,2025-10-30,C1124,Customer_124,Thane,Grocery,Tea,2,1822.0,0.0,323.71,UPI
+O10580,2025-10-30,C1245,Customer_245,Pune,Furniture,Lamp,1,7763.05,0.15,509.07,UPI
+O10245,2025-10-30,C1181,Customer_181,Nagpur,Grocery,Rice,5,3462.75,0.05,410.57,Net Banking
+O10504,2025-10-30,C1216,Customer_216,Nagpur,Clothing,Kurta,1,631.0,0.0,61.93,UPI
+O10720,2025-10-31,C1083,Customer_83,Nashik,Clothing,Jacket,5,4779.0,0.1,755.85,Debit Card
+O11161,2025-10-31,C1126,Customer_126,Aurangabad,Furniture,Lamp,2,4988.0,0.0,541.89,UPI
+O11359,2025-10-31,C1112,Customer_112,Pune,Clothing,Jeans,1,3233.7,0.1,573.47,Credit Card
+O10730,2025-10-31,C1083,Customer_83,Thane,Clothing,Shoes,2,5362.0,0.0,841.89,Debit Card
+O11485,2025-10-31,C1222,Customer_222,Mumbai,Furniture,Bookshelf,3,16557.0,0.0,1909.43,Credit Card
+O11336,2025-10-31,C1134,Customer_134,Nashik,Grocery,Cooking Oil,2,568.0,0.0,143.75,Cash
+O11137,2025-10-31,C1182,Customer_182,Mumbai,Electronics,USB Cable,5,19327.5,0.1,3054.41,UPI
+O10110,2025-11-01,C1233,Customer_233,Mumbai,Furniture,Chair,2,15539.4,0.1,3435.98,UPI
+O11103,2025-11-02,C1195,Customer_195,Nagpur,Furniture,Table,2,9684.8,0.2,674.45,Net Banking
+O10479,2025-11-03,C1077,Customer_77,Thane,Furniture,Bookshelf,1,7888.5,0.1,1305.61,Credit Card
+O10761,2025-11-04,C1167,Customer_167,Pune,Beauty,Face Wash,4,3636.0,0.0,680.02,Debit Card
+O11046,2025-11-04,C1165,Customer_165,Thane,Clothing,Jacket,5,6678.5,0.05,1330.35,Debit Card
+O11086,2025-11-04,C1139,Customer_139,Pune,Electronics,USB Cable,1,1524.75,0.05,178.47,Debit Card
+O11353,2025-11-04,C1086,Customer_86,Nagpur,Furniture,Table,4,29440.8,0.1,3143.19,UPI
+O10382,2025-11-04,C1244,Customer_244,Aurangabad,Furniture,Office Desk,2,3185.6,0.2,152.51,Credit Card
+O10697,2025-11-04,C1080,Customer_80,Thane,Clothing,Shoes,1,418.5,0.1,35.36,Debit Card
+O11196,2025-11-04,C1006,Customer_6,Pune,Grocery,Rice,3,1087.2,0.2,266.98,Credit Card
+O10956,2025-11-04,C1209,Customer_209,Mumbai,Grocery,Spices,5,3838.5,0.1,345.67,Credit Card
+O10359,2025-11-04,C1166,Customer_166,Nashik,Clothing,T-Shirt,1,3020.4,0.1,523.49,UPI
+O11077,2025-11-04,C1047,Customer_47,Nashik,Clothing,Shoes,4,2846.2,0.05,209.53,Credit Card
+O10548,2025-11-05,C1077,Customer_77,Nashik,Clothing,T-Shirt,1,3065.0,0.0,707.97,UPI
+O10754,2025-11-06,C1106,Customer_106,Pune,Grocery,Rice,5,2284.0,0.2,189.85,Credit Card
+O11387,2025-11-06,C1211,Customer_211,Mumbai,Clothing,Jeans,4,6181.2,0.15,381.12,Debit Card
+O11108,2025-11-07,C1141,Customer_141,Pune,Furniture,Bookshelf,3,4808.7,0.1,282.7,UPI
+O11091,2025-11-08,C1142,Customer_142,Pune,Furniture,Lamp,4,39252.0,0.0,3974.7,UPI
+O11235,2025-11-08,C1016,Customer_16,Pune,Grocery,Biscuits,5,3505.0,0.0,556.21,Net Banking
+O10384,2025-11-08,C1099,Customer_99,Nagpur,Beauty,Shampoo,4,4239.8,0.15,848.48,UPI
+O11075,2025-11-08,C1003,Customer_3,Pune,Beauty,Shampoo,2,3651.6,0.15,775.55,Cash
+O10044,2025-11-08,C1205,Customer_205,Thane,Grocery,Spices,3,1185.3,0.1,212.55,Cash
+O10170,2025-11-09,C1021,Customer_21,Aurangabad,Clothing,T-Shirt,5,11505.0,0.0,1884.04,Net Banking
+O10075,2025-11-09,C1055,Customer_55,Mumbai,Beauty,Shampoo,4,693.6,0.15,151.66,UPI
+O10070,2025-11-09,C1090,Customer_90,Aurangabad,Grocery,Rice,5,1995.0,0.05,437.49,Debit Card
+O11266,2025-11-09,C1209,Customer_209,Nashik,Grocery,Spices,5,2480.0,0.0,339.22,Net Banking
+O10376,2025-11-09,C1085,Customer_85,Mumbai,Beauty,Face Wash,5,4806.0,0.1,850.13,Credit Card
+O10583,2025-11-09,C1157,Customer_157,Aurangabad,Grocery,Rice,4,4100.4,0.1,529.05,Credit Card
+O10087,2025-11-11,C1010,Customer_10,Aurangabad,Clothing,T-Shirt,5,14976.0,0.1,1515.78,Credit Card
+O10333,2025-11-11,C1227,Customer_227,Mumbai,Electronics,Mouse,4,27736.2,0.05,5150.07,Debit Card
+O11231,2025-11-11,C1109,Customer_109,Nagpur,Clothing,Kurta,1,2063.7,0.1,242.88,Cash
+O11233,2025-11-11,C1023,Customer_23,Nagpur,Electronics,USB Cable,2,7387.2,0.1,1787.01,UPI
+O10740,2025-11-11,C1003,Customer_3,Pune,Clothing,Shoes,2,4508.0,0.0,1194.31,Net Banking
+O11338,2025-11-12,C1011,Customer_11,Nashik,Clothing,Kurta,2,1259.7,0.15,255.53,Net Banking
+O11449,2025-11-12,C1117,Customer_117,Mumbai,Grocery,Biscuits,4,1798.6,0.15,367.3,Credit Card
+O10221,2025-11-12,C1196,Customer_196,Mumbai,Grocery,Tea,3,741.0,0.0,161.1,Cash
+O10143,2025-11-12,C1149,Customer_149,Thane,Electronics,Keyboard,4,29434.8,0.05,4984.29,UPI
+O10126,2025-11-12,C1083,Customer_83,Aurangabad,Beauty,Face Wash,5,8426.5,0.05,1195.14,Credit Card
+O11428,2025-11-12,C1249,Customer_249,Thane,Electronics,Power Bank,5,6341.0,0.15,1492.61,Net Banking
+O10640,2025-11-12,C1159,Customer_159,Thane,Clothing,Shoes,3,3846.0,0.0,898.49,Debit Card
+O10342,2025-11-12,C1203,Customer_203,Thane,Beauty,Moisturizer,2,584.8,0.15,130.59,Credit Card
+O11302,2025-11-12,C1202,Customer_202,Nagpur,Clothing,Jeans,2,1764.6,0.15,407.62,Credit Card
+O10890,2025-11-12,C1103,Customer_103,Pune,Electronics,Keyboard,1,3430.6,0.15,306.89,UPI
+O11042,2025-11-13,C1170,Customer_170,Thane,Furniture,Lamp,5,39170.0,0.0,9968.08,Debit Card
+O10097,2025-11-14,C1072,Customer_72,Aurangabad,Grocery,Cooking Oil,5,4088.0,0.2,110.32,Net Banking
+O10194,2025-11-14,C1230,Customer_230,Pune,Beauty,Face Wash,1,988.95,0.05,224.79,UPI
+O10263,2025-11-14,C1113,Customer_113,Pune,Grocery,Biscuits,5,3930.0,0.0,1030.58,Credit Card
+O11250,2025-11-14,C1046,Customer_46,Mumbai,Clothing,Shoes,4,5185.0,0.15,360.21,Debit Card
+O10878,2025-11-14,C1145,Customer_145,Mumbai,Electronics,Mouse,5,30107.0,0.15,3372.64,Debit Card
+O11170,2025-11-14,C1156,Customer_156,Pune,Clothing,Jeans,1,1850.6,0.05,313.61,UPI
+O11274,2025-11-14,C1183,Customer_183,Nashik,Electronics,Power Bank,3,15327.9,0.1,1037.22,Net Banking
+O10163,2025-11-15,C1080,Customer_80,Thane,Electronics,USB Cable,2,6204.6,0.1,391.79,UPI
+O10212,2025-11-16,C1067,Customer_67,Thane,Clothing,Shoes,5,10120.0,0.0,2574.63,Debit Card
+O10187,2025-11-16,C1119,Customer_119,Nashik,Clothing,Jacket,5,3136.5,0.1,249.25,Credit Card
+O10665,2025-11-16,C1073,Customer_73,Pune,Grocery,Cooking Oil,5,748.0,0.15,102.96,UPI
+O10940,2025-11-16,C1154,Customer_154,Nashik,Electronics,USB Cable,2,9801.0,0.1,2061.1,Cash
+O11053,2025-11-16,C1025,Customer_25,Pune,Grocery,Spices,5,4095.0,0.0,524.95,UPI
+O11311,2025-11-16,C1046,Customer_46,Pune,Electronics,Mouse,1,803.7,0.1,143.39,Credit Card
+O10919,2025-11-17,C1077,Customer_77,Thane,Beauty,Sunscreen,1,1293.9,0.05,277.8,Credit Card
+O11143,2025-11-17,C1151,Customer_151,Mumbai,Grocery,Cooking Oil,3,1902.0,0.0,450.9,UPI
+O10977,2025-11-17,C1191,Customer_191,Thane,Furniture,Lamp,5,9695.0,0.0,1400.6,Net Banking
+O11060,2025-11-18,C1131,Customer_131,Nagpur,Grocery,Cooking Oil,3,1061.1,0.1,193.88,Credit Card
+O10806,2025-11-18,C1221,Customer_221,Thane,Electronics,Keyboard,2,4983.7,0.05,1214.78,Credit Card
+O11222,2025-11-18,C1065,Customer_65,Pune,Beauty,Sunscreen,3,6159.0,0.0,1623.89,Cash
+O11189,2025-11-18,C1025,Customer_25,Aurangabad,Furniture,Bookshelf,3,17931.0,0.0,2470.86,UPI
+O10692,2025-11-19,C1106,Customer_106,Pune,Furniture,Lamp,2,2337.6,0.2,335.64,Net Banking
+O10328,2025-11-19,C1006,Customer_6,Pune,Furniture,Table,5,8988.0,0.2,518.31,UPI
+O11333,2025-11-19,C1189,Customer_189,Nashik,Clothing,Jacket,4,11878.4,0.2,339.86,Debit Card
+O11281,2025-11-19,C1239,Customer_239,Nagpur,Clothing,Jacket,5,19560.0,0.0,4131.58,UPI
+O10594,2025-11-20,C1010,Customer_10,Nashik,Beauty,Sunscreen,3,5781.0,0.0,1060.37,UPI
+O11423,2025-11-20,C1076,Customer_76,Thane,Furniture,Office Desk,2,13875.2,0.2,1838.57,Credit Card
+O10338,2025-11-20,C1070,Customer_70,Aurangabad,Beauty,Face Wash,5,10115.0,0.0,2302.07,Net Banking
+O10243,2025-11-20,C1023,Customer_23,Pune,Clothing,Jeans,3,1404.0,0.1,82.61,Net Banking
+O10578,2025-11-20,C1053,Customer_53,Mumbai,Furniture,Bookshelf,4,25809.4,0.15,1714.22,UPI
+O10633,2025-11-21,C1033,Customer_33,Mumbai,Electronics,Keyboard,3,7813.2,0.15,979.95,UPI
+O10189,2025-11-21,C1127,Customer_127,Nagpur,Clothing,Shoes,3,4783.2,0.2,957.99,UPI
+O10606,2025-11-21,C1139,Customer_139,Pune,Furniture,Chair,5,56185.0,0.0,8834.94,Net Banking
+O10729,2025-11-21,C1121,Customer_121,Mumbai,Electronics,Power Bank,2,2203.2,0.1,129.56,Net Banking
+O10182,2025-11-21,C1213,Customer_213,Nagpur,Furniture,Table,3,19575.0,0.1,3565.36,Credit Card
+O10100,2025-11-22,C1077,Customer_77,Mumbai,Clothing,Jeans,2,2584.8,0.1,406.85,Debit Card
+O10468,2025-11-22,C1192,Customer_192,Nashik,Grocery,Rice,2,452.2,0.05,80.0,Net Banking
+O10349,2025-11-22,C1043,Customer_43,Nashik,Electronics,Headphones,5,5136.0,0.2,732.24,UPI
+O10644,2025-11-22,C1075,Customer_75,Aurangabad,Grocery,Tea,3,3477.0,0.0,841.53,Net Banking
+O10284,2025-11-22,C1195,Customer_195,Nagpur,Beauty,Lip Balm,5,7475.75,0.15,1422.48,Debit Card
+O11378,2025-11-23,C1112,Customer_112,Pune,Beauty,Sunscreen,2,750.5,0.05,148.96,Debit Card
+O10543,2025-11-23,C1055,Customer_55,Nashik,Electronics,USB Cable,1,3336.0,0.0,616.7,Net Banking
+O10340,2025-11-23,C1138,Customer_138,Pune,Furniture,Office Desk,3,2829.0,0.0,299.41,Credit Card
+O10460,2025-11-23,C1181,Customer_181,Aurangabad,Clothing,Shoes,5,13500.0,0.0,1783.91,Credit Card
+O10902,2025-11-24,C1196,Customer_196,Pune,Furniture,Lamp,1,9508.5,0.1,2186.66,Credit Card
+O10836,2025-11-24,C1187,Customer_187,Pune,Electronics,Headphones,2,7382.0,0.0,632.67,UPI
+O10211,2025-11-24,C1082,Customer_82,Mumbai,Clothing,Kurta,4,1848.0,0.0,384.46,UPI
+O11104,2025-11-24,C1201,Customer_201,Mumbai,Clothing,T-Shirt,5,7920.0,0.0,1553.53,UPI
+O10562,2025-11-24,C1201,Customer_201,Aurangabad,Electronics,Power Bank,5,6415.0,0.0,1251.02,Credit Card
+O11031,2025-11-24,C1097,Customer_97,Nashik,Clothing,Jeans,4,9336.4,0.15,1111.14,Debit Card
+O11424,2025-11-25,C1229,Customer_229,Aurangabad,Beauty,Moisturizer,1,1821.6,0.1,393.01,Credit Card
+O10337,2025-11-25,C1100,Customer_100,Mumbai,Clothing,Jacket,5,14250.0,0.05,1950.01,Credit Card
+O10095,2025-11-25,C1061,Customer_61,Nagpur,Furniture,Bookshelf,3,29523.0,0.0,3683.39,Credit Card
+O10924,2025-11-26,C1216,Customer_216,Pune,Grocery,Spices,3,1701.0,0.0,404.61,Debit Card
+O10505,2025-11-26,C1242,Customer_242,Pune,Electronics,Mouse,4,24832.0,0.0,3348.17,UPI
+O10273,2025-11-26,C1234,Customer_234,Pune,Clothing,Jacket,1,675.45,0.05,103.26,UPI
+O10085,2025-11-26,C1229,Customer_229,Nashik,Electronics,Headphones,5,20245.0,0.0,5333.8,Credit Card
+O11345,2025-11-26,C1233,Customer_233,Nashik,Furniture,Lamp,2,17452.0,0.0,3060.75,UPI
+O10198,2025-11-27,C1147,Customer_147,Aurangabad,Clothing,Kurta,2,1135.8,0.1,219.77,UPI
+O10332,2025-11-27,C1048,Customer_48,Nashik,Electronics,Headphones,2,9724.8,0.2,1282.71,UPI
+O10911,2025-11-27,C1059,Customer_59,Nashik,Furniture,Lamp,5,9364.5,0.1,1789.69,Net Banking
+O10427,2025-11-27,C1033,Customer_33,Pune,Furniture,Office Desk,1,1321.75,0.15,69.5,Credit Card
+O10908,2025-11-27,C1079,Customer_79,Aurangabad,Clothing,Kurta,4,6512.4,0.1,1613.86,Debit Card
+O11350,2025-11-27,C1226,Customer_226,Nashik,Beauty,Face Wash,4,2860.8,0.2,524.63,UPI
+O11455,2025-11-27,C1074,Customer_74,Aurangabad,Beauty,Face Wash,1,914.0,0.0,158.07,UPI
+O10279,2025-11-27,C1123,Customer_123,Pune,Electronics,Headphones,3,17469.0,0.1,2314.76,UPI
+O10763,2025-11-27,C1190,Customer_190,Aurangabad,Furniture,Lamp,2,19650.0,0.0,3521.58,Net Banking
+O10190,2025-11-28,C1172,Customer_172,Thane,Electronics,Power Bank,2,13375.6,0.15,2091.02,Credit Card
+O10766,2025-11-29,C1193,Customer_193,Nashik,Electronics,Keyboard,1,1476.9,0.1,311.17,Cash
+O11232,2025-11-29,C1210,Customer_210,Nagpur,Beauty,Lip Balm,1,1311.0,0.0,347.7,Debit Card
+O10883,2025-11-30,C1036,Customer_36,Thane,Clothing,Jeans,2,4212.3,0.05,453.09,Debit Card
+O10254,2025-11-30,C1244,Customer_244,Aurangabad,Grocery,Biscuits,3,1083.0,0.05,276.37,UPI
+O10278,2025-12-01,C1022,Customer_22,Nagpur,Clothing,T-Shirt,1,2964.8,0.2,354.47,Net Banking
+O10874,2025-12-01,C1107,Customer_107,Pune,Electronics,Mouse,1,6847.0,0.0,736.37,Credit Card
+O10049,2025-12-01,C1066,Customer_66,Nagpur,Grocery,Biscuits,3,441.0,0.0,99.35,UPI
+O10266,2025-12-01,C1056,Customer_56,Nagpur,Grocery,Cooking Oil,2,326.8,0.05,58.19,Credit Card
+O10775,2025-12-01,C1010,Customer_10,Thane,Grocery,Spices,5,733.5,0.1,118.36,Net Banking
+O11093,2025-12-01,C1077,Customer_77,Nashik,Electronics,Power Bank,3,12242.4,0.2,632.52,Credit Card
+O10031,2025-12-02,C1101,Customer_101,Pune,Furniture,Table,1,3284.1,0.1,622.26,UPI
+O10236,2025-12-02,C1055,Customer_55,Pune,Electronics,Mouse,3,19371.45,0.05,4033.33,Net Banking
+O10666,2025-12-02,C1093,Customer_93,Mumbai,Clothing,Shoes,3,9328.05,0.05,868.71,Credit Card
+O10388,2025-12-03,C1244,Customer_244,Thane,Clothing,T-Shirt,2,2035.2,0.2,352.59,Debit Card
+O10217,2025-12-03,C1118,Customer_118,Thane,Furniture,Lamp,3,9028.8,0.05,1813.29,Credit Card
+O10517,2025-12-03,C1241,Customer_241,Thane,Electronics,Headphones,4,31048.0,0.0,3711.42,Net Banking
+O10591,2025-12-03,C1241,Customer_241,Nagpur,Electronics,USB Cable,4,5072.4,0.1,919.86,Credit Card
+O10169,2025-12-04,C1183,Customer_183,Pune,Beauty,Shampoo,4,2924.0,0.0,732.81,Credit Card
+O10291,2025-12-05,C1189,Customer_189,Nashik,Grocery,Cooking Oil,3,2670.3,0.1,505.28,Debit Card
+O10419,2025-12-05,C1048,Customer_48,Pune,Clothing,Kurta,4,10458.0,0.1,2381.75,Net Banking
+O10672,2025-12-06,C1086,Customer_86,Pune,Clothing,Kurta,1,3392.0,0.0,432.88,UPI
+O11328,2025-12-06,C1219,Customer_219,Nashik,Electronics,Headphones,1,5349.45,0.05,401.59,UPI
+O10193,2025-12-06,C1006,Customer_6,Nashik,Electronics,Headphones,1,3555.9,0.1,533.38,Credit Card
+O11407,2025-12-06,C1107,Customer_107,Aurangabad,Clothing,Jacket,1,3044.0,0.0,550.41,Credit Card
+O10433,2025-12-07,C1007,Customer_7,Aurangabad,Grocery,Tea,3,2049.3,0.1,479.4,UPI
+O11351,2025-12-07,C1203,Customer_203,Nagpur,Grocery,Cooking Oil,2,278.0,0.0,60.56,UPI
+O10989,2025-12-07,C1172,Customer_172,Mumbai,Electronics,USB Cable,1,5012.8,0.2,564.5,UPI
+O10206,2025-12-07,C1165,Customer_165,Thane,Clothing,Shoes,3,3192.0,0.05,390.77,Debit Card
+O10412,2025-12-07,C1229,Customer_229,Aurangabad,Grocery,Rice,5,3982.5,0.1,665.15,Credit Card
+O11207,2025-12-07,C1206,Customer_206,Nashik,Beauty,Moisturizer,2,4246.6,0.15,309.24,Credit Card
+O10787,2025-12-08,C1025,Customer_25,Aurangabad,Grocery,Tea,3,1182.6,0.1,138.58,Debit Card
+O10926,2025-12-08,C1051,Customer_51,Pune,Clothing,Jacket,1,2592.55,0.05,398.15,UPI
+O10168,2025-12-08,C1024,Customer_24,Nagpur,Grocery,Rice,1,189.6,0.2,11.66,UPI
+O10150,2025-12-09,C1029,Customer_29,Aurangabad,Furniture,Table,2,16953.7,0.05,2716.92,UPI
+O11176,2025-12-09,C1011,Customer_11,Aurangabad,Clothing,T-Shirt,4,12980.0,0.0,1930.94,UPI
+O10107,2025-12-10,C1148,Customer_148,Mumbai,Grocery,Rice,1,570.0,0.0,119.87,Net Banking
+O11427,2025-12-10,C1040,Customer_40,Thane,Clothing,Kurta,3,10405.35,0.05,1838.49,Debit Card
+O10707,2025-12-10,C1071,Customer_71,Aurangabad,Grocery,Rice,5,1789.25,0.15,187.9,UPI
+O11050,2025-12-11,C1009,Customer_9,Nagpur,Clothing,T-Shirt,3,6333.0,0.0,550.95,Net Banking
+O10785,2025-12-11,C1003,Customer_3,Thane,Clothing,T-Shirt,1,3423.6,0.1,323.86,Debit Card
+O10117,2025-12-11,C1078,Customer_78,Nashik,Clothing,Shoes,1,2398.5,0.1,170.32,UPI
+O10634,2025-12-11,C1117,Customer_117,Thane,Furniture,Table,1,1752.0,0.0,249.9,Credit Card
+O10859,2025-12-12,C1145,Customer_145,Nagpur,Furniture,Bookshelf,1,4686.4,0.2,284.97,Net Banking
+O11140,2025-12-12,C1151,Customer_151,Pune,Electronics,Power Bank,3,17191.2,0.2,3180.73,Debit Card
+O10325,2025-12-12,C1032,Customer_32,Nagpur,Grocery,Cooking Oil,4,3344.4,0.1,176.2,Credit Card
+O11072,2025-12-12,C1115,Customer_115,Nagpur,Electronics,USB Cable,3,7244.1,0.1,1694.93,Net Banking
+O10537,2025-12-12,C1006,Customer_6,Nagpur,Beauty,Moisturizer,5,5964.0,0.2,1148.89,Debit Card
+O11301,2025-12-13,C1184,Customer_184,Aurangabad,Electronics,Power Bank,1,4054.4,0.2,910.49,Credit Card
+O10995,2025-12-13,C1214,Customer_214,Aurangabad,Beauty,Lip Balm,5,1085.0,0.0,239.78,Cash
+O11158,2025-12-13,C1159,Customer_159,Nashik,Electronics,Power Bank,2,14674.0,0.0,2465.61,Net Banking
+O10920,2025-12-14,C1008,Customer_8,Thane,Grocery,Spices,5,3443.75,0.05,315.5,Debit Card
+O10816,2025-12-14,C1071,Customer_71,Pune,Clothing,Kurta,5,10516.5,0.05,2126.95,Debit Card
+O10191,2025-12-14,C1047,Customer_47,Nagpur,Electronics,Headphones,4,8748.2,0.15,1444.58,UPI
+O10040,2025-12-14,C1202,Customer_202,Thane,Beauty,Moisturizer,4,6232.2,0.15,1244.77,Credit Card
+O10823,2025-12-14,C1233,Customer_233,Pune,Grocery,Cooking Oil,5,5550.0,0.0,1454.99,Credit Card
+O11210,2025-12-14,C1062,Customer_62,Nashik,Beauty,Moisturizer,1,2171.0,0.0,337.96,UPI
+O11287,2025-12-15,C1080,Customer_80,Mumbai,Electronics,USB Cable,4,23177.8,0.15,1266.11,Credit Card
+O11278,2025-12-15,C1242,Customer_242,Nagpur,Clothing,Jeans,2,3175.6,0.15,178.07,UPI
+O10465,2025-12-17,C1058,Customer_58,Mumbai,Clothing,Jeans,4,3110.4,0.1,677.41,Debit Card
+O10972,2025-12-17,C1219,Customer_219,Nashik,Electronics,Keyboard,1,5964.3,0.1,812.64,Debit Card
+O11426,2025-12-17,C1212,Customer_212,Mumbai,Electronics,Headphones,4,27412.0,0.0,3054.16,UPI
+O11347,2025-12-18,C1147,Customer_147,Nagpur,Electronics,Power Bank,5,33625.0,0.0,4020.57,UPI
+O10943,2025-12-19,C1105,Customer_105,Nashik,Beauty,Shampoo,3,1353.0,0.0,294.64,Credit Card
+O10109,2025-12-19,C1041,Customer_41,Pune,Electronics,Keyboard,4,13021.2,0.1,2301.29,Credit Card
+O10978,2025-12-19,C1001,Customer_1,Nashik,Electronics,Power Bank,1,2305.8,0.1,511.57,Credit Card
+O10724,2025-12-19,C1043,Customer_43,Nagpur,Electronics,Keyboard,5,6520.5,0.1,1103.67,UPI
+O11155,2025-12-19,C1213,Customer_213,Nagpur,Electronics,Headphones,3,4099.2,0.2,237.02,UPI
+O11208,2025-12-20,C1242,Customer_242,Mumbai,Electronics,Headphones,5,26866.0,0.05,6422.24,Debit Card
+O11024,2025-12-20,C1218,Customer_218,Mumbai,Grocery,Tea,3,1355.4,0.1,164.53,Credit Card
+O11271,2025-12-20,C1005,Customer_5,Pune,Grocery,Cooking Oil,5,1145.0,0.0,265.15,Cash
+O11393,2025-12-21,C1105,Customer_105,Nashik,Clothing,T-Shirt,5,11574.0,0.1,2457.33,Net Banking
+O10768,2025-12-21,C1112,Customer_112,Mumbai,Clothing,T-Shirt,3,10665.0,0.1,2431.02,UPI
+O10925,2025-12-22,C1080,Customer_80,Aurangabad,Clothing,T-Shirt,4,9450.6,0.05,2363.69,UPI
+O10068,2025-12-22,C1047,Customer_47,Nagpur,Furniture,Bookshelf,1,11257.0,0.0,2864.06,Cash
+O11275,2025-12-22,C1001,Customer_1,Nashik,Clothing,Kurta,5,9015.5,0.05,2124.81,Net Banking
+O11112,2025-12-22,C1093,Customer_93,Pune,Beauty,Lip Balm,3,5742.9,0.1,689.74,Debit Card
+O10845,2025-12-22,C1097,Customer_97,Nashik,Grocery,Tea,1,94.5,0.1,24.48,UPI
+O10552,2025-12-22,C1172,Customer_172,Nagpur,Beauty,Face Wash,3,5467.5,0.1,846.24,UPI
+O11206,2025-12-23,C1110,Customer_110,Mumbai,Electronics,Mouse,3,2764.2,0.15,577.99,UPI
+O10822,2025-12-23,C1071,Customer_71,Nashik,Beauty,Shampoo,5,6100.0,0.0,1171.86,Credit Card
+O10355,2025-12-24,C1065,Customer_65,Thane,Beauty,Moisturizer,3,988.8,0.2,218.82,UPI
+O11363,2025-12-24,C1127,Customer_127,Nagpur,Furniture,Chair,4,27002.8,0.05,3387.58,UPI
+O10264,2025-12-24,C1016,Customer_16,Nashik,Electronics,Mouse,3,5583.0,0.0,1325.15,UPI
+O10042,2025-12-24,C1147,Customer_147,Nagpur,Beauty,Shampoo,1,496.0,0.2,118.76,UPI
+O10772,2025-12-26,C1217,Customer_217,Thane,Grocery,Biscuits,3,1224.0,0.15,121.42,UPI
+O10016,2025-12-26,C1164,Customer_164,Nashik,Electronics,Headphones,4,19616.0,0.2,2134.31,Debit Card
+O11062,2025-12-26,C1196,Customer_196,Nashik,Furniture,Chair,5,26538.25,0.05,6509.35,UPI
+O11471,2025-12-26,C1083,Customer_83,Thane,Beauty,Moisturizer,4,8332.0,0.0,2190.04,Net Banking
+O10813,2025-12-27,C1171,Customer_171,Nagpur,Electronics,Headphones,2,8969.9,0.05,1795.23,UPI
+O11316,2025-12-27,C1180,Customer_180,Thane,Beauty,Face Wash,3,5061.0,0.0,1061.64,UPI
+O11419,2025-12-27,C1047,Customer_47,Pune,Furniture,Table,2,15892.2,0.1,3034.03,UPI
+O11420,2025-12-27,C1150,Customer_150,Nagpur,Electronics,Power Bank,4,4525.2,0.1,355.55,Credit Card
+O11214,2025-12-27,C1063,Customer_63,Thane,Beauty,Shampoo,1,1075.4,0.05,252.33,UPI
+O11228,2025-12-28,C1160,Customer_160,Nagpur,Beauty,Face Wash,2,719.1,0.15,109.34,UPI
+O10484,2025-12-28,C1157,Customer_157,Pune,Grocery,Biscuits,3,2191.65,0.05,417.8,Net Banking
+O11115,2025-12-28,C1127,Customer_127,Pune,Clothing,T-Shirt,3,8313.0,0.15,577.26,Credit Card
+O10324,2025-12-29,C1163,Customer_163,Pune,Electronics,Headphones,4,8292.6,0.15,1398.65,UPI
+O11129,2025-12-29,C1146,Customer_146,Nagpur,Furniture,Lamp,2,21516.0,0.0,5699.04,Credit Card
+O10713,2025-12-29,C1042,Customer_42,Mumbai,Grocery,Cooking Oil,4,482.8,0.15,78.35,Credit Card
+O11340,2025-12-29,C1156,Customer_156,Aurangabad,Electronics,USB Cable,5,4985.0,0.0,662.91,UPI
+O10595,2025-12-29,C1125,Customer_125,Pune,Clothing,Shoes,1,2135.0,0.0,289.57,UPI
+O10533,2025-12-29,C1155,Customer_155,Thane,Clothing,T-Shirt,5,6057.0,0.1,983.27,Debit Card
+O10039,2025-12-30,C1166,Customer_166,Thane,Beauty,Lip Balm,5,1555.5,0.15,202.6,Debit Card
+O10276,2025-12-30,C1160,Customer_160,Mumbai,Grocery,Rice,1,646.95,0.05,158.7,UPI
+O10244,2025-12-31,C1165,Customer_165,Aurangabad,Clothing,Jacket,1,2738.85,0.05,215.49,UPI
+O11107,2025-12-31,C1203,Customer_203,Thane,Clothing,Kurta,5,5206.0,0.05,802.02,Debit Card
+O10587,2025-12-31,C1055,Customer_55,Nagpur,Clothing,Jacket,4,10172.0,0.0,2459.17,Cash
+O10086,2025-12-31,C1047,Customer_47,Pune,Electronics,Headphones,1,5116.0,0.2,775.62,UPI
+O11021,2025-03-06,C1222,Customer_222,Nashik,Clothing,Kurta,2,1381.3,0.05,298.53,UPI
+O10155,2025-08-01,C1017,Customer_17,Nagpur,Beauty,Face Wash,2,4177.8,0.1,1039.44,UPI
